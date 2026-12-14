@@ -43,20 +43,10 @@ jobs:
       - name: Install Flutter dependencies
         run: flutter pub get
 
-      # The runner image ships a stale specs cache, and the next step already
-      # runs pod install, so refresh it first.
+      # The runner image ships a stale specs cache; flutter build ipa runs
+      # pod install itself, so refresh it first.
       - name: Update CocoaPods specs
         run: pod repo update
-
-      # Writes ios/Flutter/Generated.xcconfig with the prod entry point and the
-      # build number (each run gets a new one, as TestFlight requires).
-      - name: Configure Xcode project for prod
-        run: |
-          flutter build ios --config-only --release --no-codesign \
-            -t lib/main_prod.dart --build-number=$GITHUB_RUN_NUMBER
-
-      - name: Install CocoaPods
-        run: pod install --project-directory=ios --repo-update
 
       - name: Install signing certificate
         env:
@@ -141,15 +131,16 @@ jobs:
           project.save
           EOF
 
+      # flutter build ipa does the whole job (SwiftPM + CocoaPods setup,
+      # archive, export). A partial "build ios --config-only" leaves the
+      # FlutterFramework Swift package missing on Flutter 3.35.
+      # Each run gets a new build number, as TestFlight requires.
       - name: Build and sign IPA
         run: |
-          ARCHIVE_PATH=$RUNNER_TEMP/Runner.xcarchive
-          EXPORT_PATH=$RUNNER_TEMP/export
-          xcodebuild -workspace ios/Runner.xcworkspace -scheme Runner -configuration Release \
-            -destination generic/platform=iOS -archivePath $ARCHIVE_PATH archive
-          xcodebuild -exportArchive -archivePath $ARCHIVE_PATH -exportPath $EXPORT_PATH \
-            -exportOptionsPlist $RUNNER_TEMP/ExportOptions.plist
-          IPA=$(find "$EXPORT_PATH" -name "*.ipa" | head -1)
+          flutter build ipa --release -t lib/main_prod.dart \
+            --build-number=$GITHUB_RUN_NUMBER \
+            --export-options-plist=$RUNNER_TEMP/ExportOptions.plist
+          IPA=$(find build/ios/ipa -name "*.ipa" | head -1)
           if [ -z "$IPA" ]; then
             echo "::error::No IPA found after export"
             exit 1
