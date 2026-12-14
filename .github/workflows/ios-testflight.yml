@@ -40,6 +40,11 @@ jobs:
       - name: Install Flutter dependencies
         run: flutter pub get
 
+      # The runner image ships a stale specs cache, and the next step already
+      # runs pod install, so refresh it first.
+      - name: Update CocoaPods specs
+        run: pod repo update
+
       # Writes ios/Flutter/Generated.xcconfig with the prod entry point and the
       # build number (each run gets a new one, as TestFlight requires).
       - name: Configure Xcode project for prod
