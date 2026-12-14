@@ -16,7 +16,7 @@ concurrency:
 
 jobs:
   build-upload:
-    runs-on: macos-15
+    runs-on: macos-15-intel
     timeout-minutes: 60
     env:
       BUNDLE_ID: com.primallift.app
