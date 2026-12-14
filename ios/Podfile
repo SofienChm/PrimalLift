@@ -1,6 +1,13 @@
 # iOS 15 is the app minimum (CLAUDE.md) and what the Firebase pods require.
 platform :ios, '15.0'
 
+# firebase_core pins Firebase iOS SDK 12.19.3, but FirebaseAnalytics 12.19.3
+# was never published to CocoaPods (SPM only). The SPM route needs the
+# FlutterFramework package, which Flutter 3.35 does not generate. Use the
+# latest version published for every Firebase pod until Flutter is upgraded.
+# Trade-off: 12.19.3 is a Firestore security fix (compromised CA roots).
+$FirebaseSDKVersion = '12.19.0'
+
 # CocoaPods analytics sends network stats synchronously affecting flutter build latency.
 ENV['COCOAPODS_DISABLE_STATS'] = 'true'
 

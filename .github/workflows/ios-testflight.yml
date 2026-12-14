@@ -34,11 +34,11 @@ jobs:
           channel: stable
           cache: true
 
-      # Firebase iOS SDK 12.19.3 (pinned by firebase_core) is published for
-      # Swift Package Manager only, not CocoaPods. Plugins without SPM support
-      # still go through CocoaPods.
-      - name: Enable Swift Package Manager
-        run: flutter config --enable-swift-package-manager
+      # Flutter 3.35 does not generate the FlutterFramework Swift package the
+      # Firebase plugins need, so everything goes through CocoaPods (see the
+      # Firebase version note in ios/Podfile).
+      - name: Disable Swift Package Manager
+        run: flutter config --no-enable-swift-package-manager
 
       - name: Install Flutter dependencies
         run: flutter pub get
