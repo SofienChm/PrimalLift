@@ -1,0 +1,32 @@
+{
+  "flutter": {
+    "platforms": {
+      "dart": {
+        "lib/firebase/firebase_options_dev.dart": {
+          "projectId": "primallift-dev",
+          "configurations": {
+            "android": "1:969121874912:android:851b1440676e9a3adfa185",
+            "ios": "1:969121874912:ios:e2728b900ab6af0ddfa185"
+          }
+        },
+        "lib/firebase/firebase_options_staging.dart": {
+          "projectId": "primallift-staging",
+          "configurations": {
+            "android": "1:800054505868:android:768679a7e1f090c91126a9",
+            "ios": "1:800054505868:ios:e7f9b6703271e8bf1126a9"
+          }
+        },
+        "lib/firebase/firebase_options_prod.dart": {
+          "projectId": "primallift-prod",
+          "configurations": {
+            "android": "1:903698958250:android:9cc3527d0985736c2d4dd3",
+            "ios": "1:903698958250:ios:d02677d8717146552d4dd3"
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "rules": "firestore.rules"
+  }
+}

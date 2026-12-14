@@ -1,0 +1,875 @@
+// ignore: unused_import
+import 'package:intl/intl.dart' as intl;
+import 'app_localizations.dart';
+
+// ignore_for_file: type=lint
+
+/// The translations for English (`en`).
+class AppLocalizationsEn extends AppLocalizations {
+  AppLocalizationsEn([String locale = 'en']) : super(locale);
+
+  @override
+  String get appName => 'PrimalLift';
+
+  @override
+  String get welcomeTitle => 'Train stronger.\nTrack smarter.';
+
+  @override
+  String get welcomeSubtitle =>
+      'Log your workouts, follow your progress and hit new records.';
+
+  @override
+  String get getStarted => 'Get started';
+
+  @override
+  String get continueAsGuest => 'Continue as guest';
+
+  @override
+  String get signIn => 'Sign in';
+
+  @override
+  String get createAccount => 'Create account';
+
+  @override
+  String get email => 'Email';
+
+  @override
+  String get password => 'Password';
+
+  @override
+  String get forgotPassword => 'Forgot password?';
+
+  @override
+  String get passwordResetSent => 'Password reset email sent.';
+
+  @override
+  String get haveAccountSignIn => 'Already have an account? Sign in';
+
+  @override
+  String get noAccountSignUp => 'No account yet? Create one';
+
+  @override
+  String get navHome => 'Home';
+
+  @override
+  String get navExplore => 'Explore';
+
+  @override
+  String get navWorkout => 'Workout';
+
+  @override
+  String get navLibrary => 'Library';
+
+  @override
+  String get navYou => 'You';
+
+  @override
+  String get comingSoon => 'Coming soon';
+
+  @override
+  String get signOut => 'Sign out';
+
+  @override
+  String get save => 'Save';
+
+  @override
+  String get editProfile => 'Edit profile';
+
+  @override
+  String get profileSaved => 'Profile saved.';
+
+  @override
+  String get guestLabel => 'Guest';
+
+  @override
+  String get athleteFallback => 'Athlete';
+
+  @override
+  String get guestCardTitle => 'Back up your progress';
+
+  @override
+  String get fieldName => 'Name';
+
+  @override
+  String get fieldGender => 'Gender';
+
+  @override
+  String get fieldBirthDate => 'Date of birth';
+
+  @override
+  String get fieldHeight => 'Height';
+
+  @override
+  String get fieldWeight => 'Weight';
+
+  @override
+  String get fieldAge => 'Age';
+
+  @override
+  String get fieldGoal => 'Your goal';
+
+  @override
+  String get errorHeight => 'Enter a height between 50 and 260 cm.';
+
+  @override
+  String get errorWeight => 'Enter a valid weight.';
+
+  @override
+  String get genderMale => 'Male';
+
+  @override
+  String get genderFemale => 'Female';
+
+  @override
+  String get genderOther => 'Other';
+
+  @override
+  String get genderPreferNotToSay => 'Prefer not to say';
+
+  @override
+  String get goalBuildMuscle => 'Build muscle';
+
+  @override
+  String get goalLoseFat => 'Lose fat';
+
+  @override
+  String get goalGetStronger => 'Get stronger';
+
+  @override
+  String get goalStayActive => 'Stay active';
+
+  @override
+  String get sectionPreferences => 'Preferences';
+
+  @override
+  String get sectionPrivacy => 'Privacy';
+
+  @override
+  String get sectionAccount => 'Account';
+
+  @override
+  String get unitsTitle => 'Weight unit';
+
+  @override
+  String get languageTitle => 'Language';
+
+  @override
+  String get languageSystem => 'System default';
+
+  @override
+  String get languageEnglish => 'English';
+
+  @override
+  String get languageFrench => 'Français';
+
+  @override
+  String get appearanceTitle => 'Appearance';
+
+  @override
+  String get themeSystem => 'System';
+
+  @override
+  String get themeDark => 'Dark';
+
+  @override
+  String get themeLight => 'Light';
+
+  @override
+  String get analyticsTitle => 'Usage analytics';
+
+  @override
+  String get analyticsSubtitle =>
+      'Share anonymous usage data to help us improve.';
+
+  @override
+  String get crashTitle => 'Crash reports';
+
+  @override
+  String get crashSubtitle =>
+      'Send anonymous crash reports so we can fix bugs.';
+
+  @override
+  String get guestSession => 'Guest session';
+
+  @override
+  String get guestBanner =>
+      'Your data is saved on this device only. Create an account to back it up and sync it.';
+
+  @override
+  String get errorInvalidEmail => 'Enter a valid email address.';
+
+  @override
+  String get errorWrongCredentials => 'Wrong email or password.';
+
+  @override
+  String get errorEmailInUse =>
+      'This email is already used by another account.';
+
+  @override
+  String get errorWeakPassword => 'Password must be at least 6 characters.';
+
+  @override
+  String get errorNetwork =>
+      'No connection. Check your internet and try again.';
+
+  @override
+  String get errorTooManyRequests => 'Too many attempts. Try again later.';
+
+  @override
+  String get errorUnknown => 'Something went wrong. Please try again.';
+
+  @override
+  String get muscleChest => 'Chest';
+
+  @override
+  String get muscleBack => 'Back';
+
+  @override
+  String get muscleShoulders => 'Shoulders';
+
+  @override
+  String get muscleBiceps => 'Biceps';
+
+  @override
+  String get muscleTriceps => 'Triceps';
+
+  @override
+  String get muscleAbs => 'Abs';
+
+  @override
+  String get muscleQuadriceps => 'Quadriceps';
+
+  @override
+  String get muscleHamstrings => 'Hamstrings';
+
+  @override
+  String get muscleGlutes => 'Glutes';
+
+  @override
+  String get muscleCalves => 'Calves';
+
+  @override
+  String get muscleForearms => 'Forearms';
+
+  @override
+  String get muscleNeck => 'Neck';
+
+  @override
+  String get muscleCardio => 'Cardio';
+
+  @override
+  String get exercisesEmpty => 'No exercises for this muscle yet.';
+
+  @override
+  String get exercisesLoadError =>
+      'Couldn\'t load exercises. Please try again.';
+
+  @override
+  String get logTitle => 'Log sets';
+
+  @override
+  String get logSet => 'Set';
+
+  @override
+  String get logReps => 'Reps';
+
+  @override
+  String get logAddSet => 'Add set';
+
+  @override
+  String logRemoveSet(int index) {
+    return 'Remove set $index';
+  }
+
+  @override
+  String get logSave => 'Save';
+
+  @override
+  String get logSaved => 'Workout saved';
+
+  @override
+  String get logSaveError => 'Couldn\'t save. Please try again.';
+
+  @override
+  String logLastTime(String date) {
+    return 'Last time · $date';
+  }
+
+  @override
+  String get logFirstTime =>
+      'First time on this exercise. Enter the weight and reps of each set.';
+
+  @override
+  String get logBodyweightHint => 'Leave the weight empty for bodyweight.';
+
+  @override
+  String logSetSummary(String weight, String unit, int reps) {
+    return '$weight $unit × $reps';
+  }
+
+  @override
+  String get logFutureDay => 'You can\'t log a workout on a future day.';
+
+  @override
+  String get logDiscardTitle => 'Discard changes?';
+
+  @override
+  String get logDiscardBody => 'Your sets on this screen are not saved yet.';
+
+  @override
+  String get logDiscard => 'Discard';
+
+  @override
+  String get logKeepEditing => 'Keep editing';
+
+  @override
+  String get dayLogToday => 'Today\'s workout';
+
+  @override
+  String dayLogTitle(String date) {
+    return 'Workout · $date';
+  }
+
+  @override
+  String get dayLogEmpty =>
+      'Nothing logged on this day. Pick an exercise below to start.';
+
+  @override
+  String dayLogSummary(int count, String best) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count sets',
+      one: '1 set',
+    );
+    return '$_temp0 · best $best';
+  }
+
+  @override
+  String get pickDate => 'Pick a date';
+
+  @override
+  String get exploreTitle => 'Programs';
+
+  @override
+  String get exploreSubtitle => 'Pick a plan and follow it week after week.';
+
+  @override
+  String get programFullBody => 'Full Body';
+
+  @override
+  String get programUpperLower => 'Upper / Lower';
+
+  @override
+  String get programPushPullLegs => 'Push Pull Legs';
+
+  @override
+  String get programFullBodyTagline => 'Your whole body, three times a week';
+
+  @override
+  String get programUpperLowerTagline =>
+      'Upper and lower body on separate days';
+
+  @override
+  String get programPushPullLegsTagline =>
+      'Push, pull and legs, each twice a week';
+
+  @override
+  String get programFullBodyDescription =>
+      'Every session works your legs, chest, back and shoulders. Two sessions, A and B, alternate with a rest day in between. A simple way to start if you are new to the gym.';
+
+  @override
+  String get programUpperLowerDescription =>
+      'Two upper body and two lower body sessions a week. Each muscle group is trained twice a week, with shorter sessions than full body.';
+
+  @override
+  String get programPushPullLegsDescription =>
+      'Push days train chest, shoulders and triceps. Pull days train back and biceps. Leg days train the lower body. Six sessions a week, for when training is already a habit.';
+
+  @override
+  String get dayFullBodyA => 'Full Body A';
+
+  @override
+  String get dayFullBodyB => 'Full Body B';
+
+  @override
+  String get dayUpper => 'Upper body';
+
+  @override
+  String get dayLower => 'Lower body';
+
+  @override
+  String get dayPush => 'Push';
+
+  @override
+  String get dayPull => 'Pull';
+
+  @override
+  String get dayLegs => 'Legs';
+
+  @override
+  String get dayShortFullBodyA => 'A';
+
+  @override
+  String get dayShortFullBodyB => 'B';
+
+  @override
+  String get dayShortUpper => 'Up';
+
+  @override
+  String get dayShortLower => 'Low';
+
+  @override
+  String get dayShortPush => 'Push';
+
+  @override
+  String get dayShortPull => 'Pull';
+
+  @override
+  String get dayShortLegs => 'Legs';
+
+  @override
+  String get levelBeginner => 'Beginner';
+
+  @override
+  String get levelIntermediate => 'Intermediate';
+
+  @override
+  String programDaysPerWeek(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count days / week',
+      one: '1 day / week',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String programExerciseCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count exercises',
+      one: '1 exercise',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get programWeekTitle => 'Your week';
+
+  @override
+  String get programSessionsTitle => 'Sessions';
+
+  @override
+  String get programRestDay => 'Rest';
+
+  @override
+  String programTargetReps(int sets, int min, int max) {
+    return '$sets × $min–$max reps';
+  }
+
+  @override
+  String programTargetRepsFixed(int sets, int reps) {
+    return '$sets × $reps reps';
+  }
+
+  @override
+  String programTargetSeconds(int sets, int seconds) {
+    return '$sets × $seconds s';
+  }
+
+  @override
+  String get programTapToLog => 'Tap an exercise to log today\'s sets.';
+
+  @override
+  String get programNotFound => 'This program doesn\'t exist.';
+
+  @override
+  String programOpen(String name) {
+    return 'Open $name';
+  }
+
+  @override
+  String get cancel => 'Cancel';
+
+  @override
+  String get programStart => 'Start this program';
+
+  @override
+  String get programStop => 'Stop this program';
+
+  @override
+  String get programActive => 'Current program';
+
+  @override
+  String get programStarted => 'Program started. Today\'s session is on Home.';
+
+  @override
+  String programSince(String date) {
+    return 'Since $date';
+  }
+
+  @override
+  String get programSwitchTitle => 'Switch program?';
+
+  @override
+  String programSwitchBody(String name) {
+    return 'You\'re following $name. Starting this one replaces it. Your logged workouts are kept.';
+  }
+
+  @override
+  String get programSwitch => 'Switch';
+
+  @override
+  String get programStopTitle => 'Stop this program?';
+
+  @override
+  String get programStopBody =>
+      'Home won\'t show a planned session anymore. Your logged workouts are kept.';
+
+  @override
+  String homeGreeting(String name) {
+    return 'Hi, $name';
+  }
+
+  @override
+  String get homeToday => 'Today';
+
+  @override
+  String homeSessionProgress(int done, int total) {
+    return '$done of $total done';
+  }
+
+  @override
+  String get homeSessionComplete => 'Session complete. Nice work!';
+
+  @override
+  String get homeRestDay => 'Rest day';
+
+  @override
+  String get homeRestBody => 'No session planned today.';
+
+  @override
+  String homeNextSession(String session, String day) {
+    return 'Next: $session · $day';
+  }
+
+  @override
+  String get homeNoProgramTitle => 'Follow a program';
+
+  @override
+  String get homeNoProgramBody =>
+      'Pick a plan and each day\'s session will show up here.';
+
+  @override
+  String get homeBrowsePrograms => 'Browse programs';
+
+  @override
+  String get homeFreeWorkout => 'Free workout';
+
+  @override
+  String get homeWeekTitle => 'This week';
+
+  @override
+  String get homeStatWorkouts => 'Workouts';
+
+  @override
+  String get homeStatSets => 'Sets';
+
+  @override
+  String get homeStatVolume => 'Volume';
+
+  @override
+  String homeDayDone(String day) {
+    return '$day: done';
+  }
+
+  @override
+  String homeDayPlanned(String day) {
+    return '$day: planned';
+  }
+
+  @override
+  String homeDayEmpty(String day) {
+    return '$day: nothing';
+  }
+
+  @override
+  String logSetDone(int index) {
+    return 'Set $index done';
+  }
+
+  @override
+  String get restTitle => 'Rest timer';
+
+  @override
+  String get restLabel => 'Rest';
+
+  @override
+  String get restOver => 'Rest over';
+
+  @override
+  String get restSkip => 'Skip';
+
+  @override
+  String get restClose => 'Close';
+
+  @override
+  String get restLess => 'Remove 15 seconds';
+
+  @override
+  String get restMore => 'Add 15 seconds';
+
+  @override
+  String restNotifBody(String exercise) {
+    return 'Time for your next set of $exercise.';
+  }
+
+  @override
+  String get restAlertsTitle => 'Get notified when your rest is over?';
+
+  @override
+  String get restAlertsBody =>
+      'If you leave the app during a rest, PrimalLift can send you a notification when it\'s time for your next set. You can change this later in your phone settings.';
+
+  @override
+  String get restAlertsAllow => 'Allow';
+
+  @override
+  String get restAlertsNotNow => 'Not now';
+
+  @override
+  String get restSettingSubtitle => 'Default rest between sets';
+
+  @override
+  String get prBadge => 'PR';
+
+  @override
+  String get prLabel => 'Personal record';
+
+  @override
+  String get logSavedPr => 'Saved. New personal record! 🏆';
+
+  @override
+  String get summaryTitle => 'Workout summary';
+
+  @override
+  String get summaryButton => 'Summary';
+
+  @override
+  String get summaryExercises => 'Exercises';
+
+  @override
+  String get summarySets => 'Sets';
+
+  @override
+  String get summaryReps => 'Reps';
+
+  @override
+  String get summaryVolume => 'Volume';
+
+  @override
+  String get summaryRecords => 'Personal records';
+
+  @override
+  String get summaryExercisesTitle => 'Exercises';
+
+  @override
+  String get summaryPrWeight => 'Heaviest weight';
+
+  @override
+  String get summaryPrReps => 'Most reps';
+
+  @override
+  String summaryPrWas(String set) {
+    return 'Before: $set';
+  }
+
+  @override
+  String get summaryTrendFirst => 'First time';
+
+  @override
+  String get summaryTrendSame => 'Same as last time';
+
+  @override
+  String summaryTrendUp(int percent) {
+    return '+$percent% vs last time';
+  }
+
+  @override
+  String summaryTrendDown(int percent) {
+    return '−$percent% vs last time';
+  }
+
+  @override
+  String get summaryTrendUpNoPercent => 'Up vs last time';
+
+  @override
+  String summaryLineVolume(int count, String volume, String unit) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count sets',
+      one: '1 set',
+    );
+    return '$_temp0 · $volume $unit';
+  }
+
+  @override
+  String summaryLineReps(int count, int reps) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count sets',
+      one: '1 set',
+    );
+    return '$_temp0 · $reps reps';
+  }
+
+  @override
+  String get summaryEmpty => 'Nothing logged on this day.';
+
+  @override
+  String get summaryDone => 'Done';
+
+  @override
+  String get progressTitle => 'Progress';
+
+  @override
+  String get progressMetricBestWeight => 'Best weight';
+
+  @override
+  String get progressMetricVolume => 'Volume';
+
+  @override
+  String get progressMetricBestReps => 'Most reps';
+
+  @override
+  String get progressMetricTotalReps => 'Total reps';
+
+  @override
+  String get progressRange1m => '1 month';
+
+  @override
+  String get progressRange3m => '3 months';
+
+  @override
+  String get progressRangeAll => 'All';
+
+  @override
+  String get progressEmpty =>
+      'Log this exercise on at least two days to see your progress.';
+
+  @override
+  String get progressRangeEmpty =>
+      'Not enough sessions in this period. Try a longer one.';
+
+  @override
+  String progressChange(String change, String date) {
+    return '$change since $date';
+  }
+
+  @override
+  String progressRepsValue(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count reps',
+      one: '1 rep',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String progressChartLabel(String metric, String first, String last) {
+    return '$metric chart, from $first to $last';
+  }
+
+  @override
+  String overloadAddWeight(int reps, String weight) {
+    return 'You hit $reps reps on every set last time. Try $weight today.';
+  }
+
+  @override
+  String overloadMoreReps(String weight) {
+    return 'Aim for one more rep per set at $weight.';
+  }
+
+  @override
+  String get overloadMoreRepsBodyweight =>
+      'Aim for one more rep per set than last time.';
+
+  @override
+  String get homeWorkoutTitle => 'Home workout';
+
+  @override
+  String get homeWorkoutCardBody => 'No gym? Train with what you have at home.';
+
+  @override
+  String get equipmentPickerTitle => 'What do you have at home?';
+
+  @override
+  String get equipmentPickerBody =>
+      'Pick everything you own. We\'ll show the exercises you can do with it.';
+
+  @override
+  String get equipmentNone => 'No equipment';
+
+  @override
+  String get equipmentDumbbells => 'Dumbbells';
+
+  @override
+  String get equipmentResistanceBands => 'Resistance bands';
+
+  @override
+  String get equipmentKettlebell => 'Kettlebell';
+
+  @override
+  String get equipmentPullUpBar => 'Pull-up bar';
+
+  @override
+  String get equipmentBench => 'Bench or chair';
+
+  @override
+  String get equipmentGym => 'Gym machines';
+
+  @override
+  String get equipmentSave => 'Show my exercises';
+
+  @override
+  String get equipmentEditTitle => 'Your equipment';
+
+  @override
+  String get equipmentChange => 'Change';
+
+  @override
+  String get homeWorkoutEmpty =>
+      'No exercises for this muscle with your equipment.';
+
+  @override
+  String get exerciseVideoPlay => 'Play the video tutorial';
+
+  @override
+  String get exerciseVideoPause => 'Pause the video';
+
+  @override
+  String get exerciseVideoError => 'Couldn\'t play the video.';
+
+  @override
+  String get profilePhotoChange => 'Change profile photo';
+
+  @override
+  String get profilePhotoTake => 'Take photo';
+
+  @override
+  String get profilePhotoGallery => 'Choose from gallery';
+
+  @override
+  String get profilePhotoRemove => 'Remove photo';
+
+  @override
+  String get profilePhotoError =>
+      'Couldn\'t get the photo. Check that PrimalLift may use the camera and photos in your phone settings.';
+}

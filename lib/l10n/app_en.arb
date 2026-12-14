@@ -1,0 +1,516 @@
+{
+  "@@locale": "en",
+  "appName": "PrimalLift",
+  "welcomeTitle": "Train stronger.\nTrack smarter.",
+  "welcomeSubtitle": "Log your workouts, follow your progress and hit new records.",
+  "getStarted": "Get started",
+  "continueAsGuest": "Continue as guest",
+  "signIn": "Sign in",
+  "createAccount": "Create account",
+  "email": "Email",
+  "password": "Password",
+  "forgotPassword": "Forgot password?",
+  "passwordResetSent": "Password reset email sent.",
+  "haveAccountSignIn": "Already have an account? Sign in",
+  "noAccountSignUp": "No account yet? Create one",
+  "navHome": "Home",
+  "navExplore": "Explore",
+  "navWorkout": "Workout",
+  "navLibrary": "Library",
+  "navYou": "You",
+  "comingSoon": "Coming soon",
+  "signOut": "Sign out",
+  "save": "Save",
+  "editProfile": "Edit profile",
+  "profileSaved": "Profile saved.",
+  "guestLabel": "Guest",
+  "athleteFallback": "Athlete",
+  "guestCardTitle": "Back up your progress",
+  "fieldName": "Name",
+  "fieldGender": "Gender",
+  "fieldBirthDate": "Date of birth",
+  "fieldHeight": "Height",
+  "fieldWeight": "Weight",
+  "fieldAge": "Age",
+  "fieldGoal": "Your goal",
+  "errorHeight": "Enter a height between 50 and 260 cm.",
+  "errorWeight": "Enter a valid weight.",
+  "genderMale": "Male",
+  "genderFemale": "Female",
+  "genderOther": "Other",
+  "genderPreferNotToSay": "Prefer not to say",
+  "goalBuildMuscle": "Build muscle",
+  "goalLoseFat": "Lose fat",
+  "goalGetStronger": "Get stronger",
+  "goalStayActive": "Stay active",
+  "sectionPreferences": "Preferences",
+  "sectionPrivacy": "Privacy",
+  "sectionAccount": "Account",
+  "unitsTitle": "Weight unit",
+  "languageTitle": "Language",
+  "languageSystem": "System default",
+  "languageEnglish": "English",
+  "languageFrench": "Français",
+  "appearanceTitle": "Appearance",
+  "themeSystem": "System",
+  "themeDark": "Dark",
+  "themeLight": "Light",
+  "analyticsTitle": "Usage analytics",
+  "analyticsSubtitle": "Share anonymous usage data to help us improve.",
+  "crashTitle": "Crash reports",
+  "crashSubtitle": "Send anonymous crash reports so we can fix bugs.",
+  "guestSession": "Guest session",
+  "guestBanner": "Your data is saved on this device only. Create an account to back it up and sync it.",
+  "errorInvalidEmail": "Enter a valid email address.",
+  "errorWrongCredentials": "Wrong email or password.",
+  "errorEmailInUse": "This email is already used by another account.",
+  "errorWeakPassword": "Password must be at least 6 characters.",
+  "errorNetwork": "No connection. Check your internet and try again.",
+  "errorTooManyRequests": "Too many attempts. Try again later.",
+  "errorUnknown": "Something went wrong. Please try again.",
+  "muscleChest": "Chest",
+  "muscleBack": "Back",
+  "muscleShoulders": "Shoulders",
+  "muscleBiceps": "Biceps",
+  "muscleTriceps": "Triceps",
+  "muscleAbs": "Abs",
+  "muscleQuadriceps": "Quadriceps",
+  "muscleHamstrings": "Hamstrings",
+  "muscleGlutes": "Glutes",
+  "muscleCalves": "Calves",
+  "muscleForearms": "Forearms",
+  "muscleNeck": "Neck",
+  "muscleCardio": "Cardio",
+  "exercisesEmpty": "No exercises for this muscle yet.",
+  "exercisesLoadError": "Couldn't load exercises. Please try again.",
+  "logTitle": "Log sets",
+  "logSet": "Set",
+  "logReps": "Reps",
+  "logAddSet": "Add set",
+  "logRemoveSet": "Remove set {index}",
+  "logSave": "Save",
+  "logSaved": "Workout saved",
+  "logSaveError": "Couldn't save. Please try again.",
+  "logLastTime": "Last time · {date}",
+  "logFirstTime": "First time on this exercise. Enter the weight and reps of each set.",
+  "logBodyweightHint": "Leave the weight empty for bodyweight.",
+  "logSetSummary": "{weight} {unit} × {reps}",
+  "logFutureDay": "You can't log a workout on a future day.",
+  "logDiscardTitle": "Discard changes?",
+  "logDiscardBody": "Your sets on this screen are not saved yet.",
+  "logDiscard": "Discard",
+  "logKeepEditing": "Keep editing",
+  "dayLogToday": "Today's workout",
+  "dayLogTitle": "Workout · {date}",
+  "dayLogEmpty": "Nothing logged on this day. Pick an exercise below to start.",
+  "dayLogSummary": "{count, plural, =1{1 set} other{{count} sets}} · best {best}",
+  "pickDate": "Pick a date",
+  "@logRemoveSet": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "@logLastTime": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "@logSetSummary": {
+    "placeholders": {
+      "weight": {
+        "type": "String"
+      },
+      "unit": {
+        "type": "String"
+      },
+      "reps": {
+        "type": "int"
+      }
+    }
+  },
+  "@dayLogTitle": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "@dayLogSummary": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "best": {
+        "type": "String"
+      }
+    }
+  },
+  "exploreTitle": "Programs",
+  "exploreSubtitle": "Pick a plan and follow it week after week.",
+  "programFullBody": "Full Body",
+  "programUpperLower": "Upper / Lower",
+  "programPushPullLegs": "Push Pull Legs",
+  "programFullBodyTagline": "Your whole body, three times a week",
+  "programUpperLowerTagline": "Upper and lower body on separate days",
+  "programPushPullLegsTagline": "Push, pull and legs, each twice a week",
+  "programFullBodyDescription": "Every session works your legs, chest, back and shoulders. Two sessions, A and B, alternate with a rest day in between. A simple way to start if you are new to the gym.",
+  "programUpperLowerDescription": "Two upper body and two lower body sessions a week. Each muscle group is trained twice a week, with shorter sessions than full body.",
+  "programPushPullLegsDescription": "Push days train chest, shoulders and triceps. Pull days train back and biceps. Leg days train the lower body. Six sessions a week, for when training is already a habit.",
+  "dayFullBodyA": "Full Body A",
+  "dayFullBodyB": "Full Body B",
+  "dayUpper": "Upper body",
+  "dayLower": "Lower body",
+  "dayPush": "Push",
+  "dayPull": "Pull",
+  "dayLegs": "Legs",
+  "dayShortFullBodyA": "A",
+  "dayShortFullBodyB": "B",
+  "dayShortUpper": "Up",
+  "dayShortLower": "Low",
+  "dayShortPush": "Push",
+  "dayShortPull": "Pull",
+  "dayShortLegs": "Legs",
+  "levelBeginner": "Beginner",
+  "levelIntermediate": "Intermediate",
+  "programDaysPerWeek": "{count, plural, =1{1 day / week} other{{count} days / week}}",
+  "@programDaysPerWeek": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "programExerciseCount": "{count, plural, =1{1 exercise} other{{count} exercises}}",
+  "@programExerciseCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "programWeekTitle": "Your week",
+  "programSessionsTitle": "Sessions",
+  "programRestDay": "Rest",
+  "programTargetReps": "{sets} × {min}–{max} reps",
+  "@programTargetReps": {
+    "placeholders": {
+      "sets": {
+        "type": "int"
+      },
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "programTargetRepsFixed": "{sets} × {reps} reps",
+  "@programTargetRepsFixed": {
+    "placeholders": {
+      "sets": {
+        "type": "int"
+      },
+      "reps": {
+        "type": "int"
+      }
+    }
+  },
+  "programTargetSeconds": "{sets} × {seconds} s",
+  "@programTargetSeconds": {
+    "placeholders": {
+      "sets": {
+        "type": "int"
+      },
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "programTapToLog": "Tap an exercise to log today's sets.",
+  "programNotFound": "This program doesn't exist.",
+  "programOpen": "Open {name}",
+  "@programOpen": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "cancel": "Cancel",
+  "programStart": "Start this program",
+  "programStop": "Stop this program",
+  "programActive": "Current program",
+  "programStarted": "Program started. Today's session is on Home.",
+  "programSince": "Since {date}",
+  "@programSince": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "programSwitchTitle": "Switch program?",
+  "programSwitchBody": "You're following {name}. Starting this one replaces it. Your logged workouts are kept.",
+  "@programSwitchBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "programSwitch": "Switch",
+  "programStopTitle": "Stop this program?",
+  "programStopBody": "Home won't show a planned session anymore. Your logged workouts are kept.",
+  "homeGreeting": "Hi, {name}",
+  "@homeGreeting": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "homeToday": "Today",
+  "homeSessionProgress": "{done} of {total} done",
+  "@homeSessionProgress": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "homeSessionComplete": "Session complete. Nice work!",
+  "homeRestDay": "Rest day",
+  "homeRestBody": "No session planned today.",
+  "homeNextSession": "Next: {session} · {day}",
+  "@homeNextSession": {
+    "placeholders": {
+      "session": {
+        "type": "String"
+      },
+      "day": {
+        "type": "String"
+      }
+    }
+  },
+  "homeNoProgramTitle": "Follow a program",
+  "homeNoProgramBody": "Pick a plan and each day's session will show up here.",
+  "homeBrowsePrograms": "Browse programs",
+  "homeFreeWorkout": "Free workout",
+  "homeWeekTitle": "This week",
+  "homeStatWorkouts": "Workouts",
+  "homeStatSets": "Sets",
+  "homeStatVolume": "Volume",
+  "homeDayDone": "{day}: done",
+  "@homeDayDone": {
+    "placeholders": {
+      "day": {
+        "type": "String"
+      }
+    }
+  },
+  "homeDayPlanned": "{day}: planned",
+  "@homeDayPlanned": {
+    "placeholders": {
+      "day": {
+        "type": "String"
+      }
+    }
+  },
+  "homeDayEmpty": "{day}: nothing",
+  "@homeDayEmpty": {
+    "placeholders": {
+      "day": {
+        "type": "String"
+      }
+    }
+  },
+  "logSetDone": "Set {index} done",
+  "@logSetDone": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "restTitle": "Rest timer",
+  "restLabel": "Rest",
+  "restOver": "Rest over",
+  "restSkip": "Skip",
+  "restClose": "Close",
+  "restLess": "Remove 15 seconds",
+  "restMore": "Add 15 seconds",
+  "restNotifBody": "Time for your next set of {exercise}.",
+  "@restNotifBody": {
+    "placeholders": {
+      "exercise": {
+        "type": "String"
+      }
+    }
+  },
+  "restAlertsTitle": "Get notified when your rest is over?",
+  "restAlertsBody": "If you leave the app during a rest, PrimalLift can send you a notification when it's time for your next set. You can change this later in your phone settings.",
+  "restAlertsAllow": "Allow",
+  "restAlertsNotNow": "Not now",
+  "restSettingSubtitle": "Default rest between sets",
+  "prBadge": "PR",
+  "prLabel": "Personal record",
+  "logSavedPr": "Saved. New personal record! 🏆",
+  "summaryTitle": "Workout summary",
+  "summaryButton": "Summary",
+  "summaryExercises": "Exercises",
+  "summarySets": "Sets",
+  "summaryReps": "Reps",
+  "summaryVolume": "Volume",
+  "summaryRecords": "Personal records",
+  "summaryExercisesTitle": "Exercises",
+  "summaryPrWeight": "Heaviest weight",
+  "summaryPrReps": "Most reps",
+  "summaryPrWas": "Before: {set}",
+  "@summaryPrWas": {
+    "placeholders": {
+      "set": {
+        "type": "String"
+      }
+    }
+  },
+  "summaryTrendFirst": "First time",
+  "summaryTrendSame": "Same as last time",
+  "summaryTrendUp": "+{percent}% vs last time",
+  "@summaryTrendUp": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "summaryTrendDown": "−{percent}% vs last time",
+  "@summaryTrendDown": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "summaryTrendUpNoPercent": "Up vs last time",
+  "summaryLineVolume": "{count, plural, =1{1 set} other{{count} sets}} · {volume} {unit}",
+  "@summaryLineVolume": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "volume": {
+        "type": "String"
+      },
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "summaryLineReps": "{count, plural, =1{1 set} other{{count} sets}} · {reps} reps",
+  "@summaryLineReps": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "reps": {
+        "type": "int"
+      }
+    }
+  },
+  "summaryEmpty": "Nothing logged on this day.",
+  "summaryDone": "Done",
+  "progressTitle": "Progress",
+  "progressMetricBestWeight": "Best weight",
+  "progressMetricVolume": "Volume",
+  "progressMetricBestReps": "Most reps",
+  "progressMetricTotalReps": "Total reps",
+  "progressRange1m": "1 month",
+  "progressRange3m": "3 months",
+  "progressRangeAll": "All",
+  "progressEmpty": "Log this exercise on at least two days to see your progress.",
+  "progressRangeEmpty": "Not enough sessions in this period. Try a longer one.",
+  "progressChange": "{change} since {date}",
+  "@progressChange": {
+    "placeholders": {
+      "change": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "progressRepsValue": "{count, plural, =1{1 rep} other{{count} reps}}",
+  "@progressRepsValue": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "progressChartLabel": "{metric} chart, from {first} to {last}",
+  "@progressChartLabel": {
+    "placeholders": {
+      "metric": {
+        "type": "String"
+      },
+      "first": {
+        "type": "String"
+      },
+      "last": {
+        "type": "String"
+      }
+    }
+  },
+  "overloadAddWeight": "You hit {reps} reps on every set last time. Try {weight} today.",
+  "@overloadAddWeight": {
+    "placeholders": {
+      "reps": {
+        "type": "int"
+      },
+      "weight": {
+        "type": "String"
+      }
+    }
+  },
+  "overloadMoreReps": "Aim for one more rep per set at {weight}.",
+  "@overloadMoreReps": {
+    "placeholders": {
+      "weight": {
+        "type": "String"
+      }
+    }
+  },
+  "overloadMoreRepsBodyweight": "Aim for one more rep per set than last time.",
+  "homeWorkoutTitle": "Home workout",
+  "homeWorkoutCardBody": "No gym? Train with what you have at home.",
+  "equipmentPickerTitle": "What do you have at home?",
+  "equipmentPickerBody": "Pick everything you own. We'll show the exercises you can do with it.",
+  "equipmentNone": "No equipment",
+  "equipmentDumbbells": "Dumbbells",
+  "equipmentResistanceBands": "Resistance bands",
+  "equipmentKettlebell": "Kettlebell",
+  "equipmentPullUpBar": "Pull-up bar",
+  "equipmentBench": "Bench or chair",
+  "equipmentGym": "Gym machines",
+  "equipmentSave": "Show my exercises",
+  "equipmentEditTitle": "Your equipment",
+  "equipmentChange": "Change",
+  "homeWorkoutEmpty": "No exercises for this muscle with your equipment.",
+  "exerciseVideoPlay": "Play the video tutorial",
+  "exerciseVideoPause": "Pause the video",
+  "exerciseVideoError": "Couldn't play the video.",
+  "profilePhotoChange": "Change profile photo",
+  "profilePhotoTake": "Take photo",
+  "profilePhotoGallery": "Choose from gallery",
+  "profilePhotoRemove": "Remove photo",
+  "profilePhotoError": "Couldn't get the photo. Check that PrimalLift may use the camera and photos in your phone settings."
+}

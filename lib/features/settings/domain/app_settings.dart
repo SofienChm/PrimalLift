@@ -1,0 +1,40 @@
+import 'package:freezed_annotation/freezed_annotation.dart';
+import 'package:primallift/core/units/weight_unit.dart';
+import 'package:primallift/features/exercises/domain/equipment.dart';
+
+part 'app_settings.freezed.dart';
+part 'app_settings.g.dart';
+
+enum AppThemeMode { system, dark, light }
+
+/// Device-level preferences. Telemetry is opt-in, so consent defaults to off.
+@freezed
+abstract class AppSettings with _$AppSettings {
+  const factory AppSettings({
+    @Default(WeightUnit.kg) WeightUnit weightUnit,
+    @Default(AppThemeMode.dark) AppThemeMode themeMode,
+
+    /// Null follows the system language.
+    String? languageCode,
+    @Default(false) bool analyticsConsent,
+    @Default(false) bool crashReportsConsent,
+
+    /// Default rest between sets, in seconds (chosen by the product owner).
+    @Default(90) int restSeconds,
+
+    /// Whether we already explained and asked for rest-over notifications,
+    /// so the explanation is shown only once.
+    @Default(false) bool restAlertsAsked,
+
+    /// Whether a guest already saw the "create an account" card on a day
+    /// summary; it is shown on the first summary only.
+    @Default(false) bool summaryGuestPromptShown,
+
+    /// Equipment the user has at home; empty means bodyweight only. Null
+    /// until they choose, so Home workout asks on the first visit.
+    List<Equipment>? homeEquipment,
+  }) = _AppSettings;
+
+  factory AppSettings.fromJson(Map<String, dynamic> json) =>
+      _$AppSettingsFromJson(json);
+}

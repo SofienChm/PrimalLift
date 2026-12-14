@@ -1,0 +1,163 @@
+# Builds the prod iOS app (com.primallift.app) on a macOS runner and uploads it
+# to TestFlight. Signing reuses the team's Apple Distribution certificate; only
+# the provisioning profile is specific to PrimalLift. Everything is installed in
+# a temporary keychain on the runner and deleted at the end, so nothing changes
+# in the Apple account or in other apps' builds.
+name: iOS TestFlight
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: ios-testflight
+  cancel-in-progress: false
+
+jobs:
+  build-upload:
+    runs-on: macos-15
+    timeout-minutes: 60
+    env:
+      BUNDLE_ID: com.primallift.app
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Select latest stable Xcode
+        uses: maxim-lobanov/setup-xcode@v1
+        with:
+          xcode-version: latest-stable
+
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.35.4
+          channel: stable
+          cache: true
+
+      - name: Disable Swift Package Manager
+        run: flutter config --no-enable-swift-package-manager
+
+      - name: Install Flutter dependencies
+        run: flutter pub get
+
+      # Writes ios/Flutter/Generated.xcconfig with the prod entry point and the
+      # build number (each run gets a new one, as TestFlight requires).
+      - name: Configure Xcode project for prod
+        run: |
+          flutter build ios --config-only --release --no-codesign \
+            -t lib/main_prod.dart --build-number=$GITHUB_RUN_NUMBER
+
+      - name: Install CocoaPods
+        run: pod install --project-directory=ios --repo-update
+
+      - name: Install signing certificate
+        env:
+          BUILD_CERTIFICATE_BASE64: ${{ secrets.BUILD_CERTIFICATE_BASE64 }}
+          P12_PASSWORD: ${{ secrets.P12_PASSWORD }}
+          KEYCHAIN_PASSWORD: ${{ secrets.KEYCHAIN_PASSWORD }}
+        run: |
+          CERT_PATH=$RUNNER_TEMP/build_cert.p12
+          KEYCHAIN_PATH=$RUNNER_TEMP/signing.keychain-db
+          echo -n "$BUILD_CERTIFICATE_BASE64" | base64 --decode -o $CERT_PATH
+          security create-keychain -p "$KEYCHAIN_PASSWORD" $KEYCHAIN_PATH
+          security set-keychain-settings -lut 21600 $KEYCHAIN_PATH
+          security unlock-keychain -p "$KEYCHAIN_PASSWORD" $KEYCHAIN_PATH
+          security import $CERT_PATH -P "$P12_PASSWORD" -A -t cert -f pkcs12 -k $KEYCHAIN_PATH
+          security set-key-partition-list -S apple-tool:,apple: -k "$KEYCHAIN_PASSWORD" $KEYCHAIN_PATH
+          security list-keychain -d user -s $KEYCHAIN_PATH
+
+      - name: Install provisioning profile
+        env:
+          BUILD_PROVISION_PROFILE_BASE64: ${{ secrets.BUILD_PROVISION_PROFILE_BASE64 }}
+        run: |
+          PP_PATH=$RUNNER_TEMP/build_pp.mobileprovision
+          echo -n "$BUILD_PROVISION_PROFILE_BASE64" | base64 --decode -o $PP_PATH
+          UUID=$(security cms -D -i "$PP_PATH" 2>/dev/null | plutil -extract UUID raw -o - - 2>/dev/null)
+          if [ -z "$UUID" ]; then
+            UUID=$(grep -aoE '[A-Fa-f0-9]{8}-[A-Fa-f0-9]{4}-[A-Fa-f0-9]{4}-[A-Fa-f0-9]{4}-[A-Fa-f0-9]{12}' "$PP_PATH" | head -1)
+          fi
+          echo "Profile UUID: $UUID"
+          if [ -z "$UUID" ]; then
+            echo "::error::Could not extract UUID from provisioning profile"
+            exit 1
+          fi
+          mkdir -p ~/Library/MobileDevice/Provisioning\ Profiles
+          cp "$PP_PATH" ~/Library/MobileDevice/Provisioning\ Profiles/$UUID.mobileprovision
+          echo "PROFILE_UUID=$UUID" >> $GITHUB_ENV
+
+      - name: Generate ExportOptions.plist
+        env:
+          TEAM_ID: ${{ secrets.TEAM_ID }}
+        run: |
+          cat > $RUNNER_TEMP/ExportOptions.plist <<EOF
+          <?xml version="1.0" encoding="UTF-8"?>
+          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0">
+          <dict>
+            <key>method</key>
+            <string>app-store-connect</string>
+            <key>signingStyle</key>
+            <string>manual</string>
+            <key>teamID</key>
+            <string>$TEAM_ID</string>
+            <key>uploadSymbols</key>
+            <true/>
+            <key>provisioningProfiles</key>
+            <dict>
+              <key>${BUNDLE_ID}</key>
+              <string>${PROFILE_UUID}</string>
+            </dict>
+          </dict>
+          </plist>
+          EOF
+
+      # Manual signing is set only on the runner's copy of the project; the
+      # committed project keeps automatic signing.
+      - name: Configure manual signing for Runner target
+        env:
+          TEAM_ID: ${{ secrets.TEAM_ID }}
+        run: |
+          sudo gem install xcodeproj --no-document
+          ruby <<'EOF'
+          require "xcodeproj"
+          project = Xcodeproj::Project.open("ios/Runner.xcodeproj")
+          target = project.targets.find { |t| t.name == "Runner" }
+          abort "Runner target not found" unless target
+          target.build_configurations.each do |config|
+            next unless config.name == "Release"
+            config.build_settings["CODE_SIGN_STYLE"] = "Manual"
+            config.build_settings["DEVELOPMENT_TEAM"] = ENV["TEAM_ID"]
+            config.build_settings["CODE_SIGN_IDENTITY"] = "Apple Distribution"
+            config.build_settings["PROVISIONING_PROFILE_SPECIFIER"] = ENV["PROFILE_UUID"]
+          end
+          project.save
+          EOF
+
+      - name: Build and sign IPA
+        run: |
+          ARCHIVE_PATH=$RUNNER_TEMP/Runner.xcarchive
+          EXPORT_PATH=$RUNNER_TEMP/export
+          xcodebuild -workspace ios/Runner.xcworkspace -scheme Runner -configuration Release \
+            -destination generic/platform=iOS -archivePath $ARCHIVE_PATH archive
+          xcodebuild -exportArchive -archivePath $ARCHIVE_PATH -exportPath $EXPORT_PATH \
+            -exportOptionsPlist $RUNNER_TEMP/ExportOptions.plist
+          IPA=$(find "$EXPORT_PATH" -name "*.ipa" | head -1)
+          if [ -z "$IPA" ]; then
+            echo "::error::No IPA found after export"
+            exit 1
+          fi
+          echo "IPA_PATH=$IPA" >> $GITHUB_ENV
+
+      - name: Upload to TestFlight
+        uses: apple-actions/upload-testflight-build@v3
+        with:
+          app-path: ${{ env.IPA_PATH }}
+          issuer-id: ${{ secrets.APPSTORE_ISSUER_ID }}
+          api-key-id: ${{ secrets.APPSTORE_KEY_ID }}
+          api-private-key: ${{ secrets.APPSTORE_PRIVATE_KEY }}
+
+      - name: Cleanup keychain
+        if: always()
+        run: |
+          security delete-keychain $RUNNER_TEMP/signing.keychain-db || true
+          rm -f ~/Library/MobileDevice/Provisioning\ Profiles/$PROFILE_UUID.mobileprovision

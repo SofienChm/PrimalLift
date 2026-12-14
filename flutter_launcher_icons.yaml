@@ -1,0 +1,12 @@
+# App launcher icons (built from assets/branding/icon2.jpg). Regenerate with:
+#   dart run flutter_launcher_icons
+# Then check that android:screenOrientation="portrait" is still in
+# AndroidManifest.xml.
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/branding/app_icon2.png
+  remove_alpha_ios: true
+  min_sdk_android: 26
+  adaptive_icon_background: "#0B0B0D"
+  adaptive_icon_foreground: assets/branding/app_icon2_foreground.png

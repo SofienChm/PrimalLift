@@ -1,0 +1,241 @@
+# PrimalLift — Project Rules for Claude
+
+PrimalLift is a gym / workout tracking app for beginners, similar to Lyfta. iOS + Android, built with Flutter and Firebase. Offline-first.
+
+> Status: foundation phase (project setup, auth, design system). Workout features are defined later in the "Workout features" section.
+
+## 1. Product scope
+
+- **Target user**: beginners. Prefer simple, guided UX over advanced options. Hide complexity by default.
+- **Monetization**: free for now, but code must allow a future premium tier. Gate features behind an `EntitlementService` interface (always returns "free" for now). Do not hardcode paywall logic in UI.
+- **Platforms**: iOS 15+ and Android 8+ (API 26+). Phone only, portrait locked. No tablet layouts.
+- **Languages**: English (default) and French. All user-facing strings go through `l10n` (ARB files). No hardcoded strings in widgets.
+- **Units**: weight in kg (default) or lb, user-switchable. Body measurements in cm. Always store canonical units (kg, cm) in the database and convert only for display.
+- **Region**: global release. Follow GDPR-level privacy everywhere.
+- **Light app, data follows the account** (product owner goal): keep the install small (no bulky bundled media) and make everything a user with an account creates come back on a new phone.
+- **Out of scope for now**: social features, native Apple Watch / Wear OS apps, tablet support, Arabic/RTL.
+
+## 2. Tech stack (do not swap without asking)
+
+| Concern | Choice |
+|---|---|
+| Framework | Flutter (stable channel), Dart null-safe |
+| State management | Riverpod 3, hand-written providers (no `riverpod_generator`: it conflicts with Flutter 3.35) |
+| Font | Inter (bundled in `assets/fonts/`, OFL license), never loaded from the network |
+| Toolchain | Flutter 3.35.4 / Dart 3.9.2. Pin codegen packages (`build_runner`, `freezed`, `json_serializable`, `json_annotation`) to versions compatible with it. Upgrading Flutter is a separate task: ask first |
+| App ID | `com.primallift.app` (flavors add `.dev` / `.staging` suffixes) |
+| Firebase init | Dart-only via `lib/firebase/firebase_options_<flavor>.dart` (not secret, committed). No `google-services.json` / plist files. Projects: `primallift-dev`, `primallift-staging`, `primallift-prod` |
+| Android build | Kotlin Gradle plugin 2.3.0 (Firebase libs need it). Flavors `dev`/`staging`/`prod` in `android/app/build.gradle.kts`. Build: `flutter build apk --flavor dev -t lib/main_dev.dart` |
+| Branding | Logo source `assets/branding/logo_source.svg` (red `#FF3B30` outline art, man and woman with dumbbells). PNGs in `assets/branding/`. Splash config in `flutter_native_splash.yaml`; regenerate with `dart run flutter_native_splash:create`, then check that `android:screenOrientation="portrait"` is still in `AndroidManifest.xml` (the tool removes it) |
+| iOS flavors | Not configured yet. Bundle IDs registered in Firebase: `com.primallift.app(.dev/.staging)`. To be done with Xcode schemes/xcconfig and verified in CI (macOS runner) |
+| Navigation | go_router |
+| Models | freezed + json_serializable |
+| Local DB (source of truth) | Drift (SQLite) |
+| Backend | Firebase: Auth, Firestore, Cloud Functions, App Check, Analytics, Crashlytics |
+| Media storage | Cloudflare R2 (decided by the user, not built yet): exercise videos/pictures and profile photos. Serving setup (public domain vs signed URLs) to decide when built |
+| Notifications | `flutter_local_notifications` (all local, no push server) |
+| Health sync | `health` package (HealthKit + Health Connect) |
+| Charts | fl_chart |
+| Lint | `very_good_analysis` |
+| Env/flavors | `dev`, `staging`, `prod` flavors, one Firebase project each |
+| CI/CD | GitHub Actions, deploy iOS to TestFlight, Android to internal testing. iOS: `.github/workflows/ios-testflight.yml` (no Fastlane, same approach as the owner's other apps), builds prod `com.primallift.app` from `lib/main_prod.dart` on push to `main` or manual run. Signing reuses the team's existing Apple Distribution certificate (never revoke it: other apps use it) with a PrimalLift App Store profile; secrets `APPSTORE_KEY_ID`, `APPSTORE_ISSUER_ID`, `APPSTORE_PRIVATE_KEY`, `BUILD_CERTIFICATE_BASE64`, `P12_PASSWORD`, `BUILD_PROVISION_PROFILE_BASE64`, `KEYCHAIN_PASSWORD`, `TEAM_ID`. `ios/Podfile` is committed (iOS 15) |
+
+## 3. Architecture
+
+Feature-first, layered. Dependencies point inward: presentation → domain ← data.
+
+```
+lib/
+  main_dev.dart / main_staging.dart / main_prod.dart
+  app/                 # app widget, router, theme, bootstrap
+  core/                # shared: errors, utils, constants, widgets, l10n helpers, units
+  data/                # shared infra: drift database, firebase clients, sync engine
+  features/
+    auth/
+      data/            # repositories impl, data sources, DTOs
+      domain/          # entities, repository interfaces, use cases
+      presentation/    # screens, widgets, controllers (Riverpod)
+    onboarding/
+    profile/
+    settings/
+    exercises/
+    workouts/
+    routines/
+    history/
+    progress/
+    measurements/
+    achievements/
+    health_sync/
+    notifications/
+test/                  # mirrors lib/
+integration_test/
+functions/             # Firebase Cloud Functions (TypeScript)
+```
+
+Rules:
+- Domain layer has **no Flutter or Firebase imports**. Pure Dart.
+- UI never calls Firebase or Drift directly. It goes through providers → repositories.
+- **Offline-first**: Drift is the source of truth. UI reads from Drift. A sync engine pushes/pulls to Firestore in the background. Writes must succeed offline.
+- Sync conflict policy: **last write wins** using `updatedAt` (UTC) per document. Use soft deletes (`deletedAt`) so deletions sync.
+- Every synced entity has: `id` (UUID v4, client generated), `createdAt`, `updatedAt`, `deletedAt?`, `userId`.
+- Features must not import from other features' `data/` or `presentation/`. Share via `domain/` or `core/`.
+
+## 4. Auth and guest mode
+
+- Methods: email/password, Google, Apple (Apple is mandatory on iOS since Google is offered).
+- **Guest mode** uses Firebase anonymous auth. Guests log everything **locally only**. No cloud sync until they create an account.
+- Upgrading a guest uses `linkWithCredential` so the UID and local data are kept. Never recreate the user.
+- Prompt guests to create an account at natural moments (after first workout, in profile), never block the app.
+- Account deletion is required (Apple): in-app flow → Cloud Function deletes Auth user, Firestore docs, Storage files. Also clears local DB.
+- Data export (GDPR): Cloud Function builds a JSON of all user data.
+- **Profile photo (built)**: tapping the avatar on the You tab opens Take photo / Choose from gallery / Remove photo (`image_picker` 1.2.2, resized to 512 px, JPEG 85). Stored **on the device only** in `<app documents>/profile_photos/` via `ProfilePhotoStore` (`path_provider` 2.1.5); `UserProfile.photoFile` keeps the file name only (the app folder can move on iOS updates). Not uploaded yet: the photo will go to R2 together with exercise media (decided). The rest of the profile is synced (see 6). Account deletion, when built, must also delete these files. iOS camera/photos permission texts are in `Info.plist` (English only for now).
+- Require re-authentication before deletion and email change.
+
+## 5. Design system
+
+- **Dark mode first** (Lyfta-like). Light theme is secondary but must work.
+- Colors (define once in `core/theme/`, never inline hex in widgets):
+  - Background `#0B0B0D`, surface `#16161A`, elevated surface `#1F1F25`
+  - Accent / primary `#FF3B30`
+  - Text primary `#FFFFFF`, secondary `#A1A1AA`
+  - Success `#34C759`, warning `#FF9F0A`, error uses accent-safe variant
+- Use Material 3 with a custom `ThemeData`. Access colors via `Theme.of(context)` / theme extensions only.
+- Spacing scale: 4, 8, 12, 16, 24, 32. Radii: 12 (cards), 999 (pills). Define as constants.
+- Typography: one font family (propose and confirm before adding), defined in the theme.
+- Min touch target 48×48. Respect system text scale and accessibility labels (`Semantics`).
+- No logo yet: use a text wordmark "PrimalLift" until a logo is provided. Do not generate or invent brand assets.
+- Exercise media: short looping animations (Lottie/MP4), lazily loaded and cached on device.
+  - **Video tutorial (built, test stage)**: `Exercise.video` (asset path, optional). In the set logger the exercise picture gets a play badge top-left; tapping it opens `ExerciseVideoDialog` (muted, looping, tap to pause). Dep: `video_player` 2.10.1. For now videos are bundled in `assets/exercises/videos/<id>.mp4` (only `incline-dumbbell-press`); moving them to R2 with on-device caching is the next media task.
+- Muscle filters: standard groups (chest, back, shoulders, arms, core, legs, glutes, cardio, full body) plus a tappable SVG body map (front/back).
+
+## 6. Workout features (to be defined)
+
+MVP direction: workout logging (sets/reps/weight/rest timer), own exercise library, routines/templates, history, progress charts, body measurements, PR badges. Details are TBD. **Do not implement workout features beyond what is explicitly specified in this section.** Ask first.
+
+- **Set logging (built)**: Workout tab shows the exercise grid (2 per row) filtered by muscle. Tapping an exercise opens a full page (`/exercise-log/:exerciseId?day=yyyy-MM-dd`, outside the shell) for the selected calendar day: rows of weight × reps, "Add set" copies the previous row, Save replaces that exercise's session for the day. "Last time" shows the previous session; empty fields show its values as hints. The Workout tab lists what was logged on the selected day (week strip + date picker to go back to any date). Future days cannot be logged. Storage: Drift table `workout_sets` (one row per set, `day` as local `yyyy-MM-dd`, weight in kg, soft deletes), via `WorkoutRepository`. Not built yet: routines.
+- **Cloud sync (built)**, only for account users (guests stay local; their data uploads after upgrade, same uid). Each sync downloads first, then uploads; last write wins on `updatedAt`; reads by `serverUpdatedAt` + doc id cursor. Firestore offline cache is off (the device stores are the cache). `SyncScheduler` runs on sign-in, 2 s after local edits, on app resume, and retries with backoff. Wiring in `lib/app/sync.dart` (`SyncHost` in `bootstrap`). Rules in `firestore.rules` (account owner only, fields validated, no hard deletes). Dep: `cloud_firestore` 7.1.0.
+  - Workout sets: `users/{uid}/workout_sets/{id}`, `WorkoutSetSync` (Drift rows with `pendingSync`, cursor in Drift `sync_cursors`, schema v2).
+  - Profile (without photo), settings (unit, theme, language, rest, home equipment; consent and one-time prompts stay per device) and active program: `users/{uid}/state/{profile|settings|program}`, `DocSync`. Values stay in SharedPreferences; repositories record edits in `DocSyncMarks`; one `SyncedDoc` adapter per feature in its `data/`. Settings are per device and follow the signed-in account; a value never synced with an account loses to its cloud copy.
+- Exercise library: our own content. Bundled versioned JSON seed + R2 media. Works offline.
+- Rest timer: scheduled local notification so it fires when the app is backgrounded or killed.
+- PR detection runs locally from history. PR badges are the only achievement type for now.
+- Health sync: Health Connect + HealthKit only (read heart rate, calories, steps; write completed workouts). Always request permissions just-in-time with a clear explanation. Fully optional.
+- **Programs (built)**: Explore tab lists bundled read-only programs (`fullBody`, `upperLower`, `pushPullLegs`) with a Mon–Sun schedule and per-exercise targets (sets × rep/seconds range). The user follows one program (`ActiveProgram`, in shared_preferences for now). Home shows today's session; tapping an exercise opens the set logger.
+- **Home workout (built)**: a card on Home opens `/home-workout` (outside the shell). First visit: the user ticks the equipment they own (dumbbells, resistance bands, kettlebell, pull-up bar, bench/chair) or "No equipment" (exclusive with the others). Saved in `AppSettings.homeEquipment` (null = never chose, empty = bodyweight only), editable via "Change" (`/home-workout/equipment`). Then a muscle-filtered grid (own filter state, not shared with the Workout tab) of exercises doable with that equipment; tapping one opens the set logger for today. Each exercise lists its required `Equipment` (all needed; empty = bodyweight; `gym` = machines/barbells, never shown at home). Seed is `exercises_v2.json` (25 home exercises added, ids match `docs/exercise_media_checklist.md`, no pictures yet). Domain: pure `filterByEquipment`.
+
+### 6.1 Next features (spec agreed, build in this order, one PR each)
+
+There is no "workout session" entity: a workout is all sets logged on one local day. Keep it that way unless asked.
+
+**A. Rest timer (built)**
+- In the set logger, each set row gets a "done" check button (min 48×48). Ticking a row starts the rest timer; it is UI state only, not stored.
+- Timer is a bottom bar on the logger: countdown, −15 s / +15 s, Skip. One timer at a time; ticking another row restarts it.
+- Default duration comes from settings (`restSeconds`, default **90 s** as decided by the user, editable in You > Preferences, 30–300 s by 15 s).
+- When the timer ends: local notification + vibration if the app is backgrounded or killed; in-app, a short haptic and the bar turns to "Rest over". Cancel the scheduled notification on Skip, restart, or leaving the logger.
+- Notification permission is requested the first time a timer starts, with an explanation; if denied, the in-app timer still works.
+- Domain: pure `RestTimer` state (start, adjust, skip, remaining at `Clock.now()`), computed from an end timestamp, not a ticking counter, so it survives the app being paused.
+- Deps: `flutter_local_notifications`, `timezone`. The alert is scheduled only while the app is backgrounded (cancelled on resume), so there is never a double alert. Android: exact alarm only if the system already grants it (never prompted), else inexact; requires core library desugaring.
+- Tests: `RestTimer` unit tests with a fake clock; widget test for the bar (start, ±15 s, skip, end state).
+
+**B. PR detection (built)**
+- Computed locally from `workout_sets`, never stored (derived data, no sync needed).
+- PR types per exercise: **weight PR** (heaviest `weightKg` with reps ≥ 1) and **rep PR** (more reps than ever before at a weight ≥ that weight). A set is a PR only if it beats every set on strictly earlier days. First-ever session of an exercise yields no PR.
+- Domain: pure `PrDetector` in `features/workouts/domain/`, input = history + the day's sets, output = list of `PersonalRecord` (exerciseId, type, set, previous best).
+- At most one record of each type per exercise per day (the heaviest qualifying set). Weights compared with a small epsilon (lb→kg float noise).
+- UI: Save shows "New personal record!" in the snackbar (Save closes the logger); reopening a day shows a trophy on the PR set rows (hidden once rows are edited); the Workout tab day list shows a "PR" pill. Data: `WorkoutRepository.watchExercisesUpTo`, providers `dayPrsProvider` / `exercisePrsProvider`.
+- Tests: `PrDetector` unit tests (first session, ties are not PRs, soft-deleted sets ignored, lb display does not change detection).
+
+**C. Day summary (built)**
+- Route `/day-summary?day=yyyy-MM-dd` (outside the shell). Opened from a "Summary" button in the Workout tab when the selected day has sets, and automatically after saving the last remaining exercise of today's program session.
+- Shows: exercises done, total sets, total reps, total volume (Σ weight × reps, displayed in user unit), PRs of the day (from B), and per exercise the change in volume vs. its previous session (↑/↓/=).
+- No duration (not tracked).
+- Guest + first summary ever: show the existing "create an account to keep your data" card (non-blocking).
+- Domain: pure `DaySummary.from(history, day)` (history = the day's exercises up to that day, from `watchExercisesUpTo`). Bodyweight exercises compare total reps instead of volume. A lower day is shown neutral grey, never red.
+- The logger pops with `true` when the exercise has sets after saving; Home uses it to open the summary. Guest card shown once (`AppSettings.summaryGuestPromptShown`). `GuestCard` now lives in `core/widgets/`.
+- Tests: unit tests for the summary maths (kg storage, lb display); widget test for empty, loaded, and guest states.
+
+**D. Progress charts (built)**
+- From the set logger, a "Progress" action opens `/exercise-progress/:exerciseId`.
+- One line chart, metric switch: **best weight** per day (default), **total volume** per day. Range switch: 1 M / 3 M / all. Values in the user's unit.
+- Empty state when fewer than 2 sessions.
+- Data: reuses `WorkoutRepository.watchExercisesUpTo` (live), domain `ExerciseProgress` (pure). Bodyweight-only exercises chart **most reps** / **total reps** instead of weight/volume. Default range 3 M; a range with < 2 sessions shows a hint. Header shows latest value and change since the first point of the range. Entry: chart icon in the logger app bar.
+- Dep: `fl_chart` 1.3.2.
+- Tests: repository test (in-memory Drift), unit tests for the series builder, widget test for empty and loaded states.
+
+**E. Progressive overload hint (built)**
+- Only for exercises of the active program (they have a target range).
+- In the set logger, a one-line hint under "Last time": if every set of the last session reached the top of the target range, suggest adding weight; otherwise suggest aiming for more reps at the same weight.
+- Increment decided by the user: **+2.5 kg** (**+5 lb** in lb), added to the last working weight rounded to 0.5 in the display unit. Working sets = sets at the last session's heaviest weight; "top reached" = at least `target.sets` of them at `target.max` reps. Bodyweight at the top: no tip.
+- Wording (approved): "You hit {reps} reps on every set last time. Try {weight} today." / "Aim for one more rep per set at {weight}." / bodyweight: "Aim for one more rep per set than last time."
+- Cross-feature wiring: `programTargetProvider` (workouts) is null by default and overridden in `lib/app/feature_links.dart` from the active program (`Program.targetFor`), because Explore already depends on Workouts.
+- Hint is advice only: it never pre-fills fields (hints from last time stay as they are).
+- Domain: pure `OverloadAdvisor` (last session + `ProgramExercise` → `Advice`).
+- Tests: unit tests for each branch, seconds-based targets (no hint), no previous session (no hint).
+
+**Deferred (ask before building):** custom user routines, streaks / weekly goal, workout reminders, calendar and muscle heatmaps, milestones beyond PRs, body measurements, progress photos, plate calculator, warm-up sets.
+
+## 7. Privacy and security
+
+- Health and body data is sensitive. Collect the minimum, explain why, and never share with third parties.
+- Show a consent screen for analytics/crash reporting. Respect opt-out (disable Analytics and Crashlytics collection until consent).
+- Never log PII, tokens, or health values in logs or analytics events.
+- Firestore Security Rules: users can only read/write `users/{uid}/**`. Exercise library is read-only for clients. Validate fields and types in rules. Enable App Check.
+- **Never commit secrets**: `google-services.json`, `GoogleService-Info.plist`, keystores, `.p8` keys, `.env`. They are git-ignored. CI gets them from GitHub Secrets.
+- Provide privacy policy and terms links in settings and on the store listings.
+
+## 8. Code conventions
+
+- English only for code, comments, commits, and docs.
+- Lints: `very_good_analysis`. Zero analyzer warnings. No `// ignore` without a one-line reason.
+- Files < ~300 lines, widgets small and composed. Prefer `const` constructors.
+- Naming: files `snake_case.dart`; types `UpperCamelCase`; members `lowerCamelCase`; providers end with `Provider`; repositories `XRepository` (interface) / `XRepositoryImpl`; screens end with `Screen`; Riverpod notifiers end with `Notifier`/`Controller`.
+- Prefer immutable freezed models, sealed classes for states and errors. Use a typed `Failure` / `Result` pattern at the repository boundary, not raw exceptions in UI.
+- Use `DateTime` in UTC for storage, local time only for display. Inject a `Clock` for testability.
+- No business logic in widgets. No `BuildContext` across async gaps without `mounted` check.
+- Comments explain *why*, not *what*. Public APIs get doc comments.
+- Generated files (`*.g.dart`, `*.freezed.dart`, `app_localizations*.dart`) are never edited by hand. Regenerate with `dart run build_runner build --delete-conflicting-outputs`.
+
+## 9. Testing
+
+- Write tests **with** every feature, not after.
+- Unit tests: domain, repositories, sync engine, unit conversion, PR detection, providers. Target **≥ 80% coverage** on `domain/` and `data/`.
+- Widget tests for key screens (login, onboarding, settings, workout screen) including loading/error/empty states.
+- Integration test for the main flow: guest start → log workout offline → create account → data kept.
+- Mock Firebase with fakes (`fake_cloud_firestore`, `firebase_auth_mocks`) and an in-memory Drift DB. Tests must not hit the network.
+- Firestore rules tested with the Firebase emulator. Cloud Functions tested with the emulator.
+- Fix or delete flaky tests. Never disable a failing test to make CI green.
+
+## 10. Git and CI/CD
+
+- **Trunk-based**: `main` is always releasable. Short-lived branches: `feat/…`, `fix/…`, `chore/…`, `docs/…`. Merge via PR (squash).
+- **Conventional Commits**: `feat(auth): add Apple sign-in`, `fix(sync): handle null updatedAt`. Subject ≤ 72 chars, imperative.
+- Never commit directly to `main`, never force-push `main`, never skip hooks.
+- PR requirements: `flutter analyze` clean, `dart format` clean, all tests pass, description of what/why, screenshots for UI changes.
+- CI (GitHub Actions) on every PR: format check, analyze, tests with coverage, build check. On merge to `main`: build and deploy `staging`. On version tag `v*`: build and deploy `prod` (TestFlight + Play internal track).
+- iOS builds run on a macOS runner with Fastlane and App Store Connect API key. Versioning via `pubspec.yaml` (`version: x.y.z+build`), build number from the CI run number.
+- Three Firebase projects: `primallift-dev`, `primallift-staging`, `primallift-prod`. Selected by flavor. Never point dev builds at prod.
+
+## 11. Rules for Claude
+
+1. **Ask before** adding or upgrading any dependency, changing architecture, or changing the tech stack in section 2.
+2. **Ask before** implementing anything not specified here, especially workout features (section 6).
+3. Write or update tests with every change. Do not finish a task with failing tests.
+4. Before declaring a task done, run: `dart format .`, `flutter analyze`, `flutter test`. Report real results, including failures.
+5. Never edit generated files. Re-run codegen instead.
+6. Never commit or expose secrets. Never put real API keys in code, tests, or docs.
+7. Do not commit or push unless asked. Use Conventional Commits when asked.
+8. Keep changes small and focused. No drive-by refactors.
+9. Every user-facing string goes in the ARB files for both English and French.
+10. Prefer the simplest solution that fits the architecture. Explain trade-offs briefly when there are several.
+11. Do not invent brand assets, legal text, or medical/fitness claims. Flag them for the user.
+12. When requirements are unclear, ask one concise question instead of guessing.
+
+## 12. Setup checklist (foundation phase)
+
+1. Create Flutter project `primallift` with bundle/app ID (to decide, e.g. `com.primallift.app`), set min iOS 15 / Android API 26, lock portrait.
+2. Configure flavors (`dev`, `staging`, `prod`) for iOS and Android.
+3. Create three Firebase projects, add apps, enable Auth (email, Google, Apple, Anonymous), Firestore, Storage, Crashlytics, Analytics, App Check; upgrade to Blaze for Cloud Functions.
+4. Set up `very_good_analysis`, l10n (en, fr), theme, router, Riverpod bootstrap.
+5. Build auth feature: guest start, email, Google, Apple, guest-to-account linking, sign out, delete account.
+6. Build onboarding and settings (units, language, theme, privacy/consent, delete account, export data).
+7. Set up GitHub Actions + Fastlane for TestFlight and Play internal.

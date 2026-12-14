@@ -1,0 +1,610 @@
+{
+  "version": 2,
+  "exercises": [
+    {
+      "id": "bench-press",
+      "name": {
+        "en": "Bench Press",
+        "fr": "Développé couché"
+      },
+      "primaryMuscle": "chest",
+      "equipment": [
+        "gym"
+      ],
+      "image": "assets/filter-exercice/chest/00251101-Barbell-Bench-Press_Chest-FIX_small.png"
+    },
+    {
+      "id": "incline-dumbbell-press",
+      "name": {
+        "en": "Incline Dumbbell Press",
+        "fr": "Développé incliné haltères"
+      },
+      "primaryMuscle": "chest",
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ],
+      "image": "assets/filter-exercice/chest/03141101-Dumbbell-Incline-Bench-Press_Chest_small.png",
+      "video": "assets/exercises/videos/incline-dumbbell-press.mp4"
+    },
+    {
+      "id": "machine-fly",
+      "name": {
+        "en": "Machine Fly",
+        "fr": "Écarté à la machine"
+      },
+      "primaryMuscle": "chest",
+      "equipment": [
+        "gym"
+      ],
+      "image": "assets/filter-exercice/chest/05961101-Lever-Seated-Fly_Chest_small.png"
+    },
+    {
+      "id": "push-up",
+      "name": {
+        "en": "Push-up",
+        "fr": "Pompes"
+      },
+      "primaryMuscle": "chest",
+      "equipment": []
+    },
+    {
+      "id": "lat-pulldown",
+      "name": {
+        "en": "Lat Pulldown",
+        "fr": "Tirage vertical"
+      },
+      "primaryMuscle": "back",
+      "equipment": [
+        "gym"
+      ],
+      "image": "assets/filter-exercice/back/01501101-Cable-Bar-Lateral-Pulldown_Back_small.webp"
+    },
+    {
+      "id": "seated-cable-row",
+      "name": {
+        "en": "Seated Cable Row",
+        "fr": "Tirage horizontal assis"
+      },
+      "primaryMuscle": "back",
+      "equipment": [
+        "gym"
+      ],
+      "image": "assets/filter-exercice/back/02391101-Cable-Straight-Back-Seated-Row_Back_small.webp"
+    },
+    {
+      "id": "pull-up",
+      "name": {
+        "en": "Pull-up",
+        "fr": "Tractions"
+      },
+      "primaryMuscle": "back",
+      "equipment": [
+        "pullUpBar"
+      ],
+      "image": "assets/filter-exercice/back/06521101-Pull-up_Back_small.webp"
+    },
+    {
+      "id": "dumbbell-shoulder-press",
+      "name": {
+        "en": "Dumbbell Shoulder Press",
+        "fr": "Développé militaire haltères"
+      },
+      "primaryMuscle": "shoulders",
+      "equipment": [
+        "dumbbells"
+      ]
+    },
+    {
+      "id": "lateral-raise",
+      "name": {
+        "en": "Lateral Raise",
+        "fr": "Élévations latérales"
+      },
+      "primaryMuscle": "shoulders",
+      "equipment": [
+        "dumbbells"
+      ]
+    },
+    {
+      "id": "dumbbell-curl",
+      "name": {
+        "en": "Dumbbell Curl",
+        "fr": "Curl haltères"
+      },
+      "primaryMuscle": "biceps",
+      "equipment": [
+        "dumbbells"
+      ],
+      "image": "assets/filter-exercice/biceps/02851101-Dumbbell-Alternate-Biceps-Curl_Upper-Arms-AFIX_small.webp"
+    },
+    {
+      "id": "hammer-curl",
+      "name": {
+        "en": "Hammer Curl",
+        "fr": "Curl marteau"
+      },
+      "primaryMuscle": "biceps",
+      "equipment": [
+        "dumbbells"
+      ],
+      "image": "assets/filter-exercice/biceps/03121101-Dumbbell-Hammer-Curl-II_Upper-Arms_small.webp"
+    },
+    {
+      "id": "incline-dumbbell-curl",
+      "name": {
+        "en": "Incline Dumbbell Curl",
+        "fr": "Curl incliné haltères"
+      },
+      "primaryMuscle": "biceps",
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ],
+      "image": "assets/filter-exercice/biceps/03171101-Dumbbell-Incline-Curl-II_Upper-Arms_small.webp"
+    },
+    {
+      "id": "triceps-pushdown",
+      "name": {
+        "en": "Triceps Pushdown",
+        "fr": "Extension triceps à la poulie"
+      },
+      "primaryMuscle": "triceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "bench-dip",
+      "name": {
+        "en": "Bench Dip",
+        "fr": "Dips sur banc"
+      },
+      "primaryMuscle": "triceps",
+      "equipment": [
+        "bench"
+      ]
+    },
+    {
+      "id": "plank",
+      "name": {
+        "en": "Plank",
+        "fr": "Gainage"
+      },
+      "primaryMuscle": "abs",
+      "equipment": []
+    },
+    {
+      "id": "crunch",
+      "name": {
+        "en": "Crunch",
+        "fr": "Crunch"
+      },
+      "primaryMuscle": "abs",
+      "equipment": []
+    },
+    {
+      "id": "goblet-squat",
+      "name": {
+        "en": "Goblet Squat",
+        "fr": "Squat gobelet"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": [
+        "dumbbells"
+      ]
+    },
+    {
+      "id": "leg-press",
+      "name": {
+        "en": "Leg Press",
+        "fr": "Presse à cuisses"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "leg-extension",
+      "name": {
+        "en": "Leg Extension",
+        "fr": "Leg extension"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "romanian-deadlift",
+      "name": {
+        "en": "Romanian Deadlift",
+        "fr": "Soulevé de terre roumain"
+      },
+      "primaryMuscle": "hamstrings",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "lying-leg-curl",
+      "name": {
+        "en": "Lying Leg Curl",
+        "fr": "Leg curl allongé"
+      },
+      "primaryMuscle": "hamstrings",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "hip-thrust",
+      "name": {
+        "en": "Hip Thrust",
+        "fr": "Hip thrust"
+      },
+      "primaryMuscle": "glutes",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "glute-bridge",
+      "name": {
+        "en": "Glute Bridge",
+        "fr": "Pont fessier"
+      },
+      "primaryMuscle": "glutes",
+      "equipment": []
+    },
+    {
+      "id": "standing-calf-raise",
+      "name": {
+        "en": "Standing Calf Raise",
+        "fr": "Mollets debout"
+      },
+      "primaryMuscle": "calves",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "seated-calf-raise",
+      "name": {
+        "en": "Seated Calf Raise",
+        "fr": "Mollets assis"
+      },
+      "primaryMuscle": "calves",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "wrist-curl",
+      "name": {
+        "en": "Wrist Curl",
+        "fr": "Curl poignets"
+      },
+      "primaryMuscle": "forearms",
+      "equipment": [
+        "dumbbells"
+      ]
+    },
+    {
+      "id": "farmers-walk",
+      "name": {
+        "en": "Farmer's Walk",
+        "fr": "Marche du fermier"
+      },
+      "primaryMuscle": "forearms",
+      "equipment": [
+        "dumbbells"
+      ]
+    },
+    {
+      "id": "neck-flexion",
+      "name": {
+        "en": "Neck Flexion",
+        "fr": "Flexion de la nuque"
+      },
+      "primaryMuscle": "neck",
+      "equipment": []
+    },
+    {
+      "id": "neck-extension",
+      "name": {
+        "en": "Neck Extension",
+        "fr": "Extension de la nuque"
+      },
+      "primaryMuscle": "neck",
+      "equipment": []
+    },
+    {
+      "id": "treadmill-walk",
+      "name": {
+        "en": "Treadmill Walk",
+        "fr": "Marche sur tapis"
+      },
+      "primaryMuscle": "cardio",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "stationary-bike",
+      "name": {
+        "en": "Stationary Bike",
+        "fr": "Vélo d'appartement"
+      },
+      "primaryMuscle": "cardio",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "rowing-machine",
+      "name": {
+        "en": "Rowing Machine",
+        "fr": "Rameur"
+      },
+      "primaryMuscle": "cardio",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "bodyweight-squat",
+      "name": {
+        "en": "Bodyweight Squat",
+        "fr": "Squat au poids du corps"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": []
+    },
+    {
+      "id": "reverse-lunge",
+      "name": {
+        "en": "Reverse Lunge",
+        "fr": "Fente arrière"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": []
+    },
+    {
+      "id": "wall-sit",
+      "name": {
+        "en": "Wall Sit",
+        "fr": "Chaise contre le mur"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": []
+    },
+    {
+      "id": "knee-push-up",
+      "name": {
+        "en": "Knee Push-Up",
+        "fr": "Pompe sur les genoux"
+      },
+      "primaryMuscle": "chest",
+      "equipment": []
+    },
+    {
+      "id": "pike-push-up",
+      "name": {
+        "en": "Pike Push-Up",
+        "fr": "Pompe piquée"
+      },
+      "primaryMuscle": "shoulders",
+      "equipment": []
+    },
+    {
+      "id": "superman",
+      "name": {
+        "en": "Superman",
+        "fr": "Superman"
+      },
+      "primaryMuscle": "back",
+      "equipment": []
+    },
+    {
+      "id": "bodyweight-calf-raise",
+      "name": {
+        "en": "Bodyweight Calf Raise",
+        "fr": "Mollets debout au poids du corps"
+      },
+      "primaryMuscle": "calves",
+      "equipment": []
+    },
+    {
+      "id": "side-plank",
+      "name": {
+        "en": "Side Plank",
+        "fr": "Planche latérale"
+      },
+      "primaryMuscle": "abs",
+      "equipment": []
+    },
+    {
+      "id": "mountain-climber",
+      "name": {
+        "en": "Mountain Climber",
+        "fr": "Mountain climber"
+      },
+      "primaryMuscle": "cardio",
+      "equipment": []
+    },
+    {
+      "id": "burpee",
+      "name": {
+        "en": "Burpee",
+        "fr": "Burpee"
+      },
+      "primaryMuscle": "cardio",
+      "equipment": []
+    },
+    {
+      "id": "jumping-jacks",
+      "name": {
+        "en": "Jumping Jacks",
+        "fr": "Jumping jacks"
+      },
+      "primaryMuscle": "cardio",
+      "equipment": []
+    },
+    {
+      "id": "dumbbell-row",
+      "name": {
+        "en": "Dumbbell Row",
+        "fr": "Rowing haltère"
+      },
+      "primaryMuscle": "back",
+      "equipment": [
+        "dumbbells"
+      ]
+    },
+    {
+      "id": "dumbbell-floor-press",
+      "name": {
+        "en": "Dumbbell Floor Press",
+        "fr": "Développé au sol haltères"
+      },
+      "primaryMuscle": "chest",
+      "equipment": [
+        "dumbbells"
+      ]
+    },
+    {
+      "id": "dumbbell-romanian-deadlift",
+      "name": {
+        "en": "Dumbbell Romanian Deadlift",
+        "fr": "Soulevé de terre roumain haltères"
+      },
+      "primaryMuscle": "hamstrings",
+      "equipment": [
+        "dumbbells"
+      ]
+    },
+    {
+      "id": "band-row",
+      "name": {
+        "en": "Band Row",
+        "fr": "Tirage élastique"
+      },
+      "primaryMuscle": "back",
+      "equipment": [
+        "resistanceBands"
+      ]
+    },
+    {
+      "id": "band-pull-apart",
+      "name": {
+        "en": "Band Pull-Apart",
+        "fr": "Écarté élastique"
+      },
+      "primaryMuscle": "shoulders",
+      "equipment": [
+        "resistanceBands"
+      ]
+    },
+    {
+      "id": "band-curl",
+      "name": {
+        "en": "Band Curl",
+        "fr": "Curl élastique"
+      },
+      "primaryMuscle": "biceps",
+      "equipment": [
+        "resistanceBands"
+      ]
+    },
+    {
+      "id": "band-pushdown",
+      "name": {
+        "en": "Band Pushdown",
+        "fr": "Extension triceps élastique"
+      },
+      "primaryMuscle": "triceps",
+      "equipment": [
+        "resistanceBands"
+      ]
+    },
+    {
+      "id": "kettlebell-swing",
+      "name": {
+        "en": "Kettlebell Swing",
+        "fr": "Swing kettlebell"
+      },
+      "primaryMuscle": "glutes",
+      "equipment": [
+        "kettlebell"
+      ]
+    },
+    {
+      "id": "kettlebell-deadlift",
+      "name": {
+        "en": "Kettlebell Deadlift",
+        "fr": "Soulevé de terre kettlebell"
+      },
+      "primaryMuscle": "hamstrings",
+      "equipment": [
+        "kettlebell"
+      ]
+    },
+    {
+      "id": "chin-up",
+      "name": {
+        "en": "Chin-Up",
+        "fr": "Traction supination"
+      },
+      "primaryMuscle": "biceps",
+      "equipment": [
+        "pullUpBar"
+      ]
+    },
+    {
+      "id": "hanging-knee-raise",
+      "name": {
+        "en": "Hanging Knee Raise",
+        "fr": "Relevé de genoux suspendu"
+      },
+      "primaryMuscle": "abs",
+      "equipment": [
+        "pullUpBar"
+      ]
+    },
+    {
+      "id": "incline-push-up",
+      "name": {
+        "en": "Incline Push-Up",
+        "fr": "Pompe inclinée"
+      },
+      "primaryMuscle": "chest",
+      "equipment": [
+        "bench"
+      ]
+    },
+    {
+      "id": "step-up",
+      "name": {
+        "en": "Step-Up",
+        "fr": "Montée sur banc"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": [
+        "bench"
+      ]
+    },
+    {
+      "id": "bulgarian-split-squat",
+      "name": {
+        "en": "Bulgarian Split Squat",
+        "fr": "Squat bulgare"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": [
+        "bench"
+      ]
+    }
+  ]
+}

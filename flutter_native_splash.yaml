@@ -1,0 +1,13 @@
+# Native splash screen. Regenerate with:
+#   dart run flutter_native_splash:create
+flutter_native_splash:
+  color: "#0B0B0D"
+  image: assets/branding/splash_logo.png
+  fullscreen: true
+
+  android_12:
+    color: "#0B0B0D"
+    image: assets/branding/splash_logo.png
+
+  ios: true
+  android: true
