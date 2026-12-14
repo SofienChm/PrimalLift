@@ -54,9 +54,25 @@ jobs:
           P12_PASSWORD: ${{ secrets.P12_PASSWORD }}
           KEYCHAIN_PASSWORD: ${{ secrets.KEYCHAIN_PASSWORD }}
         run: |
+          for v in BUILD_CERTIFICATE_BASE64 P12_PASSWORD KEYCHAIN_PASSWORD; do
+            if [ -z "${!v}" ]; then echo "::error::Secret $v is empty or missing"; exit 1; fi
+          done
+          SRC_PATH=$RUNNER_TEMP/source_cert.p12
+          PEM_PATH=$RUNNER_TEMP/cert.pem
           CERT_PATH=$RUNNER_TEMP/build_cert.p12
           KEYCHAIN_PATH=$RUNNER_TEMP/signing.keychain-db
-          echo -n "$BUILD_CERTIFICATE_BASE64" | base64 --decode -o $CERT_PATH
+          echo -n "$BUILD_CERTIFICATE_BASE64" | base64 --decode -o $SRC_PATH
+          # A .p12 exported by OpenSSL 3 (AES-256 + SHA-256 MAC) is rejected by
+          # macOS "security import" ("Unable to decode the provided data").
+          # Re-pack it with the legacy 3DES/SHA-1 algorithms macOS accepts.
+          OPENSSL="$(brew --prefix openssl@3 2>/dev/null)/bin/openssl"
+          [ -x "$OPENSSL" ] || OPENSSL=openssl
+          "$OPENSSL" version
+          "$OPENSSL" pkcs12 -in $SRC_PATH -passin env:P12_PASSWORD -nodes -out $PEM_PATH \
+            || { echo "::error::Cannot open the .p12: wrong P12_PASSWORD or bad BUILD_CERTIFICATE_BASE64"; exit 1; }
+          "$OPENSSL" pkcs12 -export -in $PEM_PATH -out $CERT_PATH -passout env:P12_PASSWORD \
+            -keypbe PBE-SHA1-3DES -certpbe PBE-SHA1-3DES -macalg sha1
+          rm -f $PEM_PATH $SRC_PATH
           security create-keychain -p "$KEYCHAIN_PASSWORD" $KEYCHAIN_PATH
           security set-keychain-settings -lut 21600 $KEYCHAIN_PATH
           security unlock-keychain -p "$KEYCHAIN_PASSWORD" $KEYCHAIN_PATH
