@@ -32,13 +32,12 @@ class _ExerciseProgressScreenState
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
-    final language = Localizations.localeOf(context).languageCode;
     final exercise = ref.watch(exerciseByIdProvider(widget.exerciseId)).value;
     final progress = ref.watch(exerciseProgressProvider(widget.exerciseId));
 
     return Scaffold(
       appBar: AppBar(
-        title: Text(exercise?.localizedName(language) ?? l10n.progressTitle),
+        title: Text(exercise?.displayName ?? l10n.progressTitle),
       ),
       body: switch (progress) {
         AsyncData(:final value) when value.sessionCount < 2 => _Message(

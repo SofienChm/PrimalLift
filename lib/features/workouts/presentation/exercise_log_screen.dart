@@ -37,7 +37,6 @@ class ExerciseLogScreen extends ConsumerWidget {
     final exercise = ref.watch(exerciseByIdProvider(exerciseId)).value;
     final log = ref.watch(exerciseLogControllerProvider(args));
     final controller = ref.read(exerciseLogControllerProvider(args).notifier);
-    final language = Localizations.localeOf(context).languageCode;
     final dirty = log.value?.dirty ?? false;
     // Badges match rows only while they still show the saved sets.
     final prSets = dirty
@@ -85,7 +84,7 @@ class ExerciseLogScreen extends ConsumerWidget {
       },
       child: Scaffold(
         appBar: AppBar(
-          title: Text(exercise?.localizedName(language) ?? l10n.logTitle),
+          title: Text(exercise?.displayName ?? l10n.logTitle),
           actions: [
             IconButton(
               tooltip: l10n.progressTitle,
@@ -116,7 +115,7 @@ class ExerciseLogScreen extends ConsumerWidget {
           mainAxisSize: MainAxisSize.min,
           children: [
             RestTimerBar(
-              exerciseName: exercise?.localizedName(language) ?? l10n.logTitle,
+              exerciseName: exercise?.displayName ?? l10n.logTitle,
             ),
             SafeArea(
               child: Padding(

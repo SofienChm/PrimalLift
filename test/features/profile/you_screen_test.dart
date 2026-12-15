@@ -10,6 +10,7 @@ import 'package:primallift/features/settings/presentation/settings_providers.dar
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../../helpers/fake_telemetry_gateway.dart';
+import '../../helpers/settings_prefs.dart';
 import '../auth/fake_auth_repository.dart';
 import 'fake_profile_photo_store.dart';
 
@@ -22,7 +23,7 @@ Future<ProviderContainer> _pumpYouTab(
   tester.view.devicePixelRatio = 3;
   addTearDown(tester.view.reset);
 
-  SharedPreferences.setMockInitialValues({});
+  SharedPreferences.setMockInitialValues(languageChosenPrefs);
   final prefs = await SharedPreferences.getInstance();
   final container = ProviderContainer(
     overrides: [
@@ -113,13 +114,28 @@ void main() {
       user: const AuthUser(uid: 'u', isAnonymous: false, email: 'a@b.com'),
     );
 
-    await tester.tap(find.text('System default'));
+    await tester.tap(find.text('English'));
     await tester.pumpAndSettle();
     await tester.tap(find.text('Français').last);
     await tester.pumpAndSettle();
 
     expect(find.text('Modifier le profil'), findsOneWidget);
     expect(find.text('Accueil'), findsOneWidget);
+  });
+
+  testWidgets('language picker offers Italian', (tester) async {
+    await _pumpYouTab(
+      tester,
+      user: const AuthUser(uid: 'u', isAnonymous: false, email: 'a@b.com'),
+    );
+
+    await tester.tap(find.text('English'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Italiano').last);
+    await tester.pumpAndSettle();
+
+    expect(find.text('Modifica profilo'), findsOneWidget);
+    expect(find.text('Profilo'), findsOneWidget);
   });
 
   testWidgets('tapping the avatar offers camera and gallery', (tester) async {

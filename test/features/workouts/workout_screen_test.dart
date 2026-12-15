@@ -91,14 +91,17 @@ void main() {
     );
   });
 
-  testWidgets('French week starts on Monday', (tester) async {
+  testWidgets('French week starts on Monday, exercise names stay English', (
+    tester,
+  ) async {
     await _pump(tester, locale: const Locale('fr'));
 
     expect(find.text('décembre 2026'), findsOneWidget);
     expect(find.text('13'), findsOneWidget);
     expect(find.text('6'), findsNothing);
     expect(_chip('Pectoraux'), findsOneWidget);
-    expect(find.text('Développé couché'), findsOneWidget);
+    expect(find.text('Bench Press'), findsOneWidget);
+    expect(find.text('Développé couché'), findsNothing);
   });
 
   testWidgets('tapping a day selects it', (tester) async {

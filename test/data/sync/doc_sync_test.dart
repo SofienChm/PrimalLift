@@ -195,6 +195,21 @@ void main() {
     },
   );
 
+  test('a cloud copy without language keeps the one chosen here', () async {
+    final first = await device();
+    await first.settings.save(const AppSettings(weightUnit: WeightUnit.lb));
+    await first.sync.sync('u1');
+
+    now = now.add(const Duration(days: 1));
+    final second = await device();
+    await second.settings.save(const AppSettings(languageCode: 'it'));
+    await second.sync.sync('u1');
+
+    final settings = second.settings.load();
+    expect(settings.weightUnit, WeightUnit.lb);
+    expect(settings.languageCode, 'it');
+  });
+
   test('last write wins on updatedAt', () async {
     final phone = await device();
     await phone.profiles.save('u1', const UserProfile(displayName: 'A'));

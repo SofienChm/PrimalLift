@@ -16,7 +16,7 @@ T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$AppSettings {
 
- WeightUnit get weightUnit; AppThemeMode get themeMode;/// Null follows the system language.
+ WeightUnit get weightUnit; AppThemeMode get themeMode;/// Null until the user picks a language on first launch.
  String? get languageCode; bool get analyticsConsent; bool get crashReportsConsent;/// Default rest between sets, in seconds (chosen by the product owner).
  int get restSeconds;/// Whether we already explained and asked for rest-over notifications,
 /// so the explanation is shown only once.
@@ -236,7 +236,7 @@ class _AppSettings implements AppSettings {
 
 @override@JsonKey() final  WeightUnit weightUnit;
 @override@JsonKey() final  AppThemeMode themeMode;
-/// Null follows the system language.
+/// Null until the user picks a language on first launch.
 @override final  String? languageCode;
 @override@JsonKey() final  bool analyticsConsent;
 @override@JsonKey() final  bool crashReportsConsent;

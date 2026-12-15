@@ -63,9 +63,7 @@ class ExerciseLogBody extends StatelessWidget {
                   dimension: 72,
                   child: PlayableExerciseMedia(
                     video: exercise.video,
-                    title: exercise.localizedName(
-                      Localizations.localeOf(context).languageCode,
-                    ),
+                    title: exercise.displayName,
                     media: ExerciseMedia(
                       image: exercise.image,
                       iconAsset: exercise.primaryMuscle.iconAsset,

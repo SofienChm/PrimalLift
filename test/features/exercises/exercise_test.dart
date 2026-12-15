@@ -7,21 +7,20 @@ import 'package:primallift/features/exercises/domain/muscle_group.dart';
 import 'fake_exercise_repository.dart';
 
 void main() {
-  group('localizedName', () {
+  group('displayName', () {
     const exercise = Exercise(
       id: 'squat',
       name: {'en': 'Squat', 'fr': 'Squat FR'},
       primaryMuscle: MuscleGroup.quadriceps,
     );
 
-    test('uses the requested language', () {
-      expect(exercise.localizedName('fr'), 'Squat FR');
+    test('is always the English name', () {
+      expect(exercise.displayName, 'Squat');
     });
 
-    test('falls back to English, then to the id', () {
-      expect(exercise.localizedName('de'), 'Squat');
+    test('falls back to the id', () {
       expect(
-        exercise.copyWith(name: const {}).localizedName('fr'),
+        exercise.copyWith(name: const {'fr': 'Squat FR'}).displayName,
         'squat',
       );
     });
@@ -35,7 +34,7 @@ void main() {
     });
 
     expect(exercise.primaryMuscle, MuscleGroup.abs);
-    expect(exercise.localizedName('en'), 'Plank');
+    expect(exercise.displayName, 'Plank');
     expect(exercise.equipment, isEmpty);
   });
 

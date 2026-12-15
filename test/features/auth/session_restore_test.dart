@@ -9,6 +9,7 @@ import 'package:primallift/features/auth/presentation/auth_providers.dart';
 import 'package:primallift/features/settings/presentation/settings_providers.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../../helpers/settings_prefs.dart';
 import 'fake_auth_repository.dart';
 
 /// Auth backend that restores the saved session after a delay, like Firebase.
@@ -32,7 +33,7 @@ Future<void> _pump(WidgetTester tester, _SlowRestoreAuth auth) async {
   tester.view.devicePixelRatio = 3;
   addTearDown(tester.view.reset);
 
-  SharedPreferences.setMockInitialValues({});
+  SharedPreferences.setMockInitialValues(languageChosenPrefs);
   final prefs = await SharedPreferences.getInstance();
   await tester.pumpWidget(
     ProviderScope(

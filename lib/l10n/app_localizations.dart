@@ -7,6 +7,7 @@ import 'package:intl/intl.dart' as intl;
 
 import 'app_localizations_en.dart';
 import 'app_localizations_fr.dart';
+import 'app_localizations_it.dart';
 
 // ignore_for_file: type=lint
 
@@ -93,6 +94,7 @@ abstract class AppLocalizations {
   static const List<Locale> supportedLocales = <Locale>[
     Locale('en'),
     Locale('fr'),
+    Locale('it'),
   ];
 
   /// No description provided for @appName.
@@ -383,12 +385,6 @@ abstract class AppLocalizations {
   /// **'Language'**
   String get languageTitle;
 
-  /// No description provided for @languageSystem.
-  ///
-  /// In en, this message translates to:
-  /// **'System default'**
-  String get languageSystem;
-
   /// No description provided for @languageEnglish.
   ///
   /// In en, this message translates to:
@@ -400,6 +396,30 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Français'**
   String get languageFrench;
+
+  /// No description provided for @languageItalian.
+  ///
+  /// In en, this message translates to:
+  /// **'Italiano'**
+  String get languageItalian;
+
+  /// No description provided for @languagePickerTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose your language'**
+  String get languagePickerTitle;
+
+  /// No description provided for @languagePickerBody.
+  ///
+  /// In en, this message translates to:
+  /// **'You can change it later in You > Preferences. Exercise names stay in English.'**
+  String get languagePickerBody;
+
+  /// No description provided for @languageContinue.
+  ///
+  /// In en, this message translates to:
+  /// **'Continue'**
+  String get languageContinue;
 
   /// No description provided for @appearanceTitle.
   ///
@@ -1595,7 +1615,7 @@ class _AppLocalizationsDelegate
 
   @override
   bool isSupported(Locale locale) =>
-      <String>['en', 'fr'].contains(locale.languageCode);
+      <String>['en', 'fr', 'it'].contains(locale.languageCode);
 
   @override
   bool shouldReload(_AppLocalizationsDelegate old) => false;
@@ -1608,6 +1628,8 @@ AppLocalizations lookupAppLocalizations(Locale locale) {
       return AppLocalizationsEn();
     case 'fr':
       return AppLocalizationsFr();
+    case 'it':
+      return AppLocalizationsIt();
   }
 
   throw FlutterError(

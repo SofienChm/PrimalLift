@@ -40,11 +40,14 @@ class SettingsSyncedDoc implements SyncedDoc {
       // Unreadable (e.g. written by a newer app version): keep ours.
       return Future.value();
     }
+    final local = _repo.load();
     return _repo.save(
-      _repo.load().copyWith(
+      local.copyWith(
         weightUnit: remote.weightUnit,
         themeMode: remote.themeMode,
-        languageCode: remote.languageCode,
+        // A cloud copy from before the first-launch picker may have no
+        // language; never let it undo the language chosen on this phone.
+        languageCode: remote.languageCode ?? local.languageCode,
         restSeconds: remote.restSeconds,
         homeEquipment: remote.homeEquipment,
       ),

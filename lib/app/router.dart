@@ -13,6 +13,8 @@ import 'package:primallift/features/onboarding/presentation/loading_screen.dart'
 import 'package:primallift/features/onboarding/presentation/welcome_screen.dart';
 import 'package:primallift/features/profile/presentation/edit_profile_screen.dart';
 import 'package:primallift/features/profile/presentation/you_screen.dart';
+import 'package:primallift/features/settings/presentation/language_screen.dart';
+import 'package:primallift/features/settings/presentation/settings_providers.dart';
 import 'package:primallift/features/shell/presentation/main_shell.dart';
 import 'package:primallift/features/workouts/domain/workout_set.dart';
 import 'package:primallift/features/workouts/presentation/day_summary_screen.dart';
@@ -22,6 +24,9 @@ import 'package:primallift/features/workouts/presentation/workout_screen.dart';
 
 abstract final class AppRoutes {
   static const String loading = '/loading';
+
+  /// First launch only: the user picks the app language.
+  static const String language = '/language';
   static const String welcome = '/';
   static const String signUp = '/sign-up';
   static const String signIn = '/sign-in';
@@ -63,6 +68,10 @@ final routerProvider = Provider<GoRouter>((ref) {
   final refresh = ValueNotifier<int>(0);
   ref
     ..listen(authStateProvider, (_, _) => refresh.value++)
+    ..listen(
+      settingsProvider.select((s) => s.languageCode == null),
+      (_, _) => refresh.value++,
+    )
     ..onDispose(refresh.dispose);
 
   final router = GoRouter(
@@ -71,6 +80,12 @@ final routerProvider = Provider<GoRouter>((ref) {
     redirect: (context, state) {
       final auth = ref.read(authStateProvider);
       final path = state.matchedLocation;
+
+      // The language comes first, before welcome or the app, and only once.
+      final languageChosen = ref.read(settingsProvider).languageCode != null;
+      if (!languageChosen) {
+        return path == AppRoutes.language ? null : AppRoutes.language;
+      }
 
       // Wait for Firebase to restore a saved session before choosing between
       // the welcome screen and the app, so a signed-in user never sees welcome.
@@ -81,12 +96,15 @@ final routerProvider = Provider<GoRouter>((ref) {
       final user = auth.value;
       final isEntry =
           path == AppRoutes.loading ||
+          path == AppRoutes.language ||
           path == AppRoutes.welcome ||
           path == AppRoutes.signIn ||
           path == AppRoutes.signUp;
 
       if (user == null) {
-        if (path == AppRoutes.loading) return AppRoutes.welcome;
+        if (path == AppRoutes.loading || path == AppRoutes.language) {
+          return AppRoutes.welcome;
+        }
         return isEntry ? null : AppRoutes.welcome;
       }
       // A guest may open sign-up to upgrade their account.
@@ -98,6 +116,10 @@ final routerProvider = Provider<GoRouter>((ref) {
       GoRoute(
         path: AppRoutes.loading,
         builder: (context, state) => const LoadingScreen(),
+      ),
+      GoRoute(
+        path: AppRoutes.language,
+        builder: (context, state) => const LanguageScreen(),
       ),
       GoRoute(
         path: AppRoutes.welcome,

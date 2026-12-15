@@ -9,6 +9,7 @@ import 'package:primallift/features/shell/presentation/widgets/glass_nav_bar.dar
 import 'package:primallift/features/workouts/presentation/workout_log_providers.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../../helpers/settings_prefs.dart';
 import '../auth/fake_auth_repository.dart';
 import '../workouts/fake_workout_repository.dart';
 
@@ -17,7 +18,7 @@ Future<void> _pumpApp(WidgetTester tester, FakeAuthRepository repo) async {
   tester.view.devicePixelRatio = 3;
   addTearDown(tester.view.reset);
 
-  SharedPreferences.setMockInitialValues({});
+  SharedPreferences.setMockInitialValues(languageChosenPrefs);
   final prefs = await SharedPreferences.getInstance();
 
   await tester.pumpWidget(

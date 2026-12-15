@@ -27,7 +27,6 @@ class SliverExerciseGrid extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
-    final language = Localizations.localeOf(context).languageCode;
 
     return switch (exercises) {
       AsyncData(:final value) when value.isEmpty => _Message(
@@ -46,7 +45,7 @@ class SliverExerciseGrid extends StatelessWidget {
           itemBuilder: (context, index) {
             final exercise = value[index];
             return ExerciseCard(
-              name: exercise.localizedName(language),
+              name: exercise.displayName,
               muscleLabel: exercise.primaryMuscle.label(l10n),
               iconAsset: exercise.primaryMuscle.iconAsset,
               image: exercise.image,

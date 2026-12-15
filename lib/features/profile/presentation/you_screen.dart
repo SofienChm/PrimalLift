@@ -16,7 +16,9 @@ import 'package:primallift/features/profile/presentation/widgets/profile_header.
 import 'package:primallift/features/profile/presentation/widgets/rest_time_sheet.dart';
 import 'package:primallift/features/profile/presentation/widgets/settings_card.dart';
 import 'package:primallift/features/profile/presentation/widgets/stat_tile.dart';
+import 'package:primallift/features/settings/domain/app_language.dart';
 import 'package:primallift/features/settings/domain/app_settings.dart';
+import 'package:primallift/features/settings/presentation/app_language_label.dart';
 import 'package:primallift/features/settings/presentation/settings_providers.dart';
 import 'package:primallift/features/workouts/domain/rest_timer.dart';
 import 'package:primallift/l10n/app_localizations.dart';
@@ -208,11 +210,7 @@ class YouScreen extends ConsumerWidget {
   }
 
   static String _languageLabel(AppLocalizations l10n, String? code) =>
-      switch (code) {
-        'en' => l10n.languageEnglish,
-        'fr' => l10n.languageFrench,
-        _ => l10n.languageSystem,
-      };
+      (AppLanguage.fromCode(code) ?? AppLanguage.english).nativeName(l10n);
 
   static String _themeLabel(AppLocalizations l10n, AppThemeMode mode) =>
       switch (mode) {
@@ -227,14 +225,14 @@ class YouScreen extends ConsumerWidget {
     AppLocalizations l10n,
     AppSettings settings,
   ) async {
-    final picked = await showOptionSheet<String?>(
+    final picked = await showOptionSheet<AppLanguage>(
       context,
       title: l10n.languageTitle,
-      selected: settings.languageCode,
+      selected:
+          AppLanguage.fromCode(settings.languageCode) ?? AppLanguage.english,
       options: [
-        SheetOption(null, l10n.languageSystem),
-        SheetOption('en', l10n.languageEnglish),
-        SheetOption('fr', l10n.languageFrench),
+        for (final language in AppLanguage.values)
+          SheetOption(language, language.nativeName(l10n)),
       ],
     );
     if (picked != null) {

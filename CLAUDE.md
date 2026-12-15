@@ -9,7 +9,7 @@ PrimalLift is a gym / workout tracking app for beginners, similar to Lyfta. iOS 
 - **Target user**: beginners. Prefer simple, guided UX over advanced options. Hide complexity by default.
 - **Monetization**: free for now, but code must allow a future premium tier. Gate features behind an `EntitlementService` interface (always returns "free" for now). Do not hardcode paywall logic in UI.
 - **Platforms**: iOS 15+ and Android 8+ (API 26+). Phone only, portrait locked. No tablet layouts. iOS is iPhone-only (`TARGETED_DEVICE_FAMILY = 1`, no `~ipad` keys): an iPad-capable app must support every orientation or Apple rejects the upload.
-- **Languages**: English (default) and French. All user-facing strings go through `l10n` (ARB files). No hardcoded strings in widgets.
+- **Languages**: English, French and Italian. All user-facing strings go through `l10n` (ARB files `app_en/fr/it.arb`). No hardcoded strings in widgets. On first launch the user picks the language (`LanguageScreen`, `/language`, shown while `AppSettings.languageCode` is null; preselects the device language, English otherwise; changeable in You > Preferences, no "system" option). **Exercise names always stay in English** whatever the language (`Exercise.displayName`; decided by the product owner).
 - **Units**: weight in kg (default) or lb, user-switchable. Body measurements in cm. Always store canonical units (kg, cm) in the database and convert only for display.
 - **Region**: global release. Follow GDPR-level privacy everywhere.
 - **Light app, data follows the account** (product owner goal): keep the install small (no bulky bundled media) and make everything a user with an account creates come back on a new phone.
@@ -225,7 +225,7 @@ There is no "workout session" entity: a workout is all sets logged on one local 
 6. Never commit or expose secrets. Never put real API keys in code, tests, or docs.
 7. Do not commit or push unless asked. Use Conventional Commits when asked.
 8. Keep changes small and focused. No drive-by refactors.
-9. Every user-facing string goes in the ARB files for both English and French.
+9. Every user-facing string goes in the ARB files for English, French and Italian.
 10. Prefer the simplest solution that fits the architecture. Explain trade-offs briefly when there are several.
 11. Do not invent brand assets, legal text, or medical/fitness claims. Flag them for the user.
 12. When requirements are unclear, ask one concise question instead of guessing.
@@ -235,7 +235,7 @@ There is no "workout session" entity: a workout is all sets logged on one local 
 1. Create Flutter project `primallift` with bundle/app ID (to decide, e.g. `com.primallift.app`), set min iOS 15 / Android API 26, lock portrait.
 2. Configure flavors (`dev`, `staging`, `prod`) for iOS and Android.
 3. Create three Firebase projects, add apps, enable Auth (email, Google, Apple, Anonymous), Firestore, Storage, Crashlytics, Analytics, App Check; upgrade to Blaze for Cloud Functions.
-4. Set up `very_good_analysis`, l10n (en, fr), theme, router, Riverpod bootstrap.
+4. Set up `very_good_analysis`, l10n (en, fr, it), theme, router, Riverpod bootstrap.
 5. Build auth feature: guest start, email, Google, Apple, guest-to-account linking, sign out, delete account.
 6. Build onboarding and settings (units, language, theme, privacy/consent, delete account, export data).
 7. Set up GitHub Actions + Fastlane for TestFlight and Play internal.

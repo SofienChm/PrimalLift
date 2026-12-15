@@ -5,6 +5,7 @@ import 'package:primallift/data/sync/doc_sync_marks.dart';
 import 'package:primallift/features/exercises/domain/equipment.dart';
 import 'package:primallift/features/settings/data/firebase_telemetry_gateway.dart';
 import 'package:primallift/features/settings/data/local_settings_repository.dart';
+import 'package:primallift/features/settings/domain/app_language.dart';
 import 'package:primallift/features/settings/domain/app_settings.dart';
 import 'package:primallift/features/settings/domain/settings_repository.dart';
 import 'package:primallift/features/settings/domain/telemetry_gateway.dart';
@@ -36,9 +37,8 @@ class SettingsNotifier extends Notifier<AppSettings> {
   Future<void> setThemeMode(AppThemeMode mode) =>
       _update(state.copyWith(themeMode: mode));
 
-  /// Pass null to follow the system language.
-  Future<void> setLanguage(String? languageCode) =>
-      _update(state.copyWith(languageCode: languageCode));
+  Future<void> setLanguage(AppLanguage language) =>
+      _update(state.copyWith(languageCode: language.code));
 
   Future<void> setAnalyticsConsent({required bool enabled}) async {
     await ref
@@ -89,7 +89,8 @@ final themeModeProvider = Provider<ThemeMode>(
   },
 );
 
-/// Null means "follow the system locale".
+/// Null until the user picks a language on first launch; the app then
+/// follows the system locale.
 final localeProvider = Provider<Locale?>((ref) {
   final code = ref.watch(settingsProvider.select((s) => s.languageCode));
   return code == null ? null : Locale(code);

@@ -108,7 +108,6 @@ class _SessionTile extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final theme = Theme.of(context);
     final l10n = AppLocalizations.of(context);
-    final language = Localizations.localeOf(context).languageCode;
     final unit = ref.watch(settingsProvider.select((s) => s.weightUnit));
     final exercise = this.exercise;
 
@@ -138,7 +137,7 @@ class _SessionTile extends ConsumerWidget {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(
-                      exercise?.localizedName(language) ?? session.exerciseId,
+                      exercise?.displayName ?? session.exerciseId,
                       style: theme.textTheme.titleSmall?.copyWith(
                         fontWeight: FontWeight.w600,
                       ),

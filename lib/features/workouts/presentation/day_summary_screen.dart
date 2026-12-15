@@ -109,13 +109,12 @@ class _Body extends ConsumerWidget {
     final theme = Theme.of(context);
     final l10n = AppLocalizations.of(context);
     final locale = Localizations.localeOf(context).toLanguageTag();
-    final language = Localizations.localeOf(context).languageCode;
     final unit = ref.watch(settingsProvider.select((s) => s.weightUnit));
     final exercises = {
       for (final e in ref.watch(exercisesProvider).value ?? const <Exercise>[])
         e.id: e,
     };
-    String name(String id) => exercises[id]?.localizedName(language) ?? id;
+    String name(String id) => exercises[id]?.displayName ?? id;
     final heading = theme.textTheme.titleMedium?.copyWith(
       fontWeight: FontWeight.w700,
     );

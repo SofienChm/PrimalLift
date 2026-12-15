@@ -107,7 +107,6 @@ class _ExerciseTile extends ConsumerWidget {
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
     final l10n = AppLocalizations.of(context);
-    final language = Localizations.localeOf(context).languageCode;
     final exercise = ref.watch(exerciseByIdProvider(item.exerciseId)).value;
 
     return InkWell(
@@ -137,7 +136,7 @@ class _ExerciseTile extends ConsumerWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Text(
-                    exercise?.localizedName(language) ?? '',
+                    exercise?.displayName ?? '',
                     maxLines: 2,
                     overflow: TextOverflow.ellipsis,
                     style: theme.textTheme.titleSmall?.copyWith(

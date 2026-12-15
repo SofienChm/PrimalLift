@@ -14,7 +14,7 @@ abstract class AppSettings with _$AppSettings {
     @Default(WeightUnit.kg) WeightUnit weightUnit,
     @Default(AppThemeMode.dark) AppThemeMode themeMode,
 
-    /// Null follows the system language.
+    /// Null until the user picks a language on first launch.
     String? languageCode,
     @Default(false) bool analyticsConsent,
     @Default(false) bool crashReportsConsent,

@@ -30,7 +30,8 @@ abstract class Exercise with _$Exercise {
 }
 
 extension ExerciseX on Exercise {
-  /// Name in [languageCode], falling back to English, then to the id.
-  String localizedName(String languageCode) =>
-      name[languageCode] ?? name['en'] ?? id;
+  /// Name shown everywhere in the app. Always English, whatever the app
+  /// language (decided by the product owner): gym exercise names are
+  /// commonly known in English. Falls back to the id.
+  String get displayName => name['en'] ?? id;
 }

@@ -154,13 +154,23 @@ class AppLocalizationsFr extends AppLocalizations {
   String get languageTitle => 'Langue';
 
   @override
-  String get languageSystem => 'Langue du système';
-
-  @override
   String get languageEnglish => 'English';
 
   @override
   String get languageFrench => 'Français';
+
+  @override
+  String get languageItalian => 'Italiano';
+
+  @override
+  String get languagePickerTitle => 'Choisis ta langue';
+
+  @override
+  String get languagePickerBody =>
+      'Tu pourras la changer plus tard dans Toi > Préférences. Les noms des exercices restent en anglais.';
+
+  @override
+  String get languageContinue => 'Continuer';
 
   @override
   String get appearanceTitle => 'Apparence';

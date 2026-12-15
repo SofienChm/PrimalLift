@@ -4,6 +4,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:primallift/core/units/weight_unit.dart';
 import 'package:primallift/features/exercises/domain/equipment.dart';
 import 'package:primallift/features/settings/data/local_settings_repository.dart';
+import 'package:primallift/features/settings/domain/app_language.dart';
 import 'package:primallift/features/settings/domain/app_settings.dart';
 import 'package:primallift/features/settings/presentation/settings_providers.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -27,7 +28,7 @@ Future<(ProviderContainer, FakeTelemetryGateway, SharedPreferences)> _setup([
 }
 
 void main() {
-  test('defaults: dark, kg, system language, telemetry off', () async {
+  test('defaults: dark, kg, no language chosen yet, telemetry off', () async {
     final (container, _, _) = await _setup();
     final settings = container.read(settingsProvider);
 
@@ -45,7 +46,7 @@ void main() {
     final notifier = container.read(settingsProvider.notifier);
 
     await notifier.setWeightUnit(WeightUnit.lb);
-    await notifier.setLanguage('fr');
+    await notifier.setLanguage(AppLanguage.french);
     await notifier.setThemeMode(AppThemeMode.light);
 
     final reloaded = LocalSettingsRepository(prefs).load();
@@ -56,14 +57,15 @@ void main() {
     expect(container.read(themeModeProvider), ThemeMode.light);
   });
 
-  test('language can be reset to the system default', () async {
+  test('Italian can be chosen', () async {
     final (container, _, _) = await _setup();
-    final notifier = container.read(settingsProvider.notifier);
 
-    await notifier.setLanguage('fr');
-    await notifier.setLanguage(null);
+    await container
+        .read(settingsProvider.notifier)
+        .setLanguage(AppLanguage.italian);
 
-    expect(container.read(localeProvider), isNull);
+    expect(container.read(settingsProvider).languageCode, 'it');
+    expect(container.read(localeProvider), const Locale('it'));
   });
 
   test('consent switches update the telemetry gateway', () async {
