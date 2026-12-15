@@ -124,6 +124,10 @@ class _NumberField extends StatelessWidget {
     return TextFormField(
       initialValue: value,
       onChanged: onChanged,
+      // Number pads have no "done" key: any tap outside the fields (screen,
+      // check or remove button) closes the keyboard. Tapping another field
+      // is not "outside", so moving between fields keeps it open.
+      onTapOutside: (_) => FocusManager.instance.primaryFocus?.unfocus(),
       textAlign: TextAlign.center,
       textInputAction: TextInputAction.next,
       keyboardType: TextInputType.numberWithOptions(decimal: decimal),
