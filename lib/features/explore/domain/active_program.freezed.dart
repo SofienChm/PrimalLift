@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'active_program.dart';
@@ -9,6 +9,7 @@ part of 'active_program.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $ActiveProgramCopyWith<ActiveProgram> get copyWith => _$ActiveProgramCopyWithImp
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ActiveProgram&&(identical(other.programId, programId) || other.programId == programId)&&(identical(other.startedOn, startedOn) || other.startedOn == startedOn));
+  final _this = this as ActiveProgram;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ActiveProgram&&(identical(other.programId, _this.programId) || other.programId == _this.programId)&&(identical(other.startedOn, _this.startedOn) || other.startedOn == _this.startedOn));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,programId,startedOn);
+int get hashCode {
+  final _this = this as ActiveProgram;
+  return Object.hash(runtimeType,_this.programId,_this.startedOn);
+}
 
 @override
 String toString() {
-  return 'ActiveProgram(programId: $programId, startedOn: $startedOn)';
+  final _this = this as ActiveProgram;
+  return 'ActiveProgram(programId: ${_this.programId}, startedOn: ${_this.startedOn})';
 }
 
 
@@ -67,7 +73,7 @@ class _$ActiveProgramCopyWithImpl<$Res>
 /// Create a copy of ActiveProgram
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? programId = null,Object? startedOn = null,}) {
-  return _then(_self.copyWith(
+  return _then(ActiveProgram(
 programId: null == programId ? _self.programId : programId // ignore: cast_nullable_to_non_nullable
 as String,startedOn: null == startedOn ? _self.startedOn : startedOn // ignore: cast_nullable_to_non_nullable
 as DateTime,
@@ -231,16 +237,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ActiveProgram&&(identical(other.programId, programId) || other.programId == programId)&&(identical(other.startedOn, startedOn) || other.startedOn == startedOn));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ActiveProgram&&(identical(other.programId, programId) || other.programId == programId)&&(identical(other.startedOn, startedOn) || other.startedOn == startedOn));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,programId,startedOn);
+int get hashCode {
+    return Object.hash(runtimeType,programId,startedOn);
+}
 
 @override
 String toString() {
-  return 'ActiveProgram(programId: $programId, startedOn: $startedOn)';
+    return 'ActiveProgram(programId: $programId, startedOn: $startedOn)';
 }
 
 

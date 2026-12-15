@@ -31,6 +31,11 @@ android {
         versionName = flutter.versionName
     }
 
+    // AGP 9 turns resValue off by default; the flavors use it for app_name.
+    buildFeatures {
+        resValues = true
+    }
+
     flavorDimensions += "env"
     productFlavors {
         create("dev") {

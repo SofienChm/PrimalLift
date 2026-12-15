@@ -8,7 +8,7 @@ PrimalLift is a gym / workout tracking app for beginners, similar to Lyfta. iOS 
 
 - **Target user**: beginners. Prefer simple, guided UX over advanced options. Hide complexity by default.
 - **Monetization**: free for now, but code must allow a future premium tier. Gate features behind an `EntitlementService` interface (always returns "free" for now). Do not hardcode paywall logic in UI.
-- **Platforms**: iOS 15+ and Android 8+ (API 26+). Phone only, portrait locked. No tablet layouts.
+- **Platforms**: iOS 15+ and Android 8+ (API 26+). Phone only, portrait locked. No tablet layouts. iOS is iPhone-only (`TARGETED_DEVICE_FAMILY = 1`, no `~ipad` keys): an iPad-capable app must support every orientation or Apple rejects the upload.
 - **Languages**: English (default) and French. All user-facing strings go through `l10n` (ARB files). No hardcoded strings in widgets.
 - **Units**: weight in kg (default) or lb, user-switchable. Body measurements in cm. Always store canonical units (kg, cm) in the database and convert only for display.
 - **Region**: global release. Follow GDPR-level privacy everywhere.
@@ -22,10 +22,10 @@ PrimalLift is a gym / workout tracking app for beginners, similar to Lyfta. iOS 
 | Framework | Flutter (stable channel), Dart null-safe |
 | State management | Riverpod 3, hand-written providers (no `riverpod_generator`: it conflicts with Flutter 3.35) |
 | Font | Inter (bundled in `assets/fonts/`, OFL license), never loaded from the network |
-| Toolchain | Flutter 3.35.4 / Dart 3.9.2. Pin codegen packages (`build_runner`, `freezed`, `json_serializable`, `json_annotation`) to versions compatible with it. Upgrading Flutter is a separate task: ask first |
+| Toolchain | Flutter 3.50.3 / Dart 3.14.3, installed side by side in `C:\tools\flutter-3.50.3` (the default `C:\tools\flutter` stays 3.35.4 for the owner's other apps; point the IDE's Flutter SDK path for this project at 3.50.3). Codegen: `build_runner` 2.17, `freezed` 4, `json_serializable` 6.15, `drift_dev` 2.36 (older ones crash on the 3.50 SDK). Upgraded because current Firebase plugins need Flutter ≥ 3.38 on iOS. Flutter 3.47+ deprecates `package:flutter/material.dart` in favour of `material_ui` / `cupertino_ui` (97 analyzer infos, migration not done yet: ask before adding those packages). Upgrading Flutter is a separate task: ask first |
 | App ID | `com.primallift.app` (flavors add `.dev` / `.staging` suffixes) |
 | Firebase init | Dart-only via `lib/firebase/firebase_options_<flavor>.dart` (not secret, committed). No `google-services.json` / plist files. Projects: `primallift-dev`, `primallift-staging`, `primallift-prod` |
-| Android build | Kotlin Gradle plugin 2.3.0 (Firebase libs need it). Flavors `dev`/`staging`/`prod` in `android/app/build.gradle.kts`. Build: `flutter build apk --flavor dev -t lib/main_dev.dart` |
+| Android build | Gradle 9.5.0, Android Gradle plugin 9.3.1, Kotlin Gradle plugin 2.4.20 (minimums for Flutter 3.50: 9.3.1 / 9.1.1 / 2.4.10). AGP 9 needs `buildFeatures.resValues = true` (flavors set `app_name`); `android.builtInKotlin=false` and `android.newDsl=false` in `gradle.properties` were added by the Flutter migrator. Flavors `dev`/`staging`/`prod` in `android/app/build.gradle.kts`. Build: `flutter build apk --flavor dev -t lib/main_dev.dart` |
 | Branding | Logo source `assets/branding/logo_source.svg` (red `#FF3B30` outline art, man and woman with dumbbells). PNGs in `assets/branding/`. Splash config in `flutter_native_splash.yaml`; regenerate with `dart run flutter_native_splash:create`, then check that `android:screenOrientation="portrait"` is still in `AndroidManifest.xml` (the tool removes it) |
 | iOS flavors | Not configured yet. Bundle IDs registered in Firebase: `com.primallift.app(.dev/.staging)`. To be done with Xcode schemes/xcconfig and verified in CI (macOS runner) |
 | Navigation | go_router |
@@ -38,7 +38,7 @@ PrimalLift is a gym / workout tracking app for beginners, similar to Lyfta. iOS 
 | Charts | fl_chart |
 | Lint | `very_good_analysis` |
 | Env/flavors | `dev`, `staging`, `prod` flavors, one Firebase project each |
-| CI/CD | GitHub Actions, deploy iOS to TestFlight, Android to internal testing. iOS: `.github/workflows/ios-testflight.yml` (no Fastlane, same approach as the owner's other apps), builds prod `com.primallift.app` from `lib/main_prod.dart` on push to `main` or manual run. Signing reuses the team's existing Apple Distribution certificate (never revoke it: other apps use it) with a PrimalLift App Store profile; secrets `APPSTORE_KEY_ID`, `APPSTORE_ISSUER_ID`, `APPSTORE_PRIVATE_KEY`, `BUILD_CERTIFICATE_BASE64`, `P12_PASSWORD`, `BUILD_PROVISION_PROFILE_BASE64`, `KEYCHAIN_PASSWORD`, `TEAM_ID`. `ios/Podfile` is committed (iOS 15) and sets `$FirebaseSDKVersion = '12.19.0'`: `firebase_core` pins 12.19.3, but FirebaseAnalytics 12.19.3 is not on CocoaPods, and the SPM route needs a `FlutterFramework` package that Flutter 3.35 does not generate (SPM stays off in CI). Remove the override when Flutter is upgraded (12.19.3 carries a Firestore security fix) |
+| CI/CD | GitHub Actions, deploy iOS to TestFlight, Android to internal testing. iOS: `.github/workflows/ios-testflight.yml` (no Fastlane, same approach as the owner's other apps), builds prod `com.primallift.app` from `lib/main_prod.dart` on push to `main` or manual run. Signing reuses the team's existing Apple Distribution certificate (never revoke it: other apps use it) with a PrimalLift App Store profile; secrets `APPSTORE_KEY_ID`, `APPSTORE_ISSUER_ID`, `APPSTORE_PRIVATE_KEY`, `BUILD_CERTIFICATE_BASE64`, `P12_PASSWORD`, `BUILD_PROVISION_PROFILE_BASE64`, `KEYCHAIN_PASSWORD`, `TEAM_ID`. Works end to end (first TestFlight build installed on 2026-12-15; App Store Connect app "PrimalLift", Apple ID 6847166244, SKU `primallift`, internal testing group). Upload uses `xcrun altool` directly and fails the job when Apple rejects the build (the `apple-actions/upload-testflight-build` action reported success on a rejected build). Build number = GitHub run number. Signing certificate and App Store profile expire 2027-10-01: renew both and update the secrets (here and in the owner's other apps) before then. Apple requires the iOS 27 SDK (Xcode 27) for uploads from April 2027 (warning ITMS-90725): move CI to a runner with Xcode 27 before then. `ios/Podfile` is committed (iOS 15). Swift Package Manager is on: the Firebase iOS SDK pinned by `firebase_core` (12.19.3) is not fully published to CocoaPods; plugins without SPM support still use CocoaPods. Do not add a `$FirebaseSDKVersion` override |
 
 ## 3. Architecture
 
@@ -212,7 +212,7 @@ There is no "workout session" entity: a workout is all sets logged on one local 
 - Never commit directly to `main`, never force-push `main`, never skip hooks.
 - PR requirements: `flutter analyze` clean, `dart format` clean, all tests pass, description of what/why, screenshots for UI changes.
 - CI (GitHub Actions) on every PR: format check, analyze, tests with coverage, build check. On merge to `main`: build and deploy `staging`. On version tag `v*`: build and deploy `prod` (TestFlight + Play internal track).
-- iOS builds run on a macOS runner with Fastlane and App Store Connect API key. Versioning via `pubspec.yaml` (`version: x.y.z+build`), build number from the CI run number.
+- iOS builds run on a macOS runner (`macos-15-intel`, arm64 queue was saturated) with an App Store Connect API key, no Fastlane. Versioning via `pubspec.yaml` (`version: x.y.z+build`), build number from the CI run number.
 - Three Firebase projects: `primallift-dev`, `primallift-staging`, `primallift-prod`. Selected by flavor. Never point dev builds at prod.
 
 ## 11. Rules for Claude

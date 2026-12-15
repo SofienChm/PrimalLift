@@ -30,15 +30,16 @@ jobs:
 
       - uses: subosito/flutter-action@v2
         with:
-          flutter-version: 3.35.4
+          flutter-version: 3.50.3
           channel: stable
           cache: true
 
-      # Flutter 3.35 does not generate the FlutterFramework Swift package the
-      # Firebase plugins need, so everything goes through CocoaPods (see the
-      # Firebase version note in ios/Podfile).
-      - name: Disable Swift Package Manager
-        run: flutter config --no-enable-swift-package-manager
+      # Firebase iOS SDK 12.19.3 (pinned by firebase_core) is published for
+      # Swift Package Manager only. SPM is the default on this Flutter; set it
+      # explicitly so a stale runner config cannot turn it off. Plugins without
+      # SPM support still go through CocoaPods.
+      - name: Enable Swift Package Manager
+        run: flutter config --enable-swift-package-manager
 
       - name: Install Flutter dependencies
         run: flutter pub get
@@ -163,13 +164,27 @@ jobs:
           fi
           echo "IPA_PATH=$IPA" >> $GITHUB_ENV
 
+      # altool directly instead of a third-party action: that action reported
+      # success while Apple had rejected the build. Fail on any upload error.
       - name: Upload to TestFlight
-        uses: apple-actions/upload-testflight-build@v3
-        with:
-          app-path: ${{ env.IPA_PATH }}
-          issuer-id: ${{ secrets.APPSTORE_ISSUER_ID }}
-          api-key-id: ${{ secrets.APPSTORE_KEY_ID }}
-          api-private-key: ${{ secrets.APPSTORE_PRIVATE_KEY }}
+        env:
+          APPSTORE_KEY_ID: ${{ secrets.APPSTORE_KEY_ID }}
+          APPSTORE_ISSUER_ID: ${{ secrets.APPSTORE_ISSUER_ID }}
+          APPSTORE_PRIVATE_KEY: ${{ secrets.APPSTORE_PRIVATE_KEY }}
+        run: |
+          mkdir -p ~/.appstoreconnect/private_keys
+          KEY_FILE=~/.appstoreconnect/private_keys/AuthKey_${APPSTORE_KEY_ID}.p8
+          printf '%s\n' "$APPSTORE_PRIVATE_KEY" > "$KEY_FILE"
+          set +e
+          xcrun altool --upload-app --type ios --file "$IPA_PATH" \
+            --apiKey "$APPSTORE_KEY_ID" --apiIssuer "$APPSTORE_ISSUER_ID" 2>&1 | tee $RUNNER_TEMP/upload.log
+          STATUS=${PIPESTATUS[0]}
+          set -e
+          rm -f "$KEY_FILE"
+          if [ $STATUS -ne 0 ] || grep -qE "UPLOAD FAILED|ERROR ITMS|Validation failed" $RUNNER_TEMP/upload.log; then
+            echo "::error::Apple rejected the upload (see the log above)"
+            exit 1
+          fi
 
       - name: Cleanup keychain
         if: always()
