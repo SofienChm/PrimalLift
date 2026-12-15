@@ -30,15 +30,16 @@ jobs:
 
       - uses: subosito/flutter-action@v2
         with:
-          flutter-version: 3.35.4
+          flutter-version: 3.50.3
           channel: stable
           cache: true
 
-      # Flutter 3.35 does not generate the FlutterFramework Swift package the
-      # Firebase plugins need, so everything goes through CocoaPods (see the
-      # Firebase version note in ios/Podfile).
-      - name: Disable Swift Package Manager
-        run: flutter config --no-enable-swift-package-manager
+      # Firebase iOS SDK 12.19.3 (pinned by firebase_core) is published for
+      # Swift Package Manager only. SPM is the default on this Flutter; set it
+      # explicitly so a stale runner config cannot turn it off. Plugins without
+      # SPM support still go through CocoaPods.
+      - name: Enable Swift Package Manager
+        run: flutter config --enable-swift-package-manager
 
       - name: Install Flutter dependencies
         run: flutter pub get

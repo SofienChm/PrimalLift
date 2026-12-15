@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'exercise.dart';
@@ -9,6 +9,7 @@ part of 'exercise.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -32,16 +33,21 @@ $ExerciseCopyWith<Exercise> get copyWith => _$ExerciseCopyWithImpl<Exercise>(thi
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is Exercise&&(identical(other.id, id) || other.id == id)&&const DeepCollectionEquality().equals(other.name, name)&&(identical(other.primaryMuscle, primaryMuscle) || other.primaryMuscle == primaryMuscle)&&const DeepCollectionEquality().equals(other.equipment, equipment)&&(identical(other.image, image) || other.image == image)&&(identical(other.video, video) || other.video == video));
+  final _this = this as Exercise;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is Exercise&&(identical(other.id, _this.id) || other.id == _this.id)&&const DeepCollectionEquality().equals(other.name, _this.name)&&(identical(other.primaryMuscle, _this.primaryMuscle) || other.primaryMuscle == _this.primaryMuscle)&&const DeepCollectionEquality().equals(other.equipment, _this.equipment)&&(identical(other.image, _this.image) || other.image == _this.image)&&(identical(other.video, _this.video) || other.video == _this.video));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,const DeepCollectionEquality().hash(name),primaryMuscle,const DeepCollectionEquality().hash(equipment),image,video);
+int get hashCode {
+  final _this = this as Exercise;
+  return Object.hash(runtimeType,_this.id,const DeepCollectionEquality().hash(_this.name),_this.primaryMuscle,const DeepCollectionEquality().hash(_this.equipment),_this.image,_this.video);
+}
 
 @override
 String toString() {
-  return 'Exercise(id: $id, name: $name, primaryMuscle: $primaryMuscle, equipment: $equipment, image: $image, video: $video)';
+  final _this = this as Exercise;
+  return 'Exercise(id: ${_this.id}, name: ${_this.name}, primaryMuscle: ${_this.primaryMuscle}, equipment: ${_this.equipment}, image: ${_this.image}, video: ${_this.video})';
 }
 
 
@@ -70,7 +76,7 @@ class _$ExerciseCopyWithImpl<$Res>
 /// Create a copy of Exercise
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? name = null,Object? primaryMuscle = null,Object? equipment = null,Object? image = freezed,Object? video = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(Exercise(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
 as Map<String, String>,primaryMuscle: null == primaryMuscle ? _self.primaryMuscle : primaryMuscle // ignore: cast_nullable_to_non_nullable
@@ -218,7 +224,7 @@ return $default(_that.id,_that.name,_that.primaryMuscle,_that.equipment,_that.im
 @JsonSerializable()
 
 class _Exercise implements Exercise {
-  const _Exercise({required this.id, required final  Map<String, String> name, required this.primaryMuscle, final  List<Equipment> equipment = const <Equipment>[], this.image, this.video}): _name = name,_equipment = equipment;
+  const _Exercise({required this.id, required  Map<String, String> name, required this.primaryMuscle,  List<Equipment> equipment = const <Equipment>[], this.image, this.video}): _name = name,_equipment = equipment;
   factory _Exercise.fromJson(Map<String, dynamic> json) => _$ExerciseFromJson(json);
 
 @override final  String id;
@@ -259,16 +265,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Exercise&&(identical(other.id, id) || other.id == id)&&const DeepCollectionEquality().equals(other._name, _name)&&(identical(other.primaryMuscle, primaryMuscle) || other.primaryMuscle == primaryMuscle)&&const DeepCollectionEquality().equals(other._equipment, _equipment)&&(identical(other.image, image) || other.image == image)&&(identical(other.video, video) || other.video == video));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _Exercise&&(identical(other.id, id) || other.id == id)&&const DeepCollectionEquality().equals(other.name, _name)&&(identical(other.primaryMuscle, primaryMuscle) || other.primaryMuscle == primaryMuscle)&&const DeepCollectionEquality().equals(other.equipment, _equipment)&&(identical(other.image, image) || other.image == image)&&(identical(other.video, video) || other.video == video));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,const DeepCollectionEquality().hash(_name),primaryMuscle,const DeepCollectionEquality().hash(_equipment),image,video);
+int get hashCode {
+    return Object.hash(runtimeType,id,const DeepCollectionEquality().hash(_name),primaryMuscle,const DeepCollectionEquality().hash(_equipment),image,video);
+}
 
 @override
 String toString() {
-  return 'Exercise(id: $id, name: $name, primaryMuscle: $primaryMuscle, equipment: $equipment, image: $image, video: $video)';
+    return 'Exercise(id: $id, name: $name, primaryMuscle: $primaryMuscle, equipment: $equipment, image: $image, video: $video)';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'workout_set.dart';
@@ -9,6 +9,7 @@ part of 'workout_set.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -27,16 +28,21 @@ $WorkoutSetCopyWith<WorkoutSet> get copyWith => _$WorkoutSetCopyWithImpl<Workout
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is WorkoutSet&&(identical(other.id, id) || other.id == id)&&(identical(other.exerciseId, exerciseId) || other.exerciseId == exerciseId)&&(identical(other.day, day) || other.day == day)&&(identical(other.setIndex, setIndex) || other.setIndex == setIndex)&&(identical(other.weightKg, weightKg) || other.weightKg == weightKg)&&(identical(other.reps, reps) || other.reps == reps));
+  final _this = this as WorkoutSet;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is WorkoutSet&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.exerciseId, _this.exerciseId) || other.exerciseId == _this.exerciseId)&&(identical(other.day, _this.day) || other.day == _this.day)&&(identical(other.setIndex, _this.setIndex) || other.setIndex == _this.setIndex)&&(identical(other.weightKg, _this.weightKg) || other.weightKg == _this.weightKg)&&(identical(other.reps, _this.reps) || other.reps == _this.reps));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,id,exerciseId,day,setIndex,weightKg,reps);
+int get hashCode {
+  final _this = this as WorkoutSet;
+  return Object.hash(runtimeType,_this.id,_this.exerciseId,_this.day,_this.setIndex,_this.weightKg,_this.reps);
+}
 
 @override
 String toString() {
-  return 'WorkoutSet(id: $id, exerciseId: $exerciseId, day: $day, setIndex: $setIndex, weightKg: $weightKg, reps: $reps)';
+  final _this = this as WorkoutSet;
+  return 'WorkoutSet(id: ${_this.id}, exerciseId: ${_this.exerciseId}, day: ${_this.day}, setIndex: ${_this.setIndex}, weightKg: ${_this.weightKg}, reps: ${_this.reps})';
 }
 
 
@@ -65,7 +71,7 @@ class _$WorkoutSetCopyWithImpl<$Res>
 /// Create a copy of WorkoutSet
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? exerciseId = null,Object? day = null,Object? setIndex = null,Object? weightKg = null,Object? reps = null,}) {
-  return _then(_self.copyWith(
+  return _then(WorkoutSet(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,exerciseId: null == exerciseId ? _self.exerciseId : exerciseId // ignore: cast_nullable_to_non_nullable
 as String,day: null == day ? _self.day : day // ignore: cast_nullable_to_non_nullable
@@ -235,16 +241,18 @@ _$WorkoutSetCopyWith<_WorkoutSet> get copyWith => __$WorkoutSetCopyWithImpl<_Wor
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _WorkoutSet&&(identical(other.id, id) || other.id == id)&&(identical(other.exerciseId, exerciseId) || other.exerciseId == exerciseId)&&(identical(other.day, day) || other.day == day)&&(identical(other.setIndex, setIndex) || other.setIndex == setIndex)&&(identical(other.weightKg, weightKg) || other.weightKg == weightKg)&&(identical(other.reps, reps) || other.reps == reps));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _WorkoutSet&&(identical(other.id, id) || other.id == id)&&(identical(other.exerciseId, exerciseId) || other.exerciseId == exerciseId)&&(identical(other.day, day) || other.day == day)&&(identical(other.setIndex, setIndex) || other.setIndex == setIndex)&&(identical(other.weightKg, weightKg) || other.weightKg == weightKg)&&(identical(other.reps, reps) || other.reps == reps));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,id,exerciseId,day,setIndex,weightKg,reps);
+int get hashCode {
+    return Object.hash(runtimeType,id,exerciseId,day,setIndex,weightKg,reps);
+}
 
 @override
 String toString() {
-  return 'WorkoutSet(id: $id, exerciseId: $exerciseId, day: $day, setIndex: $setIndex, weightKg: $weightKg, reps: $reps)';
+    return 'WorkoutSet(id: $id, exerciseId: $exerciseId, day: $day, setIndex: $setIndex, weightKg: $weightKg, reps: $reps)';
 }
 
 

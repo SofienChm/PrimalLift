@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'app_settings.dart';
@@ -9,6 +9,7 @@ part of 'app_settings.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -36,16 +37,21 @@ $AppSettingsCopyWith<AppSettings> get copyWith => _$AppSettingsCopyWithImpl<AppS
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is AppSettings&&(identical(other.weightUnit, weightUnit) || other.weightUnit == weightUnit)&&(identical(other.themeMode, themeMode) || other.themeMode == themeMode)&&(identical(other.languageCode, languageCode) || other.languageCode == languageCode)&&(identical(other.analyticsConsent, analyticsConsent) || other.analyticsConsent == analyticsConsent)&&(identical(other.crashReportsConsent, crashReportsConsent) || other.crashReportsConsent == crashReportsConsent)&&(identical(other.restSeconds, restSeconds) || other.restSeconds == restSeconds)&&(identical(other.restAlertsAsked, restAlertsAsked) || other.restAlertsAsked == restAlertsAsked)&&(identical(other.summaryGuestPromptShown, summaryGuestPromptShown) || other.summaryGuestPromptShown == summaryGuestPromptShown)&&const DeepCollectionEquality().equals(other.homeEquipment, homeEquipment));
+  final _this = this as AppSettings;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is AppSettings&&(identical(other.weightUnit, _this.weightUnit) || other.weightUnit == _this.weightUnit)&&(identical(other.themeMode, _this.themeMode) || other.themeMode == _this.themeMode)&&(identical(other.languageCode, _this.languageCode) || other.languageCode == _this.languageCode)&&(identical(other.analyticsConsent, _this.analyticsConsent) || other.analyticsConsent == _this.analyticsConsent)&&(identical(other.crashReportsConsent, _this.crashReportsConsent) || other.crashReportsConsent == _this.crashReportsConsent)&&(identical(other.restSeconds, _this.restSeconds) || other.restSeconds == _this.restSeconds)&&(identical(other.restAlertsAsked, _this.restAlertsAsked) || other.restAlertsAsked == _this.restAlertsAsked)&&(identical(other.summaryGuestPromptShown, _this.summaryGuestPromptShown) || other.summaryGuestPromptShown == _this.summaryGuestPromptShown)&&const DeepCollectionEquality().equals(other.homeEquipment, _this.homeEquipment));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,weightUnit,themeMode,languageCode,analyticsConsent,crashReportsConsent,restSeconds,restAlertsAsked,summaryGuestPromptShown,const DeepCollectionEquality().hash(homeEquipment));
+int get hashCode {
+  final _this = this as AppSettings;
+  return Object.hash(runtimeType,_this.weightUnit,_this.themeMode,_this.languageCode,_this.analyticsConsent,_this.crashReportsConsent,_this.restSeconds,_this.restAlertsAsked,_this.summaryGuestPromptShown,const DeepCollectionEquality().hash(_this.homeEquipment));
+}
 
 @override
 String toString() {
-  return 'AppSettings(weightUnit: $weightUnit, themeMode: $themeMode, languageCode: $languageCode, analyticsConsent: $analyticsConsent, crashReportsConsent: $crashReportsConsent, restSeconds: $restSeconds, restAlertsAsked: $restAlertsAsked, summaryGuestPromptShown: $summaryGuestPromptShown, homeEquipment: $homeEquipment)';
+  final _this = this as AppSettings;
+  return 'AppSettings(weightUnit: ${_this.weightUnit}, themeMode: ${_this.themeMode}, languageCode: ${_this.languageCode}, analyticsConsent: ${_this.analyticsConsent}, crashReportsConsent: ${_this.crashReportsConsent}, restSeconds: ${_this.restSeconds}, restAlertsAsked: ${_this.restAlertsAsked}, summaryGuestPromptShown: ${_this.summaryGuestPromptShown}, homeEquipment: ${_this.homeEquipment})';
 }
 
 
@@ -74,7 +80,7 @@ class _$AppSettingsCopyWithImpl<$Res>
 /// Create a copy of AppSettings
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? weightUnit = null,Object? themeMode = null,Object? languageCode = freezed,Object? analyticsConsent = null,Object? crashReportsConsent = null,Object? restSeconds = null,Object? restAlertsAsked = null,Object? summaryGuestPromptShown = null,Object? homeEquipment = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(AppSettings(
 weightUnit: null == weightUnit ? _self.weightUnit : weightUnit // ignore: cast_nullable_to_non_nullable
 as WeightUnit,themeMode: null == themeMode ? _self.themeMode : themeMode // ignore: cast_nullable_to_non_nullable
 as AppThemeMode,languageCode: freezed == languageCode ? _self.languageCode : languageCode // ignore: cast_nullable_to_non_nullable
@@ -225,7 +231,7 @@ return $default(_that.weightUnit,_that.themeMode,_that.languageCode,_that.analyt
 @JsonSerializable()
 
 class _AppSettings implements AppSettings {
-  const _AppSettings({this.weightUnit = WeightUnit.kg, this.themeMode = AppThemeMode.dark, this.languageCode, this.analyticsConsent = false, this.crashReportsConsent = false, this.restSeconds = 90, this.restAlertsAsked = false, this.summaryGuestPromptShown = false, final  List<Equipment>? homeEquipment}): _homeEquipment = homeEquipment;
+  const _AppSettings({this.weightUnit = WeightUnit.kg, this.themeMode = AppThemeMode.dark, this.languageCode, this.analyticsConsent = false, this.crashReportsConsent = false, this.restSeconds = 90, this.restAlertsAsked = false, this.summaryGuestPromptShown = false,  List<Equipment>? homeEquipment}): _homeEquipment = homeEquipment;
   factory _AppSettings.fromJson(Map<String, dynamic> json) => _$AppSettingsFromJson(json);
 
 @override@JsonKey() final  WeightUnit weightUnit;
@@ -269,16 +275,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _AppSettings&&(identical(other.weightUnit, weightUnit) || other.weightUnit == weightUnit)&&(identical(other.themeMode, themeMode) || other.themeMode == themeMode)&&(identical(other.languageCode, languageCode) || other.languageCode == languageCode)&&(identical(other.analyticsConsent, analyticsConsent) || other.analyticsConsent == analyticsConsent)&&(identical(other.crashReportsConsent, crashReportsConsent) || other.crashReportsConsent == crashReportsConsent)&&(identical(other.restSeconds, restSeconds) || other.restSeconds == restSeconds)&&(identical(other.restAlertsAsked, restAlertsAsked) || other.restAlertsAsked == restAlertsAsked)&&(identical(other.summaryGuestPromptShown, summaryGuestPromptShown) || other.summaryGuestPromptShown == summaryGuestPromptShown)&&const DeepCollectionEquality().equals(other._homeEquipment, _homeEquipment));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _AppSettings&&(identical(other.weightUnit, weightUnit) || other.weightUnit == weightUnit)&&(identical(other.themeMode, themeMode) || other.themeMode == themeMode)&&(identical(other.languageCode, languageCode) || other.languageCode == languageCode)&&(identical(other.analyticsConsent, analyticsConsent) || other.analyticsConsent == analyticsConsent)&&(identical(other.crashReportsConsent, crashReportsConsent) || other.crashReportsConsent == crashReportsConsent)&&(identical(other.restSeconds, restSeconds) || other.restSeconds == restSeconds)&&(identical(other.restAlertsAsked, restAlertsAsked) || other.restAlertsAsked == restAlertsAsked)&&(identical(other.summaryGuestPromptShown, summaryGuestPromptShown) || other.summaryGuestPromptShown == summaryGuestPromptShown)&&const DeepCollectionEquality().equals(other.homeEquipment, _homeEquipment));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,weightUnit,themeMode,languageCode,analyticsConsent,crashReportsConsent,restSeconds,restAlertsAsked,summaryGuestPromptShown,const DeepCollectionEquality().hash(_homeEquipment));
+int get hashCode {
+    return Object.hash(runtimeType,weightUnit,themeMode,languageCode,analyticsConsent,crashReportsConsent,restSeconds,restAlertsAsked,summaryGuestPromptShown,const DeepCollectionEquality().hash(_homeEquipment));
+}
 
 @override
 String toString() {
-  return 'AppSettings(weightUnit: $weightUnit, themeMode: $themeMode, languageCode: $languageCode, analyticsConsent: $analyticsConsent, crashReportsConsent: $crashReportsConsent, restSeconds: $restSeconds, restAlertsAsked: $restAlertsAsked, summaryGuestPromptShown: $summaryGuestPromptShown, homeEquipment: $homeEquipment)';
+    return 'AppSettings(weightUnit: $weightUnit, themeMode: $themeMode, languageCode: $languageCode, analyticsConsent: $analyticsConsent, crashReportsConsent: $crashReportsConsent, restSeconds: $restSeconds, restAlertsAsked: $restAlertsAsked, summaryGuestPromptShown: $summaryGuestPromptShown, homeEquipment: $homeEquipment)';
 }
 
 
