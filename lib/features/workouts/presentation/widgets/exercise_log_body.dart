@@ -1,8 +1,10 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:intl/intl.dart';
 import 'package:primallift/core/theme/app_spacing.dart';
 import 'package:primallift/core/units/weight_unit.dart';
 import 'package:primallift/features/exercises/domain/exercise.dart';
+import 'package:primallift/features/exercises/presentation/exercise_media_providers.dart';
 import 'package:primallift/features/exercises/presentation/muscle_group_ui.dart';
 import 'package:primallift/features/exercises/presentation/widgets/exercise_media.dart';
 import 'package:primallift/features/exercises/presentation/widgets/exercise_video_dialog.dart';
@@ -61,14 +63,20 @@ class ExerciseLogBody extends StatelessWidget {
                 borderRadius: BorderRadius.circular(AppSpacing.radiusCard),
                 child: SizedBox.square(
                   dimension: 72,
-                  child: PlayableExerciseMedia(
-                    video: exercise.video,
-                    title: exercise.localizedName(
-                      Localizations.localeOf(context).languageCode,
-                    ),
-                    media: ExerciseMedia(
-                      image: exercise.image,
-                      iconAsset: exercise.primaryMuscle.iconAsset,
+                  // The play badge shows once the video is on the device.
+                  child: Consumer(
+                    builder: (context, ref, _) => PlayableExerciseMedia(
+                      video: ref
+                          .watch(exerciseVideoProvider(exercise.id))
+                          .value,
+                      title: exercise.localizedName(
+                        Localizations.localeOf(context).languageCode,
+                      ),
+                      media: ExerciseMedia(
+                        exerciseId: exercise.id,
+                        image: exercise.image,
+                        iconAsset: exercise.primaryMuscle.iconAsset,
+                      ),
                     ),
                   ),
                 ),

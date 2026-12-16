@@ -5,6 +5,7 @@ import 'package:primallift/features/exercises/presentation/widgets/exercise_medi
 /// One cell of the exercise grid: picture on top, name and muscle below.
 class ExerciseCard extends StatelessWidget {
   const ExerciseCard({
+    required this.exerciseId,
     required this.name,
     required this.muscleLabel,
     required this.iconAsset,
@@ -13,6 +14,7 @@ class ExerciseCard extends StatelessWidget {
     super.key,
   });
 
+  final String exerciseId;
   final String name;
   final String muscleLabel;
   final String iconAsset;
@@ -32,7 +34,11 @@ class ExerciseCard extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
             Expanded(
-              child: ExerciseMedia(image: image, iconAsset: iconAsset),
+              child: ExerciseMedia(
+                exerciseId: exerciseId,
+                image: image,
+                iconAsset: iconAsset,
+              ),
             ),
             Padding(
               padding: const EdgeInsets.all(AppSpacing.md),

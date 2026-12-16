@@ -16,7 +16,6 @@ _Exercise _$ExerciseFromJson(Map<String, dynamic> json) => _Exercise(
           .toList() ??
       const <Equipment>[],
   image: json['image'] as String?,
-  video: json['video'] as String?,
 );
 
 Map<String, dynamic> _$ExerciseToJson(_Exercise instance) => <String, dynamic>{
@@ -25,7 +24,6 @@ Map<String, dynamic> _$ExerciseToJson(_Exercise instance) => <String, dynamic>{
   'primaryMuscle': _$MuscleGroupEnumMap[instance.primaryMuscle]!,
   'equipment': instance.equipment.map((e) => _$EquipmentEnumMap[e]!).toList(),
   'image': instance.image,
-  'video': instance.video,
 };
 
 const _$MuscleGroupEnumMap = {

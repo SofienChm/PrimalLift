@@ -46,6 +46,7 @@ class SliverExerciseGrid extends StatelessWidget {
           itemBuilder: (context, index) {
             final exercise = value[index];
             return ExerciseCard(
+              exerciseId: exercise.id,
               name: exercise.localizedName(language),
               muscleLabel: exercise.primaryMuscle.label(l10n),
               iconAsset: exercise.primaryMuscle.iconAsset,

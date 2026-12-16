@@ -127,6 +127,7 @@ class _SessionTile extends ConsumerWidget {
                   child: SizedBox.square(
                     dimension: AppSpacing.minTouchTarget,
                     child: ExerciseMedia(
+                      exerciseId: exercise.id,
                       image: exercise.image,
                       iconAsset: exercise.primaryMuscle.iconAsset,
                     ),

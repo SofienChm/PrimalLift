@@ -111,14 +111,39 @@ void main() {
     }
   });
 
-  test('every exercise video is a bundled asset', () async {
+  test('every bundled picture exists', () async {
     final exercises = await BundledExerciseRepository(rootBundle).getAll();
-    final withVideo = exercises.where((e) => e.video != null).toList();
-
-    expect(withVideo.map((e) => e.id), ['incline-dumbbell-press']);
-    for (final e in withVideo) {
+    for (final e in exercises.where((e) => e.image != null)) {
       // Throws when the file is missing or its folder is not in pubspec.yaml.
-      expect(await rootBundle.load(e.video!), isNotNull, reason: e.id);
+      expect(await rootBundle.load(e.image!), isNotNull, reason: e.id);
+    }
+  });
+
+  test('every bundled photo and video is named after an exercise', () async {
+    final ids = (await BundledExerciseRepository(
+      rootBundle,
+    ).getAll()).map((e) => e.id).toSet();
+    final manifest = await AssetManifest.loadFromAssetBundle(rootBundle);
+    final media = manifest.listAssets().where(
+      (a) =>
+          a.startsWith('assets/exercises/images/') ||
+          a.startsWith('assets/exercises/videos/'),
+    );
+
+    expect(media, isNotEmpty);
+    for (final asset in media) {
+      final name = asset.split('/').last;
+      // A wrong name or format is never shown: catch it here.
+      expect(name, matches(RegExp(r'\.(webp|mp4)$')), reason: asset);
+      final id = name.substring(0, name.lastIndexOf('.'));
+      expect(ids, contains(id), reason: asset);
+    }
+  });
+
+  test('ids are safe as media file names', () async {
+    final exercises = await BundledExerciseRepository(rootBundle).getAll();
+    for (final e in exercises) {
+      expect(e.id, matches(RegExp(r'^[a-z0-9]+(-[a-z0-9]+)*$')), reason: e.id);
     }
   });
 }

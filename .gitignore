@@ -55,3 +55,6 @@ key.properties
 *.p8
 *.p12
 *.mobileprovision
+
+# Original photos before conversion to WebP (kept locally, not bundled).
+media_originals/
