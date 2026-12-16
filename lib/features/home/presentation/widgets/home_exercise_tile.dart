@@ -42,6 +42,7 @@ class HomeExerciseTile extends ConsumerWidget {
                 child: exercise == null
                     ? ColoredBox(color: scheme.surfaceContainerHighest)
                     : ExerciseMedia(
+                        exerciseId: exercise.id,
                         image: exercise.image,
                         iconAsset: exercise.primaryMuscle.iconAsset,
                       ),

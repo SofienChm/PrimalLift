@@ -1,4 +1,7 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Cloud sync and exercise media downloads. Firebase declares it too;
+         stated here so release builds never depend on a library for it. -->
+    <uses-permission android:name="android.permission.INTERNET" />
     <!-- Rest timer: exact delivery when the system allows it; never prompted
          (falls back to inexact alarms). -->
     <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />

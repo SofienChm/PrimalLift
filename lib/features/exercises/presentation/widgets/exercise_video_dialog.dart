@@ -1,25 +1,32 @@
 import 'dart:async';
+import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:primallift/core/theme/app_colors.dart';
 import 'package:primallift/core/theme/app_spacing.dart';
+import 'package:primallift/features/exercises/domain/exercise.dart';
 import 'package:primallift/l10n/app_localizations.dart';
 import 'package:video_player/video_player.dart';
 
-/// Creates the player of a bundled video; replaced by a fake in tests.
-typedef VideoControllerBuilder = VideoPlayerController Function(String asset);
+/// Creates the player of a video; replaced by a fake in tests.
+typedef VideoControllerBuilder =
+    VideoPlayerController Function(ExerciseVideo video);
+
+VideoPlayerController _controllerFor(ExerciseVideo video) => video.bundled
+    ? VideoPlayerController.asset(video.path)
+    : VideoPlayerController.file(File(video.path));
 
 /// Plays an exercise tutorial in a dialog: muted, looping, starts on open.
 /// Tapping the video pauses or resumes it.
 class ExerciseVideoDialog extends StatefulWidget {
   const ExerciseVideoDialog({
-    required this.asset,
+    required this.video,
     required this.title,
-    this.controllerBuilder = VideoPlayerController.asset,
+    this.controllerBuilder = _controllerFor,
     super.key,
   });
 
-  final String asset;
+  final ExerciseVideo video;
   final String title;
   final VideoControllerBuilder controllerBuilder;
 
@@ -29,7 +36,7 @@ class ExerciseVideoDialog extends StatefulWidget {
 
 class _ExerciseVideoDialogState extends State<ExerciseVideoDialog> {
   late final VideoPlayerController _controller = widget.controllerBuilder(
-    widget.asset,
+    widget.video,
   );
   bool _failed = false;
 
@@ -180,14 +187,14 @@ class PlayableExerciseMedia extends StatelessWidget {
     required this.media,
     required this.title,
     this.video,
-    this.controllerBuilder = VideoPlayerController.asset,
+    this.controllerBuilder = _controllerFor,
     super.key,
   });
 
   /// The picture (usually an `ExerciseMedia`).
   final Widget media;
   final String title;
-  final String? video;
+  final ExerciseVideo? video;
   final VideoControllerBuilder controllerBuilder;
 
   @override
@@ -203,7 +210,7 @@ class PlayableExerciseMedia extends StatelessWidget {
           showDialog<void>(
             context: context,
             builder: (_) => ExerciseVideoDialog(
-              asset: video,
+              video: video,
               title: title,
               controllerBuilder: controllerBuilder,
             ),

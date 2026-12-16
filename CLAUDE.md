@@ -32,7 +32,7 @@ PrimalLift is a gym / workout tracking app for beginners, similar to Lyfta. iOS 
 | Models | freezed + json_serializable |
 | Local DB (source of truth) | Drift (SQLite) |
 | Backend | Firebase: Auth, Firestore, Cloud Functions, App Check, Analytics, Crashlytics |
-| Media storage | Cloudflare R2 (decided by the user, not built yet): exercise videos/pictures and profile photos. Serving setup (public domain vs signed URLs) to decide when built |
+| Media storage | Exercise photos are bundled in the app (decided by the user). Cloudflare R2 for exercise videos (built): public bucket `primallift-media`, base URL `mediaBaseUrl` in `lib/data/media/media_providers.dart` (r2.dev for testing; switch to a custom domain before release). Profile photos: not built, private buckets + server-side signed access to decide |
 | Notifications | `flutter_local_notifications` (all local, no push server) |
 | Health sync | `health` package (HealthKit + Health Connect) |
 | Charts | fl_chart |
@@ -105,7 +105,7 @@ Rules:
 - Min touch target 48×48. Respect system text scale and accessibility labels (`Semantics`).
 - No logo yet: use a text wordmark "PrimalLift" until a logo is provided. Do not generate or invent brand assets.
 - Exercise media: short looping animations (Lottie/MP4), lazily loaded and cached on device.
-  - **Video tutorial (built, test stage)**: `Exercise.video` (asset path, optional). In the set logger the exercise picture gets a play badge top-left; tapping it opens `ExerciseVideoDialog` (muted, looping, tap to pause). Dep: `video_player` 2.10.1. For now videos are bundled in `assets/exercises/videos/<id>.mp4` (only `incline-dumbbell-press`); moving them to R2 with on-device caching is the next media task.
+  - **Exercise media (built)**, found by exercise id (layout and full list for the owner: `docs/exercicestructre.md`). **Photos are bundled**: `assets/exercises/images/<id>.webp` (`exerciseImagePath`); adding the file is enough, shown from the next build. `ExerciseMedia` shows that photo > older bundled `Exercise.image` > muscle icon. **Videos**: a bundled `assets/exercises/videos/<id>.mp4` (`exerciseBundledVideoPath`, temporary choice of the owner, about 1.5 MB each) is played first; otherwise the R2 copy `exercises/videos/<id>.mp4` (`exerciseVideoPath`), no app update needed. Moving a video to R2 = upload it, delete the bundled file. A test checks every bundled photo/video is `.webp`/`.mp4` named after an exercise id. Original JPGs are kept in git-ignored `media_originals/`. `MediaCache` (`lib/data/media/`, no extra dependency) downloads each video once into the app cache folder, reuses it for a day, then revalidates with its ETag (replaced files update, removed files disappear); missing files are remembered for a day; offline uses the local copy. In the set logger the play badge appears once the video is downloaded; `ExerciseVideoDialog` plays the local file (muted, looping, tap to pause, `video_player`).
 - Muscle filters: standard groups (chest, back, shoulders, arms, core, legs, glutes, cardio, full body) plus a tappable SVG body map (front/back).
 
 ## 6. Workout features (to be defined)

@@ -92,6 +92,17 @@ void main() {
     expect(Equipment.homeOptions, hasLength(Equipment.values.length - 1));
   });
 
+  test('photo (in the app) and video (on R2) are found by exercise id', () {
+    expect(
+      exerciseImagePath('bench-press'),
+      'assets/exercises/images/bench-press.webp',
+    );
+    expect(
+      exerciseVideoPath('bench-press'),
+      'exercises/videos/bench-press.mp4',
+    );
+  });
+
   group('filterByMuscle', () {
     test('null returns every exercise', () {
       expect(filterByMuscle(sampleExercises, null), sampleExercises);

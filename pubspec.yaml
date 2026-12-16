@@ -80,6 +80,7 @@ flutter:
   assets:
     - assets/branding/splash_logo.png
     - assets/exercises/
+    - assets/exercises/images/
     - assets/exercises/videos/
     - assets/filter-exercice/
     - assets/filter-exercice/back/

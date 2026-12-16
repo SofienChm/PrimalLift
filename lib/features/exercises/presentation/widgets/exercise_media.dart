@@ -2,11 +2,19 @@ import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:primallift/core/theme/app_colors.dart';
 import 'package:primallift/core/theme/app_spacing.dart';
+import 'package:primallift/features/exercises/domain/exercise.dart';
 
-/// Picture of an exercise, or its muscle icon when it has no picture.
+/// Picture of an exercise: its bundled photo (`<id>.webp`), else the older
+/// bundled [image], else its muscle icon.
 class ExerciseMedia extends StatelessWidget {
-  const ExerciseMedia({required this.iconAsset, this.image, super.key});
+  const ExerciseMedia({
+    required this.exerciseId,
+    required this.iconAsset,
+    this.image,
+    super.key,
+  });
 
+  final String exerciseId;
   final String? image;
   final String iconAsset;
 
@@ -20,14 +28,23 @@ class ExerciseMedia extends StatelessWidget {
         child: SvgPicture.asset(iconAsset),
       ),
     );
-    if (image == null) return ExcludeSemantics(child: icon);
+    final fallback = image == null
+        ? icon
+        : Image.asset(
+            image,
+            fit: BoxFit.contain,
+            errorBuilder: (_, _, _) => icon,
+          );
+
     return ExcludeSemantics(
       child: ColoredBox(
         color: AppColors.mediaBackground,
+        // Photos are added over time: a missing one is expected, not an
+        // error.
         child: Image.asset(
-          image,
+          exerciseImagePath(exerciseId),
           fit: BoxFit.contain,
-          errorBuilder: (_, _, _) => icon,
+          errorBuilder: (_, _, _) => fallback,
         ),
       ),
     );

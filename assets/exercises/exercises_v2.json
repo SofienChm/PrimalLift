@@ -24,8 +24,7 @@
         "dumbbells",
         "bench"
       ],
-      "image": "assets/filter-exercice/chest/03141101-Dumbbell-Incline-Bench-Press_Chest_small.png",
-      "video": "assets/exercises/videos/incline-dumbbell-press.mp4"
+      "image": "assets/filter-exercice/chest/03141101-Dumbbell-Incline-Bench-Press_Chest_small.png"
     },
     {
       "id": "machine-fly",
@@ -582,6 +581,63 @@
       "primaryMuscle": "chest",
       "equipment": [
         "bench"
+      ]
+    },
+    {
+      "id": "dumbbell-bench-press",
+      "name": {
+        "en": "Dumbbell Bench Press",
+        "fr": "Développé couché haltères"
+      },
+      "primaryMuscle": "chest",
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ]
+    },
+    {
+      "id": "incline-bench-press",
+      "name": {
+        "en": "Incline Barbell Bench Press",
+        "fr": "Développé incliné barre"
+      },
+      "primaryMuscle": "chest",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "dumbbell-fly",
+      "name": {
+        "en": "Dumbbell Fly",
+        "fr": "Écarté couché haltères"
+      },
+      "primaryMuscle": "chest",
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ]
+    },
+    {
+      "id": "low-cable-fly",
+      "name": {
+        "en": "Low-to-High Cable Fly",
+        "fr": "Écarté poulie basse vers le haut"
+      },
+      "primaryMuscle": "chest",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "cable-crossover",
+      "name": {
+        "en": "Cable Crossover",
+        "fr": "Écarté à la poulie vis-à-vis"
+      },
+      "primaryMuscle": "chest",
+      "equipment": [
+        "gym"
       ]
     },
     {

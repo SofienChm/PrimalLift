@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:primallift/features/exercises/domain/exercise.dart';
 import 'package:primallift/features/exercises/presentation/widgets/exercise_video_dialog.dart';
 import 'package:primallift/l10n/app_localizations.dart';
 import 'package:video_player/video_player.dart';
@@ -45,7 +46,7 @@ class _FakeController extends VideoPlayerController {
 
 Future<void> _pump(
   WidgetTester tester, {
-  String? video,
+  ExerciseVideo? video,
   _FakeController? controller,
 }) async {
   await tester.pumpWidget(
@@ -74,6 +75,8 @@ Future<void> _pump(
   );
 }
 
+const ExerciseVideo _video = (path: 'a.mp4', bundled: false);
+
 void main() {
   testWidgets('no video: plain picture without play button', (tester) async {
     await _pump(tester);
@@ -86,7 +89,7 @@ void main() {
     tester,
   ) async {
     final controller = _FakeController();
-    await _pump(tester, video: 'a.mp4', controller: controller);
+    await _pump(tester, video: _video, controller: controller);
 
     expect(find.byIcon(Icons.play_arrow_rounded), findsOneWidget);
     await tester.tap(find.byType(PlayableExerciseMedia));
@@ -103,7 +106,7 @@ void main() {
     tester,
   ) async {
     final controller = _FakeController();
-    await _pump(tester, video: 'a.mp4', controller: controller);
+    await _pump(tester, video: _video, controller: controller);
     await tester.tap(find.byType(PlayableExerciseMedia));
     await tester.pumpAndSettle();
 
@@ -122,7 +125,7 @@ void main() {
   testWidgets('an unreadable video shows a message', (tester) async {
     await _pump(
       tester,
-      video: 'a.mp4',
+      video: _video,
       controller: _FakeController(fail: true),
     );
     await tester.tap(find.byType(PlayableExerciseMedia));
