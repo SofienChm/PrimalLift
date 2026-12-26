@@ -150,4 +150,52 @@ void main() {
 
     expect(calls.length, before);
   });
+
+  group('hold', () {
+    test('waits for the running sync and blocks new ones', () async {
+      final gate = Completer<void>();
+      onSync = (_) => gate.future;
+      scheduler.setUser('u1');
+      await settle();
+
+      var held = false;
+      final holding = scheduler.hold().then((_) => held = true);
+      await settle();
+      expect(held, isFalse, reason: 'a sync is still running');
+
+      gate.complete();
+      await holding;
+      onSync = (_) async {};
+      scheduler
+        ..requestSync()
+        ..setUser('u2');
+      pending.add(2);
+      await settle();
+
+      expect(calls, ['u1']);
+    });
+
+    test('release syncs the latest user set during the hold', () async {
+      scheduler.setUser('u1');
+      await settle();
+      await scheduler.hold();
+      scheduler
+        ..setUser(null)
+        ..setUser('u2')
+        ..release();
+      await settle();
+
+      expect(calls, ['u1', 'u2']);
+    });
+
+    test('release after a hold with no change resumes the same user', () async {
+      scheduler.setUser('u1');
+      await settle();
+      await scheduler.hold();
+      scheduler.release();
+      await settle();
+
+      expect(calls, ['u1', 'u1']);
+    });
+  });
 }

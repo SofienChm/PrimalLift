@@ -71,4 +71,21 @@ class FakeAuthRepository implements AuthRepository {
 
   @override
   Future<void> signOut() async => _emit(null);
+
+  /// Passwords confirmed through [reauthenticateWithPassword].
+  final List<String> reauthPasswords = [];
+  int deleteCalls = 0;
+
+  @override
+  Future<void> reauthenticateWithPassword(String password) async {
+    _maybeFail();
+    reauthPasswords.add(password);
+  }
+
+  @override
+  Future<void> deleteAccount() async {
+    deleteCalls++;
+    _maybeFail();
+    _emit(null);
+  }
 }

@@ -17,4 +17,9 @@ class FakeProfilePhotoStore implements ProfilePhotoStore {
 
   @override
   Future<void> delete(String fileName) async => deleted.add(fileName);
+
+  int deleteAllCalls = 0;
+
+  @override
+  Future<void> deleteAll() async => deleteAllCalls++;
 }

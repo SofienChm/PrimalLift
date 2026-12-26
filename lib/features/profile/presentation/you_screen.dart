@@ -6,11 +6,11 @@ import 'package:primallift/core/time/duration_format.dart';
 import 'package:primallift/core/units/weight_unit.dart';
 import 'package:primallift/core/widgets/guest_card.dart';
 import 'package:primallift/core/widgets/option_sheet.dart';
-import 'package:primallift/features/auth/presentation/auth_controller.dart';
 import 'package:primallift/features/auth/presentation/auth_providers.dart';
 import 'package:primallift/features/profile/domain/user_profile.dart';
 import 'package:primallift/features/profile/presentation/profile_labels.dart';
 import 'package:primallift/features/profile/presentation/profile_providers.dart';
+import 'package:primallift/features/profile/presentation/widgets/account_cards.dart';
 import 'package:primallift/features/profile/presentation/widgets/photo_action_sheet.dart';
 import 'package:primallift/features/profile/presentation/widgets/profile_header.dart';
 import 'package:primallift/features/profile/presentation/widgets/rest_time_sheet.dart';
@@ -149,46 +149,9 @@ class YouScreen extends ConsumerWidget {
               ],
             ),
             const SizedBox(height: AppSpacing.xl),
-            SettingsCard(
-              title: l10n.sectionPrivacy,
-              children: [
-                SettingsTile(
-                  icon: Icons.insights_rounded,
-                  title: l10n.analyticsTitle,
-                  subtitle: l10n.analyticsSubtitle,
-                  trailing: Switch(
-                    value: settings.analyticsConsent,
-                    onChanged: (v) => ref
-                        .read(settingsProvider.notifier)
-                        .setAnalyticsConsent(enabled: v),
-                  ),
-                ),
-                SettingsTile(
-                  icon: Icons.bug_report_rounded,
-                  title: l10n.crashTitle,
-                  subtitle: l10n.crashSubtitle,
-                  trailing: Switch(
-                    value: settings.crashReportsConsent,
-                    onChanged: (v) => ref
-                        .read(settingsProvider.notifier)
-                        .setCrashReportsConsent(enabled: v),
-                  ),
-                ),
-              ],
-            ),
+            const PrivacyCard(),
             const SizedBox(height: AppSpacing.xl),
-            SettingsCard(
-              title: l10n.sectionAccount,
-              children: [
-                SettingsTile(
-                  icon: Icons.logout_rounded,
-                  title: l10n.signOut,
-                  destructive: true,
-                  onTap: () =>
-                      ref.read(authControllerProvider.notifier).signOut(),
-                ),
-              ],
-            ),
+            AccountCard(isGuest: isGuest),
           ],
         ),
       ),

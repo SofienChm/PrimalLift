@@ -247,5 +247,18 @@
   "profilePhotoTake": "Prendre une photo",
   "profilePhotoGallery": "Choisir dans la galerie",
   "profilePhotoRemove": "Supprimer la photo",
-  "profilePhotoError": "Impossible d’obtenir la photo. Vérifiez que PrimalLift peut accéder à l’appareil photo et aux photos dans les réglages du téléphone."
+  "profilePhotoError": "Impossible d’obtenir la photo. Vérifiez que PrimalLift peut accéder à l’appareil photo et aux photos dans les réglages du téléphone.",
+  "exportDataTitle": "Exporter mes données",
+  "exportDataSubtitle": "Recevez une copie de tout ce que vous avez enregistré",
+  "exportDataError": "Impossible d’exporter vos données. Réessayez.",
+  "privacyPolicyTitle": "Politique de confidentialité",
+  "termsTitle": "Conditions d’utilisation",
+  "linkOpenError": "Impossible d’ouvrir la page.",
+  "deleteAccountTitle": "Supprimer le compte",
+  "deleteAccountBody": "Votre compte et tout son contenu seront définitivement supprimés : séances, profil et réglages, sur ce téléphone et dans le cloud. Cette action est irréversible.",
+  "deleteAccountGuestBody": "Tout ce que vous avez enregistré sur ce téléphone sera définitivement supprimé : séances, profil et réglages. Cette action est irréversible.",
+  "deleteAccountExportHint": "Vous voulez une copie avant ? Utilisez Exporter mes données.",
+  "deleteAccountPassword": "Votre mot de passe",
+  "deleteAccountConfirm": "Supprimer",
+  "errorRecentLogin": "Saisissez à nouveau votre mot de passe."
 }

@@ -34,4 +34,10 @@ class LocalProfilePhotoStore implements ProfilePhotoStore {
     final file = File(await pathOf(fileName));
     if (file.existsSync()) await file.delete();
   }
+
+  @override
+  Future<void> deleteAll() async {
+    final folder = await _folder();
+    if (folder.existsSync()) await folder.delete(recursive: true);
+  }
 }
