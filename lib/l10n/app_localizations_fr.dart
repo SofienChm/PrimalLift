@@ -923,4 +923,39 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get errorRecentLogin => 'Saisissez à nouveau votre mot de passe.';
+
+  @override
+  String get librarySubtitle => 'Tous les exercices, avec leur exécution.';
+
+  @override
+  String get librarySearchHint => 'Rechercher un exercice';
+
+  @override
+  String get librarySearchClear => 'Effacer la recherche';
+
+  @override
+  String get librarySearchEmpty =>
+      'Aucun exercice ne correspond à votre recherche.';
+
+  @override
+  String get exerciseMuscles => 'Muscles sollicités';
+
+  @override
+  String get exerciseEquipment => 'Matériel';
+
+  @override
+  String get exerciseBodyweight => 'Poids du corps';
+
+  @override
+  String get exerciseSteps => 'Exécution';
+
+  @override
+  String get exerciseTips => 'Conseils';
+
+  @override
+  String get exerciseNoGuide =>
+      'Les instructions de cet exercice arrivent bientôt.';
+
+  @override
+  String get exerciseLogThis => 'Enregistrer cet exercice';
 }

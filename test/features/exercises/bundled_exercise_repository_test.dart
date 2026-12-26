@@ -5,6 +5,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:primallift/features/exercises/data/bundled_exercise_repository.dart';
 import 'package:primallift/features/exercises/domain/equipment.dart';
 import 'package:primallift/features/exercises/domain/exercise_filter.dart';
+import 'package:primallift/features/exercises/domain/exercise_guide.dart';
 import 'package:primallift/features/exercises/domain/muscle_group.dart';
 
 class _CountingBundle extends CachingAssetBundle {
@@ -151,6 +152,58 @@ void main() {
     final exercises = await BundledExerciseRepository(rootBundle).getAll();
     for (final e in exercises) {
       expect(e.id, matches(RegExp(r'^[a-z0-9]+(-[a-z0-9]+)*$')), reason: e.id);
+    }
+  });
+
+  test('parses guides and reads them only once', () async {
+    final bundle = _CountingBundle(
+      jsonEncode({
+        'version': 1,
+        'guides': {
+          'a': {
+            'secondaryMuscles': ['triceps'],
+            'steps': {
+              'en': ['Lie down.'],
+              'fr': ['Allongez-vous.'],
+            },
+            'tips': {
+              'en': ['Go slow.'],
+            },
+          },
+        },
+      }),
+    );
+    final repo = BundledExerciseRepository(bundle, guidesPath: 'g.json');
+
+    final guides = await repo.getGuides();
+    await repo.getGuides();
+
+    final guide = guides['a']!;
+    expect(guide.secondaryMuscles, [MuscleGroup.triceps]);
+    expect(guide.localizedSteps('fr'), ['Allongez-vous.']);
+    expect(guide.localizedTips('fr'), ['Go slow.'], reason: 'English fallback');
+    expect(bundle.loads, 1);
+  });
+
+  test('bundled guides: one per exercise, complete in en and fr', () async {
+    final repo = BundledExerciseRepository(rootBundle);
+    final exercises = await repo.getAll();
+    final guides = await repo.getGuides();
+
+    expect(guides.keys.toSet(), exercises.map((e) => e.id).toSet());
+    for (final e in exercises) {
+      final g = guides[e.id]!;
+      expect(
+        g.secondaryMuscles,
+        isNot(contains(e.primaryMuscle)),
+        reason: e.id,
+      );
+      for (final lang in ['en', 'fr']) {
+        expect(g.steps[lang]!.length, inInclusiveRange(3, 5), reason: e.id);
+        expect(g.tips[lang]!.length, inInclusiveRange(2, 3), reason: e.id);
+      }
+      expect(g.steps['fr']!.length, g.steps['en']!.length, reason: e.id);
+      expect(g.tips['fr']!.length, g.tips['en']!.length, reason: e.id);
     }
   });
 }

@@ -525,5 +525,16 @@
   "deleteAccountExportHint": "Want a copy first? Use Export my data.",
   "deleteAccountPassword": "Your password",
   "deleteAccountConfirm": "Delete",
-  "errorRecentLogin": "Please enter your password again."
+  "errorRecentLogin": "Please enter your password again.",
+  "librarySubtitle": "Every exercise, with how to do it.",
+  "librarySearchHint": "Search exercises",
+  "librarySearchClear": "Clear search",
+  "librarySearchEmpty": "No exercise matches your search.",
+  "exerciseMuscles": "Muscles worked",
+  "exerciseEquipment": "Equipment",
+  "exerciseBodyweight": "Bodyweight",
+  "exerciseSteps": "How to do it",
+  "exerciseTips": "Tips",
+  "exerciseNoGuide": "Instructions for this exercise are coming soon.",
+  "exerciseLogThis": "Log this exercise"
 }
