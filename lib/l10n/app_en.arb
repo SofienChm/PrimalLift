@@ -512,5 +512,18 @@
   "profilePhotoTake": "Take photo",
   "profilePhotoGallery": "Choose from gallery",
   "profilePhotoRemove": "Remove photo",
-  "profilePhotoError": "Couldn't get the photo. Check that PrimalLift may use the camera and photos in your phone settings."
+  "profilePhotoError": "Couldn't get the photo. Check that PrimalLift may use the camera and photos in your phone settings.",
+  "exportDataTitle": "Export my data",
+  "exportDataSubtitle": "Get a copy of everything you logged",
+  "exportDataError": "Couldn't export your data. Please try again.",
+  "privacyPolicyTitle": "Privacy policy",
+  "termsTitle": "Terms of use",
+  "linkOpenError": "Couldn't open the page.",
+  "deleteAccountTitle": "Delete account",
+  "deleteAccountBody": "This permanently deletes your account and everything in it: workouts, profile and settings, on this phone and in the cloud. It can't be undone.",
+  "deleteAccountGuestBody": "This permanently deletes everything you logged on this phone: workouts, profile and settings. It can't be undone.",
+  "deleteAccountExportHint": "Want a copy first? Use Export my data.",
+  "deleteAccountPassword": "Your password",
+  "deleteAccountConfirm": "Delete",
+  "errorRecentLogin": "Please enter your password again."
 }

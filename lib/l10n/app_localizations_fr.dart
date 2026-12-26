@@ -880,4 +880,47 @@ class AppLocalizationsFr extends AppLocalizations {
   @override
   String get profilePhotoError =>
       'Impossible d’obtenir la photo. Vérifiez que PrimalLift peut accéder à l’appareil photo et aux photos dans les réglages du téléphone.';
+
+  @override
+  String get exportDataTitle => 'Exporter mes données';
+
+  @override
+  String get exportDataSubtitle =>
+      'Recevez une copie de tout ce que vous avez enregistré';
+
+  @override
+  String get exportDataError => 'Impossible d’exporter vos données. Réessayez.';
+
+  @override
+  String get privacyPolicyTitle => 'Politique de confidentialité';
+
+  @override
+  String get termsTitle => 'Conditions d’utilisation';
+
+  @override
+  String get linkOpenError => 'Impossible d’ouvrir la page.';
+
+  @override
+  String get deleteAccountTitle => 'Supprimer le compte';
+
+  @override
+  String get deleteAccountBody =>
+      'Votre compte et tout son contenu seront définitivement supprimés : séances, profil et réglages, sur ce téléphone et dans le cloud. Cette action est irréversible.';
+
+  @override
+  String get deleteAccountGuestBody =>
+      'Tout ce que vous avez enregistré sur ce téléphone sera définitivement supprimé : séances, profil et réglages. Cette action est irréversible.';
+
+  @override
+  String get deleteAccountExportHint =>
+      'Vous voulez une copie avant ? Utilisez Exporter mes données.';
+
+  @override
+  String get deleteAccountPassword => 'Votre mot de passe';
+
+  @override
+  String get deleteAccountConfirm => 'Supprimer';
+
+  @override
+  String get errorRecentLogin => 'Saisissez à nouveau votre mot de passe.';
 }

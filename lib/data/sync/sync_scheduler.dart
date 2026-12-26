@@ -38,9 +38,18 @@ class SyncScheduler {
   bool _running = false;
   bool _runAgain = false;
   bool _disposed = false;
+  Completer<void>? _idle;
+
+  /// While held, nothing syncs; the latest user set is applied on release.
+  bool _held = false;
+  String? _heldUid;
 
   /// Sets the user to sync, or null to stop (guest or signed out).
   void setUser(String? uid) {
+    if (_held) {
+      _heldUid = uid;
+      return;
+    }
     if (uid == _uid || _disposed) return;
     _stop();
     _uid = uid;
@@ -59,6 +68,27 @@ class SyncScheduler {
   /// Syncs after [debounce], so a burst of edits is uploaded at once.
   void requestSoon() {
     if (_uid != null && !_disposed) _schedule(debounce);
+  }
+
+  /// Stops syncing until [release] and waits for a running sync to end, so
+  /// nothing is uploaded while the account is being deleted.
+  Future<void> hold() async {
+    if (!_held) {
+      _held = true;
+      _heldUid = _uid;
+      _stop();
+      _uid = null;
+      _runAgain = false;
+    }
+    await _idle?.future;
+  }
+
+  /// Ends a [hold]: syncs again for the latest user set meanwhile.
+  void release() {
+    if (!_held) return;
+    _held = false;
+    setUser(_heldUid);
+    _heldUid = null;
   }
 
   void dispose() {
@@ -88,6 +118,7 @@ class SyncScheduler {
       return;
     }
     _running = true;
+    _idle = Completer<void>();
     _retryTimer?.cancel();
     try {
       await _sync(uid).timeout(timeout);
@@ -101,6 +132,8 @@ class SyncScheduler {
       }
     } finally {
       _running = false;
+      _idle?.complete();
+      _idle = null;
     }
     if (_runAgain) {
       _runAgain = false;

@@ -75,4 +75,11 @@ class AppDatabase extends _$AppDatabase {
       }
     },
   );
+
+  /// Deletes every row of every table, e.g. after the account was deleted.
+  Future<void> clearAll() => transaction(() async {
+    for (final table in allTables) {
+      await delete(table).go();
+    }
+  });
 }

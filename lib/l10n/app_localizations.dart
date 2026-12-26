@@ -1582,6 +1582,84 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Couldn\'t get the photo. Check that PrimalLift may use the camera and photos in your phone settings.'**
   String get profilePhotoError;
+
+  /// No description provided for @exportDataTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Export my data'**
+  String get exportDataTitle;
+
+  /// No description provided for @exportDataSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Get a copy of everything you logged'**
+  String get exportDataSubtitle;
+
+  /// No description provided for @exportDataError.
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn\'t export your data. Please try again.'**
+  String get exportDataError;
+
+  /// No description provided for @privacyPolicyTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Privacy policy'**
+  String get privacyPolicyTitle;
+
+  /// No description provided for @termsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Terms of use'**
+  String get termsTitle;
+
+  /// No description provided for @linkOpenError.
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn\'t open the page.'**
+  String get linkOpenError;
+
+  /// No description provided for @deleteAccountTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete account'**
+  String get deleteAccountTitle;
+
+  /// No description provided for @deleteAccountBody.
+  ///
+  /// In en, this message translates to:
+  /// **'This permanently deletes your account and everything in it: workouts, profile and settings, on this phone and in the cloud. It can\'t be undone.'**
+  String get deleteAccountBody;
+
+  /// No description provided for @deleteAccountGuestBody.
+  ///
+  /// In en, this message translates to:
+  /// **'This permanently deletes everything you logged on this phone: workouts, profile and settings. It can\'t be undone.'**
+  String get deleteAccountGuestBody;
+
+  /// No description provided for @deleteAccountExportHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Want a copy first? Use Export my data.'**
+  String get deleteAccountExportHint;
+
+  /// No description provided for @deleteAccountPassword.
+  ///
+  /// In en, this message translates to:
+  /// **'Your password'**
+  String get deleteAccountPassword;
+
+  /// No description provided for @deleteAccountConfirm.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete'**
+  String get deleteAccountConfirm;
+
+  /// No description provided for @errorRecentLogin.
+  ///
+  /// In en, this message translates to:
+  /// **'Please enter your password again.'**
+  String get errorRecentLogin;
 }
 
 class _AppLocalizationsDelegate

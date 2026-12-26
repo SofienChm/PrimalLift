@@ -872,4 +872,46 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get profilePhotoError =>
       'Couldn\'t get the photo. Check that PrimalLift may use the camera and photos in your phone settings.';
+
+  @override
+  String get exportDataTitle => 'Export my data';
+
+  @override
+  String get exportDataSubtitle => 'Get a copy of everything you logged';
+
+  @override
+  String get exportDataError => 'Couldn\'t export your data. Please try again.';
+
+  @override
+  String get privacyPolicyTitle => 'Privacy policy';
+
+  @override
+  String get termsTitle => 'Terms of use';
+
+  @override
+  String get linkOpenError => 'Couldn\'t open the page.';
+
+  @override
+  String get deleteAccountTitle => 'Delete account';
+
+  @override
+  String get deleteAccountBody =>
+      'This permanently deletes your account and everything in it: workouts, profile and settings, on this phone and in the cloud. It can\'t be undone.';
+
+  @override
+  String get deleteAccountGuestBody =>
+      'This permanently deletes everything you logged on this phone: workouts, profile and settings. It can\'t be undone.';
+
+  @override
+  String get deleteAccountExportHint =>
+      'Want a copy first? Use Export my data.';
+
+  @override
+  String get deleteAccountPassword => 'Your password';
+
+  @override
+  String get deleteAccountConfirm => 'Delete';
+
+  @override
+  String get errorRecentLogin => 'Please enter your password again.';
 }

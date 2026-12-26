@@ -13,4 +13,7 @@ abstract interface class ProfilePhotoStore {
 
   /// Deletes a stored photo; does nothing when it is already gone.
   Future<void> delete(String fileName);
+
+  /// Deletes every stored photo, of every user of the device.
+  Future<void> deleteAll();
 }

@@ -1,3 +1,4 @@
+import 'package:primallift/features/auth/domain/auth_failure.dart';
 import 'package:primallift/features/auth/domain/auth_user.dart';
 
 abstract interface class AuthRepository {
@@ -24,4 +25,14 @@ abstract interface class AuthRepository {
   Future<void> sendPasswordReset(String email);
 
   Future<void> signOut();
+
+  /// Confirms the signed-in email user's password, as required before
+  /// sensitive actions such as deleting the account.
+  Future<void> reauthenticateWithPassword(String password);
+
+  /// Deletes the user's cloud data and auth account, then signs out. Fails
+  /// with [AuthFailureCode.requiresRecentLogin] when an account user has not
+  /// confirmed their password in the last few minutes. Local data is not
+  /// touched here.
+  Future<void> deleteAccount();
 }

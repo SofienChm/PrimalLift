@@ -1,12 +1,14 @@
+import 'package:cloud_functions/cloud_functions.dart';
 import 'package:firebase_auth/firebase_auth.dart' as fb;
 import 'package:primallift/features/auth/domain/auth_failure.dart';
 import 'package:primallift/features/auth/domain/auth_repository.dart';
 import 'package:primallift/features/auth/domain/auth_user.dart';
 
 class FirebaseAuthRepository implements AuthRepository {
-  FirebaseAuthRepository(this._auth);
+  FirebaseAuthRepository(this._auth, this._functions);
 
   final fb.FirebaseAuth _auth;
+  final FirebaseFunctions _functions;
 
   @override
   Stream<AuthUser?> authStateChanges() => _auth.userChanges().map(_map);
@@ -59,6 +61,39 @@ class FirebaseAuthRepository implements AuthRepository {
 
   @override
   Future<void> signOut() => _guard(_auth.signOut);
+
+  @override
+  Future<void> reauthenticateWithPassword(String password) {
+    return _guard(() async {
+      final user = _auth.currentUser;
+      final email = user?.email;
+      if (user == null || email == null) {
+        throw const AuthFailure(AuthFailureCode.wrongCredentials);
+      }
+      await user.reauthenticateWithCredential(
+        fb.EmailAuthProvider.credential(email: email, password: password),
+      );
+    });
+  }
+
+  @override
+  Future<void> deleteAccount() {
+    return _guard(() async {
+      try {
+        // Server side, so cloud data and the auth user go together even if
+        // the app is closed half way (functions/src/delete_account.ts).
+        await _functions.httpsCallable('deleteAccount').call<void>();
+      } on FirebaseFunctionsException catch (e) {
+        throw AuthFailure(switch (e.code) {
+          'failed-precondition' => AuthFailureCode.requiresRecentLogin,
+          'unavailable' || 'deadline-exceeded' => AuthFailureCode.network,
+          _ => AuthFailureCode.unknown,
+        });
+      }
+      // The user no longer exists; drop the local session.
+      await _auth.signOut();
+    });
+  }
 
   AuthUser? _map(fb.User? user) {
     if (user == null) return null;

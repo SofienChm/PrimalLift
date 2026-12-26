@@ -36,4 +36,14 @@ void main() {
     expect(File(await store.pathOf(name)).existsSync(), isFalse);
     await store.delete(name);
   });
+
+  test('deleteAll removes the folder and ignores a missing one', () async {
+    final picked = File('${root.path}/picked.jpg')..writeAsBytesSync([1]);
+    final name = await store.save('u1', picked.path);
+
+    await store.deleteAll();
+    expect(File(await store.pathOf(name)).existsSync(), isFalse);
+    expect(picked.existsSync(), isTrue, reason: 'only app photos go');
+    await store.deleteAll();
+  });
 }
