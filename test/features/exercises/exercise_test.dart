@@ -92,15 +92,30 @@ void main() {
     expect(Equipment.homeOptions, hasLength(Equipment.values.length - 1));
   });
 
-  test('photo (in the app) and video (on R2) are found by exercise id', () {
-    expect(
-      exerciseImagePath('bench-press'),
-      'assets/exercises/images/bench-press.webp',
-    );
+  test('video on R2 is found by exercise id', () {
     expect(
       exerciseVideoPath('bench-press'),
       'exercises/videos/bench-press.mp4',
     );
+  });
+
+  test('bundled media is indexed by file name, in any subfolder', () {
+    final index = indexExerciseMedia(
+      [
+        'assets/exercises/images/chest/bench-press.webp',
+        'assets/exercises/images/back/chin-up.webp',
+        'assets/exercises/images/chest/notes.png',
+        'assets/exercises/videos/chest/bench-press.mp4',
+        'assets/other/squat.webp',
+      ],
+      folder: exercisePhotosFolder,
+      extension: '.webp',
+    );
+
+    expect(index, {
+      'bench-press': 'assets/exercises/images/chest/bench-press.webp',
+      'chin-up': 'assets/exercises/images/back/chin-up.webp',
+    });
   });
 
   group('filterByMuscle', () {

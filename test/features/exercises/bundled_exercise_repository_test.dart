@@ -131,12 +131,19 @@ void main() {
     );
 
     expect(media, isNotEmpty);
+    final seen = <String>{};
     for (final asset in media) {
       final name = asset.split('/').last;
       // A wrong name or format is never shown: catch it here.
       expect(name, matches(RegExp(r'\.(webp|mp4)$')), reason: asset);
       final id = name.substring(0, name.lastIndexOf('.'));
       expect(ids, contains(id), reason: asset);
+      // Subfolders are free: the same file twice would show one at random.
+      expect(
+        seen.add('${asset.startsWith('assets/exercises/images/')}$name'),
+        isTrue,
+        reason: 'duplicate $asset',
+      );
     }
   });
 

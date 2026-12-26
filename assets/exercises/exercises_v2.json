@@ -108,8 +108,8 @@
     {
       "id": "dumbbell-curl",
       "name": {
-        "en": "Dumbbell Curl",
-        "fr": "Curl haltères"
+        "en": "Alternating Dumbbell Curl",
+        "fr": "Curl haltères alterné"
       },
       "primaryMuscle": "biceps",
       "equipment": [
@@ -660,6 +660,1087 @@
       "primaryMuscle": "quadriceps",
       "equipment": [
         "bench"
+      ]
+    },
+    {
+      "id": "assisted-dip",
+      "name": {
+        "en": "Assisted Dip (Machine)",
+        "fr": "Dips assistés à la machine"
+      },
+      "primaryMuscle": "chest",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "cable-middle-fly",
+      "name": {
+        "en": "Standing Cable Fly",
+        "fr": "Écarté poulie debout"
+      },
+      "primaryMuscle": "chest",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "seated-cable-chest-press",
+      "name": {
+        "en": "Seated Cable Chest Press",
+        "fr": "Développé pectoraux assis à la poulie"
+      },
+      "primaryMuscle": "chest",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "decline-dumbbell-press",
+      "name": {
+        "en": "Decline Dumbbell Press",
+        "fr": "Développé décliné haltères"
+      },
+      "primaryMuscle": "chest",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "incline-dumbbell-fly",
+      "name": {
+        "en": "Incline Dumbbell Fly",
+        "fr": "Écarté incliné haltères"
+      },
+      "primaryMuscle": "chest",
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ]
+    },
+    {
+      "id": "dumbbell-pullover",
+      "name": {
+        "en": "Dumbbell Pullover",
+        "fr": "Pull-over haltère"
+      },
+      "primaryMuscle": "chest",
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ]
+    },
+    {
+      "id": "reverse-grip-dumbbell-press",
+      "name": {
+        "en": "Reverse-Grip Dumbbell Press",
+        "fr": "Développé haltères prise inversée"
+      },
+      "primaryMuscle": "chest",
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ]
+    },
+    {
+      "id": "dumbbell-squeeze-press",
+      "name": {
+        "en": "Dumbbell Squeeze Press",
+        "fr": "Développé serré haltères"
+      },
+      "primaryMuscle": "chest",
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ]
+    },
+    {
+      "id": "plate-loaded-chest-press",
+      "name": {
+        "en": "Plate-Loaded Chest Press",
+        "fr": "Développé pectoraux machine à disques"
+      },
+      "primaryMuscle": "chest",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "machine-chest-press",
+      "name": {
+        "en": "Machine Chest Press",
+        "fr": "Développé pectoraux à la machine"
+      },
+      "primaryMuscle": "chest",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "decline-machine-press",
+      "name": {
+        "en": "Decline Machine Press",
+        "fr": "Développé décliné à la machine"
+      },
+      "primaryMuscle": "chest",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "pec-deck-fly",
+      "name": {
+        "en": "Pec Deck Fly",
+        "fr": "Pec deck"
+      },
+      "primaryMuscle": "chest",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "incline-machine-press",
+      "name": {
+        "en": "Incline Machine Press",
+        "fr": "Développé incliné à la machine"
+      },
+      "primaryMuscle": "chest",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "smith-bench-press",
+      "name": {
+        "en": "Smith Machine Bench Press",
+        "fr": "Développé couché à la Smith"
+      },
+      "primaryMuscle": "chest",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "svend-press",
+      "name": {
+        "en": "Svend Press",
+        "fr": "Svend press (disque)"
+      },
+      "primaryMuscle": "chest",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "back-extension",
+      "name": {
+        "en": "Back Extension (45°)",
+        "fr": "Extension lombaire (banc 45°)"
+      },
+      "primaryMuscle": "back",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "assisted-pull-up",
+      "name": {
+        "en": "Assisted Pull-up (Machine)",
+        "fr": "Tractions assistées à la machine"
+      },
+      "primaryMuscle": "back",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "band-kneeling-pulldown",
+      "name": {
+        "en": "Kneeling One-Arm Band Pulldown",
+        "fr": "Tirage unilatéral à genoux à l’élastique"
+      },
+      "primaryMuscle": "back",
+      "equipment": [
+        "resistanceBands"
+      ]
+    },
+    {
+      "id": "barbell-row",
+      "name": {
+        "en": "Barbell Bent-Over Row",
+        "fr": "Rowing barre buste penché"
+      },
+      "primaryMuscle": "back",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "deadlift",
+      "name": {
+        "en": "Barbell Deadlift",
+        "fr": "Soulevé de terre"
+      },
+      "primaryMuscle": "back",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "underhand-barbell-row",
+      "name": {
+        "en": "Reverse-Grip Barbell Row",
+        "fr": "Rowing barre supination"
+      },
+      "primaryMuscle": "back",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "barbell-shrug",
+      "name": {
+        "en": "Barbell Shrug",
+        "fr": "Haussements d’épaules barre"
+      },
+      "primaryMuscle": "back",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "close-grip-lat-pulldown",
+      "name": {
+        "en": "Close-Grip Lat Pulldown",
+        "fr": "Tirage vertical prise serrée"
+      },
+      "primaryMuscle": "back",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "v-bar-lat-pulldown",
+      "name": {
+        "en": "V-Bar Lat Pulldown",
+        "fr": "Tirage vertical poignée en V"
+      },
+      "primaryMuscle": "back",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "low-seated-cable-row",
+      "name": {
+        "en": "Low Seated Cable Row",
+        "fr": "Tirage horizontal assis bas"
+      },
+      "primaryMuscle": "back",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "single-arm-lat-pulldown",
+      "name": {
+        "en": "Single-Arm Lat Pulldown",
+        "fr": "Tirage vertical unilatéral"
+      },
+      "primaryMuscle": "back",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "pro-lat-bar-pulldown",
+      "name": {
+        "en": "Lat Pulldown (Pro Lat Bar)",
+        "fr": "Tirage vertical (barre pro lat)"
+      },
+      "primaryMuscle": "back",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "cable-pulldown",
+      "name": {
+        "en": "Cable Pulldown (Wide Bar)",
+        "fr": "Tirage vertical barre large"
+      },
+      "primaryMuscle": "back",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "straight-arm-pulldown",
+      "name": {
+        "en": "Straight-Arm Pulldown",
+        "fr": "Pull-over à la poulie bras tendus"
+      },
+      "primaryMuscle": "back",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "reverse-grip-high-cable-row",
+      "name": {
+        "en": "Reverse-Grip High Cable Row",
+        "fr": "Tirage haut assis prise inversée"
+      },
+      "primaryMuscle": "back",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "single-arm-cable-row",
+      "name": {
+        "en": "Single-Arm Cable Row",
+        "fr": "Tirage horizontal unilatéral à la poulie"
+      },
+      "primaryMuscle": "back",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "v-bar-cable-row",
+      "name": {
+        "en": "Seated Cable Row (V-Bar)",
+        "fr": "Tirage horizontal assis poignée en V"
+      },
+      "primaryMuscle": "back",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "wide-grip-cable-row",
+      "name": {
+        "en": "Wide-Grip Cable Row",
+        "fr": "Tirage horizontal prise large"
+      },
+      "primaryMuscle": "back",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "standing-rope-lat-pushdown",
+      "name": {
+        "en": "Standing Rope Lat Pushdown",
+        "fr": "Pull-over debout à la corde"
+      },
+      "primaryMuscle": "back",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "rope-straight-arm-pulldown",
+      "name": {
+        "en": "Rope Straight-Arm Pulldown",
+        "fr": "Pull-over bras tendus à la corde"
+      },
+      "primaryMuscle": "back",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "straight-back-cable-row",
+      "name": {
+        "en": "Straight-Back Seated Cable Row",
+        "fr": "Tirage horizontal assis dos droit"
+      },
+      "primaryMuscle": "back",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "wide-grip-lat-pulldown",
+      "name": {
+        "en": "Wide-Grip Lat Pulldown",
+        "fr": "Tirage vertical prise large"
+      },
+      "primaryMuscle": "back",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "dumbbell-bent-over-row",
+      "name": {
+        "en": "Bent-Over Dumbbell Row",
+        "fr": "Rowing haltères buste penché"
+      },
+      "primaryMuscle": "back",
+      "equipment": [
+        "dumbbells"
+      ]
+    },
+    {
+      "id": "chest-supported-dumbbell-row",
+      "name": {
+        "en": "Chest-Supported Dumbbell Row",
+        "fr": "Rowing haltères sur banc incliné"
+      },
+      "primaryMuscle": "back",
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ]
+    },
+    {
+      "id": "supported-dumbbell-row",
+      "name": {
+        "en": "One-Arm Dumbbell Row (Supported)",
+        "fr": "Rowing haltère unilatéral en appui"
+      },
+      "primaryMuscle": "back",
+      "equipment": [
+        "dumbbells"
+      ]
+    },
+    {
+      "id": "dumbbell-shrug",
+      "name": {
+        "en": "Dumbbell Shrug",
+        "fr": "Haussements d’épaules haltères"
+      },
+      "primaryMuscle": "back",
+      "equipment": [
+        "dumbbells"
+      ]
+    },
+    {
+      "id": "hyperextension",
+      "name": {
+        "en": "Hyperextension (Hands Behind Head)",
+        "fr": "Extension lombaire (mains derrière la tête)"
+      },
+      "primaryMuscle": "back",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "single-arm-machine-row",
+      "name": {
+        "en": "Single-Arm Machine Row",
+        "fr": "Rowing unilatéral à la machine"
+      },
+      "primaryMuscle": "back",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "machine-back-extension",
+      "name": {
+        "en": "Machine Back Extension",
+        "fr": "Extension lombaire à la machine"
+      },
+      "primaryMuscle": "back",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "t-bar-row",
+      "name": {
+        "en": "T-Bar Row",
+        "fr": "Rowing T-bar"
+      },
+      "primaryMuscle": "back",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "machine-lat-pulldown",
+      "name": {
+        "en": "Machine Lat Pulldown",
+        "fr": "Tirage vertical à la machine guidée"
+      },
+      "primaryMuscle": "back",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "machine-high-row",
+      "name": {
+        "en": "Machine High Row",
+        "fr": "Tirage haut à la machine"
+      },
+      "primaryMuscle": "back",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "plate-loaded-lat-pulldown",
+      "name": {
+        "en": "Plate-Loaded Lat Pulldown",
+        "fr": "Tirage vertical machine à disques"
+      },
+      "primaryMuscle": "back",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "machine-low-row",
+      "name": {
+        "en": "Machine Low Row",
+        "fr": "Tirage bas à la machine"
+      },
+      "primaryMuscle": "back",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "chest-supported-t-bar-row",
+      "name": {
+        "en": "Chest-Supported T-Bar Row",
+        "fr": "Rowing T-bar avec appui pectoral"
+      },
+      "primaryMuscle": "back",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "neutral-grip-machine-row",
+      "name": {
+        "en": "Neutral-Grip Machine Row",
+        "fr": "Rowing machine prise neutre"
+      },
+      "primaryMuscle": "back",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "reverse-grip-machine-pulldown",
+      "name": {
+        "en": "Reverse-Grip Machine Pulldown",
+        "fr": "Tirage vertical machine prise inversée"
+      },
+      "primaryMuscle": "back",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "cable-machine-row",
+      "name": {
+        "en": "Seated Cable Machine Row",
+        "fr": "Rowing assis à la machine à poulie"
+      },
+      "primaryMuscle": "back",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "machine-row",
+      "name": {
+        "en": "Seated Machine Row",
+        "fr": "Rowing à la machine"
+      },
+      "primaryMuscle": "back",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "machine-t-bar-row",
+      "name": {
+        "en": "Machine T-Bar Row",
+        "fr": "Rowing T-bar à la machine"
+      },
+      "primaryMuscle": "back",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "smith-shrug",
+      "name": {
+        "en": "Smith Machine Shrug",
+        "fr": "Haussements d’épaules à la Smith"
+      },
+      "primaryMuscle": "back",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "weighted-pull-up",
+      "name": {
+        "en": "Weighted Pull-up",
+        "fr": "Tractions lestées"
+      },
+      "primaryMuscle": "back",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "barbell-curl",
+      "name": {
+        "en": "Barbell Curl",
+        "fr": "Curl barre"
+      },
+      "primaryMuscle": "biceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "barbell-preacher-curl",
+      "name": {
+        "en": "Barbell Preacher Curl",
+        "fr": "Curl pupitre barre"
+      },
+      "primaryMuscle": "biceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "cable-ez-bar-curl",
+      "name": {
+        "en": "Cable Curl (EZ Bar)",
+        "fr": "Curl à la poulie (barre EZ)"
+      },
+      "primaryMuscle": "biceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "cable-close-grip-curl",
+      "name": {
+        "en": "Close-Grip Cable Curl",
+        "fr": "Curl poulie prise serrée"
+      },
+      "primaryMuscle": "biceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "cable-curl",
+      "name": {
+        "en": "Cable Curl",
+        "fr": "Curl à la poulie basse"
+      },
+      "primaryMuscle": "biceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "cable-straight-bar-curl",
+      "name": {
+        "en": "Cable Curl (Straight Bar)",
+        "fr": "Curl poulie barre droite"
+      },
+      "primaryMuscle": "biceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "single-arm-cable-curl",
+      "name": {
+        "en": "Single-Arm Cable Curl",
+        "fr": "Curl unilatéral à la poulie"
+      },
+      "primaryMuscle": "biceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "cable-reverse-curl",
+      "name": {
+        "en": "Cable Reverse Curl",
+        "fr": "Curl inversé à la poulie"
+      },
+      "primaryMuscle": "biceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "rope-hammer-preacher-curl",
+      "name": {
+        "en": "Rope Hammer Preacher Curl",
+        "fr": "Curl marteau pupitre à la corde"
+      },
+      "primaryMuscle": "biceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "high-cable-curl",
+      "name": {
+        "en": "Single-Arm High Cable Curl",
+        "fr": "Curl unilatéral poulie haute"
+      },
+      "primaryMuscle": "biceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "bayesian-curl",
+      "name": {
+        "en": "Behind-the-Body Cable Curl",
+        "fr": "Curl poulie derrière le corps"
+      },
+      "primaryMuscle": "biceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "seated-alternate-hammer-curl",
+      "name": {
+        "en": "Seated Alternating Hammer Curl",
+        "fr": "Curl marteau alterné assis"
+      },
+      "primaryMuscle": "biceps",
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ]
+    },
+    {
+      "id": "dumbbell-reverse-curl",
+      "name": {
+        "en": "Dumbbell Reverse Curl",
+        "fr": "Curl inversé haltères"
+      },
+      "primaryMuscle": "biceps",
+      "equipment": [
+        "dumbbells"
+      ]
+    },
+    {
+      "id": "dumbbell-biceps-curl",
+      "name": {
+        "en": "Dumbbell Biceps Curl",
+        "fr": "Curl biceps haltères"
+      },
+      "primaryMuscle": "biceps",
+      "equipment": [
+        "dumbbells"
+      ]
+    },
+    {
+      "id": "concentration-curl",
+      "name": {
+        "en": "Concentration Curl",
+        "fr": "Curl concentré"
+      },
+      "primaryMuscle": "biceps",
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ]
+    },
+    {
+      "id": "cross-body-hammer-curl",
+      "name": {
+        "en": "Cross-Body Hammer Curl",
+        "fr": "Curl marteau croisé"
+      },
+      "primaryMuscle": "biceps",
+      "equipment": [
+        "dumbbells"
+      ]
+    },
+    {
+      "id": "alternate-hammer-curl",
+      "name": {
+        "en": "Alternating Hammer Curl",
+        "fr": "Curl marteau alterné"
+      },
+      "primaryMuscle": "biceps",
+      "equipment": [
+        "dumbbells"
+      ]
+    },
+    {
+      "id": "incline-biceps-curl",
+      "name": {
+        "en": "Incline Biceps Curl (Both Arms)",
+        "fr": "Curl incliné haltères (deux bras)"
+      },
+      "primaryMuscle": "biceps",
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ]
+    },
+    {
+      "id": "alternate-incline-curl",
+      "name": {
+        "en": "Alternating Incline Dumbbell Curl",
+        "fr": "Curl incliné haltères alterné"
+      },
+      "primaryMuscle": "biceps",
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ]
+    },
+    {
+      "id": "incline-hammer-curl",
+      "name": {
+        "en": "Incline Hammer Curl",
+        "fr": "Curl marteau incliné"
+      },
+      "primaryMuscle": "biceps",
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ]
+    },
+    {
+      "id": "hammer-preacher-curl",
+      "name": {
+        "en": "One-Arm Hammer Preacher Curl",
+        "fr": "Curl marteau pupitre unilatéral"
+      },
+      "primaryMuscle": "biceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "zottman-preacher-curl",
+      "name": {
+        "en": "One-Arm Zottman Preacher Curl",
+        "fr": "Curl Zottman pupitre unilatéral"
+      },
+      "primaryMuscle": "biceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "dumbbell-preacher-curl",
+      "name": {
+        "en": "Dumbbell Preacher Curl",
+        "fr": "Curl pupitre haltère"
+      },
+      "primaryMuscle": "biceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "reverse-spider-curl",
+      "name": {
+        "en": "Dumbbell Reverse Spider Curl",
+        "fr": "Spider curl inversé haltères"
+      },
+      "primaryMuscle": "biceps",
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ]
+    },
+    {
+      "id": "seated-dumbbell-curl",
+      "name": {
+        "en": "Seated Dumbbell Curl",
+        "fr": "Curl haltères assis"
+      },
+      "primaryMuscle": "biceps",
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ]
+    },
+    {
+      "id": "seated-hammer-curl",
+      "name": {
+        "en": "Seated Hammer Curl",
+        "fr": "Curl marteau assis"
+      },
+      "primaryMuscle": "biceps",
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ]
+    },
+    {
+      "id": "two-arm-dumbbell-preacher-curl",
+      "name": {
+        "en": "Two-Arm Dumbbell Preacher Curl",
+        "fr": "Curl pupitre haltères deux bras"
+      },
+      "primaryMuscle": "biceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "single-arm-dumbbell-preacher-curl",
+      "name": {
+        "en": "Single-Arm Dumbbell Preacher Curl",
+        "fr": "Curl pupitre haltère unilatéral"
+      },
+      "primaryMuscle": "biceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "incline-bench-support-curl",
+      "name": {
+        "en": "One-Arm Curl Over Incline Bench",
+        "fr": "Curl unilatéral appuyé sur banc incliné"
+      },
+      "primaryMuscle": "biceps",
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ]
+    },
+    {
+      "id": "zottman-curl",
+      "name": {
+        "en": "Zottman Curl",
+        "fr": "Curl Zottman"
+      },
+      "primaryMuscle": "biceps",
+      "equipment": [
+        "dumbbells"
+      ]
+    },
+    {
+      "id": "close-grip-ez-bar-curl",
+      "name": {
+        "en": "Close-Grip EZ-Bar Curl",
+        "fr": "Curl barre EZ prise serrée"
+      },
+      "primaryMuscle": "biceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "close-grip-preacher-curl",
+      "name": {
+        "en": "Close-Grip EZ-Bar Preacher Curl",
+        "fr": "Curl pupitre barre EZ prise serrée"
+      },
+      "primaryMuscle": "biceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "ez-bar-curl",
+      "name": {
+        "en": "EZ-Bar Curl",
+        "fr": "Curl barre EZ"
+      },
+      "primaryMuscle": "biceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "preacher-curl",
+      "name": {
+        "en": "EZ-Bar Preacher Curl",
+        "fr": "Curl pupitre barre EZ"
+      },
+      "primaryMuscle": "biceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "ez-bar-reverse-curl",
+      "name": {
+        "en": "EZ-Bar Reverse Curl",
+        "fr": "Curl inversé barre EZ"
+      },
+      "primaryMuscle": "biceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "ez-bar-spider-curl",
+      "name": {
+        "en": "EZ-Bar Spider Curl",
+        "fr": "Spider curl barre EZ"
+      },
+      "primaryMuscle": "biceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "machine-biceps-curl",
+      "name": {
+        "en": "Seated Machine Curl",
+        "fr": "Curl biceps à la machine"
+      },
+      "primaryMuscle": "biceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "plate-loaded-preacher-curl",
+      "name": {
+        "en": "Plate-Loaded Preacher Curl",
+        "fr": "Curl pupitre machine à disques"
+      },
+      "primaryMuscle": "biceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "machine-preacher-curl",
+      "name": {
+        "en": "Machine Preacher Curl",
+        "fr": "Curl pupitre à la machine"
+      },
+      "primaryMuscle": "biceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "machine-bar-preacher-curl",
+      "name": {
+        "en": "Machine Preacher Curl (Bar)",
+        "fr": "Curl pupitre à la machine (barre)"
+      },
+      "primaryMuscle": "biceps",
+      "equipment": [
+        "gym"
       ]
     }
   ]
