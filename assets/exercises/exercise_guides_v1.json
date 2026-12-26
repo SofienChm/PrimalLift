@@ -1,0 +1,5016 @@
+{
+ "version": 1,
+ "status": "draft: awaiting owner approval",
+ "guides": {
+  "bench-press": {
+   "secondaryMuscles": [
+    "triceps",
+    "shoulders"
+   ],
+   "steps": {
+    "en": [
+     "Lie on the bench with your eyes under the bar and your feet flat on the floor.",
+     "Grip the bar a little wider than shoulder width and lift it off the rack.",
+     "Lower the bar slowly to the middle of your chest, elbows slightly tucked.",
+     "Breathe out and press the bar back up until your arms are straight."
+    ],
+    "fr": [
+     "Allongez-vous sur le banc, les yeux sous la barre et les pieds à plat au sol.",
+     "Saisissez la barre un peu plus large que les épaules et sortez-la du support.",
+     "Descendez la barre lentement jusqu’au milieu de la poitrine, coudes légèrement rentrés.",
+     "Soufflez et poussez la barre vers le haut jusqu’à ce que les bras soient tendus."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your shoulder blades squeezed together and your back on the bench.",
+     "Don’t bounce the bar off your chest; lower it under control.",
+     "Use a spotter or safety bars when you lift heavier weights."
+    ],
+    "fr": [
+     "Gardez les omoplates serrées et le dos en contact avec le banc.",
+     "Ne faites pas rebondir la barre sur la poitrine ; contrôlez la descente.",
+     "Faites-vous assurer ou utilisez les barres de sécurité quand la charge est lourde."
+    ]
+   }
+  },
+  "incline-dumbbell-press": {
+   "secondaryMuscles": [
+    "shoulders",
+    "triceps"
+   ],
+   "steps": {
+    "en": [
+     "Set the bench to a low incline and sit back with a dumbbell in each hand.",
+     "Hold the dumbbells at chest level, palms facing forward, feet flat on the floor.",
+     "Breathe out and press the dumbbells up until your arms are straight above your chest.",
+     "Lower them slowly back to the sides of your upper chest."
+    ],
+    "fr": [
+     "Réglez le banc sur une légère inclinaison et asseyez-vous avec un haltère dans chaque main.",
+     "Tenez les haltères au niveau de la poitrine, paumes vers l’avant, pieds à plat au sol.",
+     "Soufflez et poussez les haltères vers le haut jusqu’à tendre les bras au-dessus de la poitrine.",
+     "Redescendez-les lentement sur les côtés du haut de la poitrine."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep the incline low; a very steep bench shifts the work to your shoulders.",
+     "Don’t let your elbows flare straight out; keep them slightly below shoulder level.",
+     "Control the dumbbells on the way down instead of letting them drop."
+    ],
+    "fr": [
+     "Gardez une inclinaison faible ; un banc trop redressé fait travailler surtout les épaules.",
+     "N’ouvrez pas les coudes à l’horizontale ; gardez-les un peu sous la ligne des épaules.",
+     "Contrôlez la descente des haltères au lieu de les laisser tomber."
+    ]
+   }
+  },
+  "machine-fly": {
+   "secondaryMuscles": [
+    "shoulders"
+   ],
+   "steps": {
+    "en": [
+     "Adjust the seat so the handles are at chest height and sit with your back against the pad.",
+     "Grab the handles with a slight bend in your elbows.",
+     "Bring the handles together in front of your chest in a wide arc.",
+     "Squeeze briefly, then open your arms slowly back to the start."
+    ],
+    "fr": [
+     "Réglez le siège pour que les poignées soient à hauteur de poitrine et calez le dos contre le dossier.",
+     "Saisissez les poignées, coudes légèrement fléchis.",
+     "Rapprochez les poignées devant la poitrine en décrivant un grand arc de cercle.",
+     "Serrez un instant, puis rouvrez lentement les bras jusqu’à la position de départ."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep the same slight elbow bend all the way; don’t turn it into a press.",
+     "Only open as far as feels comfortable for your shoulders.",
+     "Keep your back and head against the pad."
+    ],
+    "fr": [
+     "Gardez la même légère flexion des coudes tout le long ; ne transformez pas le mouvement en développé.",
+     "N’ouvrez les bras que jusqu’où vos épaules restent à l’aise.",
+     "Gardez le dos et la tête contre le dossier."
+    ]
+   }
+  },
+  "push-up": {
+   "secondaryMuscles": [
+    "triceps",
+    "shoulders",
+    "abs"
+   ],
+   "steps": {
+    "en": [
+     "Place your hands on the floor a little wider than your shoulders, legs straight behind you.",
+     "Make a straight line from your head to your heels.",
+     "Bend your elbows and lower your chest close to the floor.",
+     "Breathe out and push the floor away until your arms are straight."
+    ],
+    "fr": [
+     "Placez les mains au sol un peu plus large que les épaules, jambes tendues derrière vous.",
+     "Alignez la tête, le dos et les talons.",
+     "Pliez les coudes et descendez la poitrine près du sol.",
+     "Soufflez et repoussez le sol jusqu’à tendre les bras."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Tighten your stomach and glutes so your hips don’t sag.",
+     "Keep your elbows at about 45 degrees from your body, not flared out wide.",
+     "If full push-ups are too hard, start with knee or incline push-ups."
+    ],
+    "fr": [
+     "Contractez le ventre et les fessiers pour que les hanches ne s’affaissent pas.",
+     "Gardez les coudes à environ 45 degrés du corps, pas grands ouverts.",
+     "Si les pompes complètes sont trop dures, commencez par les pompes sur les genoux ou inclinées."
+    ]
+   }
+  },
+  "lat-pulldown": {
+   "secondaryMuscles": [
+    "biceps",
+    "shoulders",
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Sit facing the machine and set the thigh pad so your legs are held firmly.",
+     "Grab the bar a little wider than shoulder width, palms facing away from you.",
+     "Lean back slightly and pull the bar down to your upper chest, leading with your elbows.",
+     "Slowly let the bar rise until your arms are straight again."
+    ],
+    "fr": [
+     "Asseyez-vous face à la machine et réglez le boudin pour bien bloquer vos cuisses.",
+     "Saisissez la barre un peu plus large que les épaules, paumes vers l’avant.",
+     "Inclinez-vous légèrement en arrière et tirez la barre vers le haut de la poitrine en menant avec les coudes.",
+     "Laissez remonter la barre lentement jusqu’à avoir les bras tendus."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Pull your shoulders down and back before you bend your arms.",
+     "Don’t swing your body back to move the weight; choose a load you can control.",
+     "Never pull the bar behind your neck; bring it to the front of your chest."
+    ],
+    "fr": [
+     "Abaissez et serrez les épaules avant de plier les bras.",
+     "Ne basculez pas le buste pour déplacer la charge ; choisissez un poids que vous contrôlez.",
+     "Ne tirez jamais la barre derrière la nuque ; amenez-la devant la poitrine."
+    ]
+   }
+  },
+  "seated-cable-row": {
+   "secondaryMuscles": [
+    "biceps",
+    "shoulders",
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Sit on the bench with your feet on the platform and knees slightly bent.",
+     "Grab the handle with straight arms, chest up and back straight.",
+     "Pull the handle toward your belly, squeezing your shoulder blades together.",
+     "Slowly straighten your arms to return, without rounding your back."
+    ],
+    "fr": [
+     "Asseyez-vous sur le banc, pieds sur les cale-pieds et genoux légèrement fléchis.",
+     "Saisissez la poignée bras tendus, poitrine sortie et dos droit.",
+     "Tirez la poignée vers le ventre en serrant les omoplates.",
+     "Tendez lentement les bras pour revenir, sans arrondir le dos."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your torso still; don’t rock back and forth to move the weight.",
+     "Keep your elbows close to your body as you pull.",
+     "Breathe out as you pull, breathe in as you return."
+    ],
+    "fr": [
+     "Gardez le buste immobile ; ne vous balancez pas pour déplacer la charge.",
+     "Gardez les coudes près du corps pendant le tirage.",
+     "Expirez en tirant, inspirez en revenant."
+    ]
+   }
+  },
+  "pull-up": {
+   "secondaryMuscles": [
+    "biceps",
+    "forearms",
+    "shoulders"
+   ],
+   "steps": {
+    "en": [
+     "Grab the bar a little wider than shoulder width, palms facing away from you.",
+     "Hang with straight arms and pull your shoulders slightly down.",
+     "Pull yourself up until your chin passes the bar, leading with your chest.",
+     "Lower yourself slowly until your arms are straight again."
+    ],
+    "fr": [
+     "Saisissez la barre un peu plus large que les épaules, paumes vers l’avant.",
+     "Suspendez-vous bras tendus et abaissez légèrement les épaules.",
+     "Tirez-vous vers le haut jusqu’à passer le menton au-dessus de la barre, poitrine en avant.",
+     "Redescendez lentement jusqu’à avoir les bras tendus."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Avoid swinging or kicking your legs to get up.",
+     "Go all the way down on each rep instead of doing half reps.",
+     "If you can’t do one yet, start with the assisted pull-up machine or a band."
+    ],
+    "fr": [
+     "Évitez de vous balancer ou de donner des coups de jambes pour monter.",
+     "Redescendez complètement à chaque répétition plutôt que de faire des demi-répétitions.",
+     "Si vous n’y arrivez pas encore, commencez par la machine d’assistance ou un élastique."
+    ]
+   }
+  },
+  "dumbbell-shoulder-press": {
+   "secondaryMuscles": [
+    "triceps"
+   ],
+   "steps": {
+    "en": [
+     "Sit or stand tall holding a dumbbell in each hand at shoulder height, palms facing forward.",
+     "Brace your stomach and keep your back straight.",
+     "Press the dumbbells up until your arms are almost straight overhead.",
+     "Lower them slowly back to shoulder height."
+    ],
+    "fr": [
+     "Asseyez-vous ou tenez-vous droit, un haltère dans chaque main à hauteur d’épaules, paumes vers l’avant.",
+     "Contractez le ventre et gardez le dos droit.",
+     "Poussez les haltères vers le haut jusqu’à ce que les bras soient presque tendus au-dessus de la tête.",
+     "Redescendez-les lentement à hauteur d’épaules."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Do not arch your lower back to push the weight up.",
+     "Keep your wrists straight, stacked above your elbows.",
+     "Use a weight you can control on the way down."
+    ],
+    "fr": [
+     "Ne creusez pas le bas du dos pour monter la charge.",
+     "Gardez les poignets droits, alignés au-dessus des coudes.",
+     "Choisissez une charge que vous contrôlez à la descente."
+    ]
+   }
+  },
+  "lateral-raise": {
+   "secondaryMuscles": [],
+   "steps": {
+    "en": [
+     "Stand tall with a dumbbell in each hand at your sides, palms facing in.",
+     "Keep a slight bend in your elbows.",
+     "Raise your arms out to the sides until they reach shoulder height.",
+     "Lower the dumbbells slowly back to your sides."
+    ],
+    "fr": [
+     "Tenez-vous droit, un haltère dans chaque main le long du corps, paumes vers l’intérieur.",
+     "Gardez les coudes légèrement fléchis.",
+     "Montez les bras sur les côtés jusqu’à hauteur d’épaules.",
+     "Redescendez lentement les haltères le long du corps."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Use light weights: swinging your body means the weight is too heavy.",
+     "Do not raise your hands above shoulder height.",
+     "Keep your shoulders down, away from your ears."
+    ],
+    "fr": [
+     "Prenez des charges légères : si vous balancez le corps, c’est trop lourd.",
+     "Ne montez pas les mains au-dessus des épaules.",
+     "Gardez les épaules basses, loin des oreilles."
+    ]
+   }
+  },
+  "dumbbell-curl": {
+   "secondaryMuscles": [
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Stand tall holding a dumbbell in each hand, arms by your sides, palms facing forward.",
+     "Curl one dumbbell up toward your shoulder, keeping the elbow close to your side.",
+     "Pause briefly at the top, then lower it slowly until the arm is straight.",
+     "Repeat with the other arm, alternating sides on each rep."
+    ],
+    "fr": [
+     "Tenez-vous droit, un haltère dans chaque main, bras le long du corps, paumes vers l’avant.",
+     "Montez un haltère vers l’épaule en gardant le coude près du corps.",
+     "Marquez une courte pause en haut, puis redescendez lentement jusqu’à tendre le bras.",
+     "Répétez avec l’autre bras, en alternant à chaque répétition."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your elbows still; don't swing your body to lift the weight.",
+     "Let the resting arm stay fully still while the other one works.",
+     "Lower the dumbbell as slowly as you lift it."
+    ],
+    "fr": [
+     "Gardez les coudes immobiles ; ne balancez pas le corps pour monter la charge.",
+     "Laissez le bras au repos immobile pendant que l’autre travaille.",
+     "Descendez l’haltère aussi lentement que vous le montez."
+    ]
+   }
+  },
+  "hammer-curl": {
+   "secondaryMuscles": [
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Stand tall with a dumbbell in each hand, palms facing your thighs.",
+     "Keeping your palms facing each other, curl both dumbbells up toward your shoulders.",
+     "Stop when your forearms are near vertical and squeeze for a moment.",
+     "Lower the dumbbells slowly until your arms are straight."
+    ],
+    "fr": [
+     "Tenez-vous droit, un haltère dans chaque main, paumes tournées vers les cuisses.",
+     "En gardant les paumes face à face, montez les deux haltères vers les épaules.",
+     "Arrêtez-vous quand les avant-bras sont presque verticaux et contractez un instant.",
+     "Redescendez lentement les haltères jusqu’à tendre les bras."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Hold the dumbbells like hammers: thumbs up for the whole movement.",
+     "Keep your elbows pinned to your sides instead of letting them drift forward.",
+     "Don't lean back to finish the rep; use a lighter weight instead."
+    ],
+    "fr": [
+     "Tenez les haltères comme des marteaux : pouces vers le haut pendant tout le mouvement.",
+     "Gardez les coudes collés au corps au lieu de les laisser avancer.",
+     "Ne vous penchez pas en arrière pour finir la répétition ; prenez plutôt plus léger."
+    ]
+   }
+  },
+  "incline-dumbbell-curl": {
+   "secondaryMuscles": [
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Set a bench to an incline and sit back with a dumbbell in each hand.",
+     "Let your arms hang straight down behind your body, palms facing forward.",
+     "Curl the dumbbells up without moving your upper arms forward.",
+     "Lower them slowly until your arms are fully straight again."
+    ],
+    "fr": [
+     "Réglez un banc en position inclinée et asseyez-vous, un haltère dans chaque main.",
+     "Laissez les bras pendre tendus derrière le corps, paumes vers l’avant.",
+     "Montez les haltères sans avancer le haut des bras.",
+     "Redescendez lentement jusqu’à ce que les bras soient de nouveau tendus."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your back and head against the bench during the whole set.",
+     "Start lighter than a standing curl; this position makes the move harder.",
+     "Don't let your elbows swing forward as you lift."
+    ],
+    "fr": [
+     "Gardez le dos et la tête contre le banc pendant toute la série.",
+     "Prenez plus léger que pour un curl debout : cette position rend l’exercice plus difficile.",
+     "Ne laissez pas les coudes partir vers l’avant pendant la montée."
+    ]
+   }
+  },
+  "triceps-pushdown": {
+   "secondaryMuscles": [],
+   "steps": {
+    "en": [
+     "Attach a bar or rope to the high pulley and grab it with both hands.",
+     "Stand tall, elbows tucked at your sides, forearms around chest height.",
+     "Push the handle down until your arms are straight.",
+     "Let it come back up slowly until your forearms are just above parallel to the floor."
+    ],
+    "fr": [
+     "Fixez une barre ou une corde à la poulie haute et saisissez-la à deux mains.",
+     "Tenez-vous droit, coudes collés au corps, avant-bras à peu près à hauteur de poitrine.",
+     "Poussez la poignée vers le bas jusqu’à avoir les bras tendus.",
+     "Laissez-la remonter lentement jusqu’à ce que les avant-bras dépassent un peu l’horizontale."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your elbows still at your sides: only your forearms move.",
+     "Do not lean over the bar to push with your body weight.",
+     "Control the weight on the way up."
+    ],
+    "fr": [
+     "Gardez les coudes fixes le long du corps : seuls les avant-bras bougent.",
+     "Ne vous penchez pas sur la barre pour pousser avec le poids du corps.",
+     "Contrôlez la charge à la remontée."
+    ]
+   }
+  },
+  "bench-dip": {
+   "secondaryMuscles": [
+    "chest",
+    "shoulders"
+   ],
+   "steps": {
+    "en": [
+     "Sit on the edge of a bench or sturdy chair, hands next to your hips, fingers forward.",
+     "Slide your hips off the edge, legs bent and feet flat on the floor.",
+     "Bend your elbows to lower your hips until your upper arms are about parallel to the floor.",
+     "Push through your hands to straighten your arms."
+    ],
+    "fr": [
+     "Asseyez-vous au bord d’un banc ou d’une chaise stable, mains à côté des hanches, doigts vers l’avant.",
+     "Avancez les hanches hors du banc, jambes fléchies et pieds à plat au sol.",
+     "Pliez les coudes pour descendre les hanches jusqu’à ce que les bras soient à peu près parallèles au sol.",
+     "Poussez sur les mains pour tendre les bras."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Make sure the bench or chair cannot slide or tip over.",
+     "Keep your back close to the bench and your elbows pointing back.",
+     "Do not go lower than feels comfortable for your shoulders."
+    ],
+    "fr": [
+     "Vérifiez que le banc ou la chaise ne peut ni glisser ni basculer.",
+     "Gardez le dos près du banc et les coudes orientés vers l’arrière.",
+     "Ne descendez pas plus bas que ce qui reste confortable pour vos épaules."
+    ]
+   }
+  },
+  "plank": {
+   "secondaryMuscles": [
+    "shoulders",
+    "glutes"
+   ],
+   "steps": {
+    "en": [
+     "Place your forearms on the floor, elbows under your shoulders.",
+     "Stretch your legs back and rest on your toes.",
+     "Lift your body so it forms a straight line from head to heels.",
+     "Hold the position while breathing normally."
+    ],
+    "fr": [
+     "Placez les avant-bras au sol, coudes sous les épaules.",
+     "Tendez les jambes vers l’arrière et appuyez-vous sur la pointe des pieds.",
+     "Soulevez le corps pour former une ligne droite de la tête aux talons.",
+     "Tenez la position en respirant normalement."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Do not let your hips sag or rise too high.",
+     "Squeeze your stomach and glutes to stay straight.",
+     "Rest on your knees if you cannot hold a straight line yet."
+    ],
+    "fr": [
+     "Ne laissez pas les hanches s’affaisser ni monter trop haut.",
+     "Contractez le ventre et les fessiers pour rester aligné.",
+     "Posez les genoux si vous ne tenez pas encore une ligne droite."
+    ]
+   }
+  },
+  "crunch": {
+   "secondaryMuscles": [],
+   "steps": {
+    "en": [
+     "Lie on your back, knees bent and feet flat on the floor.",
+     "Place your hands lightly behind your head or crossed on your chest.",
+     "Curl your shoulders off the floor by tightening your stomach.",
+     "Lower back down slowly."
+    ],
+    "fr": [
+     "Allongez-vous sur le dos, genoux fléchis et pieds à plat au sol.",
+     "Placez les mains légèrement derrière la tête ou croisées sur la poitrine.",
+     "Décollez les épaules du sol en contractant le ventre.",
+     "Redescendez lentement."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Do not pull on your head or neck with your hands.",
+     "Keep the movement small: your lower back stays on the floor.",
+     "Move slowly instead of using momentum."
+    ],
+    "fr": [
+     "Ne tirez pas sur la tête ou la nuque avec les mains.",
+     "Gardez un petit mouvement : le bas du dos reste au sol.",
+     "Bougez lentement au lieu de prendre de l’élan."
+    ]
+   }
+  },
+  "goblet-squat": {
+   "secondaryMuscles": [
+    "glutes",
+    "hamstrings",
+    "abs"
+   ],
+   "steps": {
+    "en": [
+     "Hold one dumbbell vertically against your chest with both hands.",
+     "Stand with your feet a bit wider than your hips, toes slightly out.",
+     "Bend your knees and push your hips back to sit down between your legs.",
+     "Go as low as you can with a straight back, then push through your feet to stand up."
+    ],
+    "fr": [
+     "Tenez un haltère vertical contre la poitrine à deux mains.",
+     "Placez les pieds un peu plus écartés que les hanches, pointes légèrement vers l’extérieur.",
+     "Pliez les genoux et reculez les hanches pour vous asseoir entre vos jambes.",
+     "Descendez aussi bas que possible dos droit, puis poussez dans les pieds pour remonter."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your chest up and your heels on the floor.",
+     "Let your knees follow the direction of your toes.",
+     "Do not round your back at the bottom."
+    ],
+    "fr": [
+     "Gardez la poitrine haute et les talons au sol.",
+     "Laissez les genoux suivre la direction des pointes de pied.",
+     "N’arrondissez pas le dos en bas du mouvement."
+    ]
+   }
+  },
+  "leg-press": {
+   "secondaryMuscles": [
+    "glutes",
+    "hamstrings"
+   ],
+   "steps": {
+    "en": [
+     "Sit in the machine with your back and head against the pad.",
+     "Place your feet shoulder-width apart in the middle of the platform.",
+     "Release the safety handles and bend your knees to lower the platform slowly.",
+     "Push the platform back up without fully locking your knees."
+    ],
+    "fr": [
+     "Installez-vous dans la machine, dos et tête contre le dossier.",
+     "Placez les pieds à la largeur des épaules au milieu de la plateforme.",
+     "Débloquez les sécurités et pliez les genoux pour descendre lentement la plateforme.",
+     "Poussez la plateforme vers le haut sans verrouiller complètement les genoux."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your lower back pressed against the seat: stop before it lifts.",
+     "Keep your knees in line with your toes.",
+     "Put the safety handles back before getting out."
+    ],
+    "fr": [
+     "Gardez le bas du dos collé au siège : arrêtez-vous avant qu’il se décolle.",
+     "Gardez les genoux dans l’axe des pointes de pied.",
+     "Remettez les sécurités avant de sortir de la machine."
+    ]
+   }
+  },
+  "leg-extension": {
+   "secondaryMuscles": [],
+   "steps": {
+    "en": [
+     "Sit in the machine with your back against the pad and knees at the edge of the seat.",
+     "Place the roller pad on the front of your ankles and hold the handles.",
+     "Straighten your legs to lift the pad.",
+     "Lower it back slowly."
+    ],
+    "fr": [
+     "Asseyez-vous dans la machine, dos contre le dossier, genoux au bord du siège.",
+     "Placez le boudin sur le devant des chevilles et tenez les poignées.",
+     "Tendez les jambes pour soulever le boudin.",
+     "Redescendez-le lentement."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Adjust the seat so your knees line up with the machine’s pivot point.",
+     "Do not kick the weight up: lift and lower with control.",
+     "Keep your hips on the seat."
+    ],
+    "fr": [
+     "Réglez le siège pour que vos genoux soient alignés avec l’axe de la machine.",
+     "Ne donnez pas de coup de pied : montez et descendez en contrôlant.",
+     "Gardez les hanches sur le siège."
+    ]
+   }
+  },
+  "romanian-deadlift": {
+   "secondaryMuscles": [
+    "glutes",
+    "back"
+   ],
+   "steps": {
+    "en": [
+     "Stand holding a barbell at hip height, hands just outside your thighs.",
+     "Keep your knees slightly bent and your back straight.",
+     "Push your hips back and slide the bar down along your legs until you feel a stretch behind your thighs.",
+     "Push your hips forward to stand back up."
+    ],
+    "fr": [
+     "Tenez-vous debout, barre à hauteur des hanches, mains juste à l’extérieur des cuisses.",
+     "Gardez les genoux légèrement fléchis et le dos droit.",
+     "Reculez les hanches et faites glisser la barre le long des jambes jusqu’à sentir un étirement derrière les cuisses.",
+     "Avancez les hanches pour revenir debout."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep the bar close to your legs the whole time.",
+     "Do not round your back: stop going down when your back starts to round.",
+     "This is a hip movement, not a squat: your knees barely bend."
+    ],
+    "fr": [
+     "Gardez la barre près des jambes pendant tout le mouvement.",
+     "N’arrondissez pas le dos : arrêtez la descente dès qu’il commence à s’arrondir.",
+     "C’est un mouvement de hanches, pas un squat : les genoux plient à peine."
+    ]
+   }
+  },
+  "lying-leg-curl": {
+   "secondaryMuscles": [
+    "calves"
+   ],
+   "steps": {
+    "en": [
+     "Lie face down on the machine with your knees just past the edge of the bench.",
+     "Place the roller pad just above your heels and hold the handles.",
+     "Bend your knees to bring the pad toward your glutes.",
+     "Lower it back slowly."
+    ],
+    "fr": [
+     "Allongez-vous sur le ventre sur la machine, genoux juste au-delà du bord du banc.",
+     "Placez le boudin juste au-dessus des talons et tenez les poignées.",
+     "Pliez les genoux pour amener le boudin vers les fessiers.",
+     "Redescendez-le lentement."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your hips pressed against the bench.",
+     "Do not swing the weight up: control both directions.",
+     "Adjust the machine so your knees line up with its pivot point."
+    ],
+    "fr": [
+     "Gardez les hanches plaquées contre le banc.",
+     "Ne lancez pas la charge : contrôlez la montée et la descente.",
+     "Réglez la machine pour que vos genoux soient alignés avec son axe."
+    ]
+   }
+  },
+  "hip-thrust": {
+   "secondaryMuscles": [
+    "hamstrings",
+    "quadriceps"
+   ],
+   "steps": {
+    "en": [
+     "Sit on the floor with your upper back against a bench and a padded barbell over your hips.",
+     "Bend your knees and place your feet flat, hip-width apart.",
+     "Push through your heels to lift your hips until your body is straight from shoulders to knees.",
+     "Squeeze your glutes at the top, then lower your hips slowly."
+    ],
+    "fr": [
+     "Asseyez-vous au sol, haut du dos contre un banc, barre protégée posée sur les hanches.",
+     "Pliez les genoux et posez les pieds à plat, écartés à la largeur des hanches.",
+     "Poussez dans les talons pour monter les hanches jusqu’à aligner épaules et genoux.",
+     "Serrez les fessiers en haut, puis redescendez lentement les hanches."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Do not arch your lower back at the top: stop when your hips are in line.",
+     "Keep your chin slightly tucked and look forward.",
+     "At the top, your shins should be roughly vertical: move your feet if not."
+    ],
+    "fr": [
+     "Ne cambrez pas le bas du dos en haut : arrêtez-vous quand les hanches sont alignées.",
+     "Gardez le menton légèrement rentré et le regard vers l’avant.",
+     "En haut, les tibias doivent être à peu près verticaux : déplacez les pieds sinon."
+    ]
+   }
+  },
+  "glute-bridge": {
+   "secondaryMuscles": [
+    "hamstrings"
+   ],
+   "steps": {
+    "en": [
+     "Lie on your back, knees bent and feet flat on the floor, hip-width apart.",
+     "Place your arms by your sides.",
+     "Push through your heels to lift your hips until your body is straight from shoulders to knees.",
+     "Squeeze your glutes at the top, then lower slowly."
+    ],
+    "fr": [
+     "Allongez-vous sur le dos, genoux fléchis, pieds à plat au sol à la largeur des hanches.",
+     "Placez les bras le long du corps.",
+     "Poussez dans les talons pour monter les hanches jusqu’à aligner épaules et genoux.",
+     "Serrez les fessiers en haut, puis redescendez lentement."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Do not arch your lower back to lift higher.",
+     "Keep your knees pointing forward, not falling in or out.",
+     "Pause for a second at the top of each rep."
+    ],
+    "fr": [
+     "Ne cambrez pas le bas du dos pour monter plus haut.",
+     "Gardez les genoux orientés vers l’avant, sans qu’ils rentrent ou s’ouvrent.",
+     "Marquez une pause d’une seconde en haut de chaque répétition."
+    ]
+   }
+  },
+  "standing-calf-raise": {
+   "secondaryMuscles": [],
+   "steps": {
+    "en": [
+     "Stand in the machine with the pads on your shoulders and the balls of your feet on the step.",
+     "Let your heels drop slowly below the step.",
+     "Push up onto your toes as high as you can.",
+     "Pause briefly at the top, then lower slowly."
+    ],
+    "fr": [
+     "Placez-vous dans la machine, épaules sous les appuis, avant des pieds sur la marche.",
+     "Laissez descendre lentement les talons sous la marche.",
+     "Montez sur la pointe des pieds le plus haut possible.",
+     "Marquez une courte pause en haut, puis redescendez lentement."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Use the full range: low stretch at the bottom, high at the top.",
+     "Keep your knees straight but not locked.",
+     "Do not bounce at the bottom."
+    ],
+    "fr": [
+     "Utilisez toute l’amplitude : bien bas en bas, bien haut en haut.",
+     "Gardez les genoux tendus sans les verrouiller.",
+     "Ne rebondissez pas en bas du mouvement."
+    ]
+   }
+  },
+  "seated-calf-raise": {
+   "secondaryMuscles": [],
+   "steps": {
+    "en": [
+     "Sit in the machine with the pad on your lower thighs and the balls of your feet on the step.",
+     "Release the safety lever and let your heels drop slowly.",
+     "Push up onto your toes as high as you can.",
+     "Pause briefly at the top, then lower slowly."
+    ],
+    "fr": [
+     "Asseyez-vous dans la machine, appui sur le bas des cuisses, avant des pieds sur la marche.",
+     "Débloquez la sécurité et laissez descendre lentement les talons.",
+     "Montez sur la pointe des pieds le plus haut possible.",
+     "Marquez une courte pause en haut, puis redescendez lentement."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Move slowly through the full range instead of bouncing.",
+     "Keep your feet pointing straight ahead.",
+     "Put the safety lever back before getting out."
+    ],
+    "fr": [
+     "Bougez lentement sur toute l’amplitude au lieu de rebondir.",
+     "Gardez les pieds orientés droit devant.",
+     "Remettez la sécurité avant de sortir de la machine."
+    ]
+   }
+  },
+  "wrist-curl": {
+   "secondaryMuscles": [],
+   "steps": {
+    "en": [
+     "Sit with your forearms resting on your thighs, a light dumbbell in each hand, palms up.",
+     "Let your wrists hang just past your knees.",
+     "Lower the dumbbells slowly by bending your wrists down.",
+     "Curl your wrists up as high as you can, then repeat."
+    ],
+    "fr": [
+     "Asseyez-vous, avant-bras posés sur les cuisses, un haltère léger dans chaque main, paumes vers le haut.",
+     "Laissez les poignets dépasser juste au-delà des genoux.",
+     "Descendez lentement les haltères en fléchissant les poignets vers le bas.",
+     "Enroulez les poignets vers le haut le plus possible, puis recommencez."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Only your wrists move: keep your forearms on your thighs.",
+     "Use a light weight and move slowly.",
+     "Do not let the dumbbell roll out of your fingers."
+    ],
+    "fr": [
+     "Seuls les poignets bougent : gardez les avant-bras sur les cuisses.",
+     "Prenez une charge légère et bougez lentement.",
+     "Ne laissez pas l’haltère rouler hors de vos doigts."
+    ]
+   }
+  },
+  "farmers-walk": {
+   "secondaryMuscles": [
+    "shoulders",
+    "abs",
+    "back"
+   ],
+   "steps": {
+    "en": [
+     "Stand between two dumbbells, bend your knees and pick them up with a straight back.",
+     "Stand tall, arms by your sides, shoulders back.",
+     "Walk forward with short, steady steps.",
+     "Stop, then put the dumbbells down by bending your knees."
+    ],
+    "fr": [
+     "Placez-vous entre deux haltères, pliez les genoux et saisissez-les dos droit.",
+     "Tenez-vous droit, bras le long du corps, épaules en arrière.",
+     "Marchez vers l’avant à petits pas réguliers.",
+     "Arrêtez-vous, puis reposez les haltères en pliant les genoux."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Grip the handles firmly and keep your wrists straight.",
+     "Do not lean to one side: stay upright.",
+     "Clear the path before you start walking."
+    ],
+    "fr": [
+     "Serrez fermement les poignées et gardez les poignets droits.",
+     "Ne penchez pas d’un côté : restez bien droit.",
+     "Dégagez le passage avant de commencer à marcher."
+    ]
+   }
+  },
+  "neck-flexion": {
+   "secondaryMuscles": [],
+   "steps": {
+    "en": [
+     "Sit or stand tall with your shoulders relaxed.",
+     "Slowly lower your chin toward your chest.",
+     "Pause briefly without forcing the stretch.",
+     "Slowly bring your head back to a neutral position."
+    ],
+    "fr": [
+     "Asseyez-vous ou tenez-vous droit, épaules relâchées.",
+     "Descendez lentement le menton vers la poitrine.",
+     "Marquez une courte pause sans forcer.",
+     "Ramenez lentement la tête en position neutre."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Move very slowly and keep the range small and comfortable.",
+     "Do not add weight or pull on your head with your hands.",
+     "Stop if you feel pain or discomfort."
+    ],
+    "fr": [
+     "Bougez très lentement, sur une petite amplitude confortable.",
+     "N’ajoutez pas de charge et ne tirez pas sur la tête avec les mains.",
+     "Arrêtez-vous en cas de douleur ou de gêne."
+    ]
+   }
+  },
+  "neck-extension": {
+   "secondaryMuscles": [],
+   "steps": {
+    "en": [
+     "Sit or stand tall with your shoulders relaxed and your chin level.",
+     "Slowly tilt your head back a little, looking slightly upward.",
+     "Pause briefly without forcing.",
+     "Slowly bring your head back to a neutral position."
+    ],
+    "fr": [
+     "Asseyez-vous ou tenez-vous droit, épaules relâchées, menton à l’horizontale.",
+     "Inclinez lentement la tête un peu vers l’arrière en regardant légèrement vers le haut.",
+     "Marquez une courte pause sans forcer.",
+     "Ramenez lentement la tête en position neutre."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep the movement small: do not drop your head all the way back.",
+     "Move very slowly, with no weight and no jerking.",
+     "Stop if you feel pain, dizziness or discomfort."
+    ],
+    "fr": [
+     "Gardez un petit mouvement : ne basculez pas la tête complètement en arrière.",
+     "Bougez très lentement, sans charge et sans à-coups.",
+     "Arrêtez-vous en cas de douleur, de vertige ou de gêne."
+    ]
+   }
+  },
+  "treadmill-walk": {
+   "secondaryMuscles": [
+    "quadriceps",
+    "calves",
+    "glutes"
+   ],
+   "steps": {
+    "en": [
+     "Stand on the side rails, clip on the safety key if there is one, and start the belt at a slow speed.",
+     "Step onto the belt and start walking.",
+     "Raise the speed little by little to a brisk pace you can keep while talking.",
+     "Slow down gradually before stopping the belt."
+    ],
+    "fr": [
+     "Placez-vous sur les bords, attachez la clé de sécurité s’il y en a une et démarrez le tapis lentement.",
+     "Montez sur le tapis et commencez à marcher.",
+     "Augmentez la vitesse peu à peu jusqu’à un pas soutenu qui vous permet encore de parler.",
+     "Ralentissez progressivement avant d’arrêter le tapis."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Walk upright and avoid holding the handrails the whole time.",
+     "Stay near the middle of the belt.",
+     "Add a slight incline to make it harder instead of running."
+    ],
+    "fr": [
+     "Marchez droit et évitez de tenir les poignées en permanence.",
+     "Restez vers le milieu du tapis.",
+     "Ajoutez une légère inclinaison pour augmenter la difficulté sans courir."
+    ]
+   }
+  },
+  "stationary-bike": {
+   "secondaryMuscles": [
+    "quadriceps",
+    "hamstrings",
+    "calves"
+   ],
+   "steps": {
+    "en": [
+     "Adjust the seat so your leg is almost straight when the pedal is at the bottom.",
+     "Sit with your back straight and hold the handlebars lightly.",
+     "Start pedaling at an easy pace to warm up.",
+     "Raise the resistance or speed to a pace you can keep, then slow down at the end."
+    ],
+    "fr": [
+     "Réglez la selle pour avoir la jambe presque tendue quand la pédale est en bas.",
+     "Asseyez-vous dos droit et tenez le guidon sans serrer.",
+     "Commencez à pédaler tranquillement pour vous échauffer.",
+     "Augmentez la résistance ou la cadence jusqu’à un rythme tenable, puis ralentissez à la fin."
+    ]
+   },
+   "tips": {
+    "en": [
+     "A seat that is too low or too high makes pedaling uncomfortable.",
+     "Keep your knees pointing forward.",
+     "Do not lean heavily on the handlebars."
+    ],
+    "fr": [
+     "Une selle trop basse ou trop haute rend le pédalage inconfortable.",
+     "Gardez les genoux orientés vers l’avant.",
+     "Ne vous appuyez pas lourdement sur le guidon."
+    ]
+   }
+  },
+  "rowing-machine": {
+   "secondaryMuscles": [
+    "back",
+    "quadriceps",
+    "biceps"
+   ],
+   "steps": {
+    "en": [
+     "Sit on the seat, strap your feet in and hold the handle with straight arms.",
+     "Push with your legs first, then lean back slightly.",
+     "Finish by pulling the handle to your lower ribs.",
+     "Return in reverse order: arms, then body, then bend your knees, and keep a steady rhythm."
+    ],
+    "fr": [
+     "Asseyez-vous, attachez les pieds et tenez la poignée bras tendus.",
+     "Poussez d’abord avec les jambes, puis inclinez légèrement le buste en arrière.",
+     "Terminez en tirant la poignée vers le bas des côtes.",
+     "Revenez dans l’ordre inverse : bras, buste, puis genoux, en gardant un rythme régulier."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Most of the push comes from your legs, not your arms.",
+     "Keep your back straight: do not hunch forward.",
+     "Start at a moderate pace you can keep."
+    ],
+    "fr": [
+     "L’essentiel de la poussée vient des jambes, pas des bras.",
+     "Gardez le dos droit : ne vous voûtez pas vers l’avant.",
+     "Commencez à un rythme modéré que vous pouvez tenir."
+    ]
+   }
+  },
+  "bodyweight-squat": {
+   "secondaryMuscles": [
+    "glutes",
+    "hamstrings"
+   ],
+   "steps": {
+    "en": [
+     "Stand with your feet about shoulder-width apart, toes slightly out.",
+     "Stretch your arms forward for balance.",
+     "Bend your knees and push your hips back as if sitting on a chair.",
+     "Go as low as you can with a straight back, then push through your feet to stand up."
+    ],
+    "fr": [
+     "Tenez-vous debout, pieds à peu près à la largeur des épaules, pointes légèrement vers l’extérieur.",
+     "Tendez les bras devant vous pour l’équilibre.",
+     "Pliez les genoux et reculez les hanches comme pour vous asseoir sur une chaise.",
+     "Descendez aussi bas que possible dos droit, puis poussez dans les pieds pour remonter."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your heels on the floor during the whole movement.",
+     "Do not let your knees collapse inward.",
+     "Keep your chest up and look straight ahead."
+    ],
+    "fr": [
+     "Gardez les talons au sol pendant tout le mouvement.",
+     "Ne laissez pas les genoux rentrer vers l’intérieur.",
+     "Gardez la poitrine haute et le regard droit devant."
+    ]
+   }
+  },
+  "reverse-lunge": {
+   "secondaryMuscles": [
+    "glutes",
+    "hamstrings"
+   ],
+   "steps": {
+    "en": [
+     "Stand tall with your feet hip-width apart.",
+     "Take a big step back with one foot.",
+     "Bend both knees until your back knee is close to the floor.",
+     "Push through your front foot to return to standing, then switch legs."
+    ],
+    "fr": [
+     "Tenez-vous droit, pieds écartés à la largeur des hanches.",
+     "Faites un grand pas en arrière avec une jambe.",
+     "Pliez les deux genoux jusqu’à ce que le genou arrière soit proche du sol.",
+     "Poussez sur le pied avant pour revenir debout, puis changez de jambe."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your front knee in line with your toes.",
+     "Keep your upper body upright.",
+     "Hold a wall or chair for balance if needed."
+    ],
+    "fr": [
+     "Gardez le genou avant dans l’axe des pointes de pied.",
+     "Gardez le buste droit.",
+     "Tenez-vous à un mur ou une chaise pour l’équilibre si besoin."
+    ]
+   }
+  },
+  "wall-sit": {
+   "secondaryMuscles": [
+    "glutes"
+   ],
+   "steps": {
+    "en": [
+     "Stand with your back against a wall, feet about two steps forward.",
+     "Slide down the wall until your knees are bent at about a right angle.",
+     "Keep your back flat against the wall and feet flat on the floor.",
+     "Hold the position while breathing normally."
+    ],
+    "fr": [
+     "Placez-vous dos au mur, pieds environ deux pas devant vous.",
+     "Glissez le long du mur jusqu’à avoir les genoux pliés à environ angle droit.",
+     "Gardez le dos à plat contre le mur et les pieds à plat au sol.",
+     "Tenez la position en respirant normalement."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your knees above your ankles, not past your toes.",
+     "Do not push on your thighs with your hands.",
+     "Stay higher on the wall to make it easier."
+    ],
+    "fr": [
+     "Gardez les genoux au-dessus des chevilles, pas au-delà des pointes de pied.",
+     "Ne vous appuyez pas sur les cuisses avec les mains.",
+     "Restez plus haut contre le mur pour faciliter."
+    ]
+   }
+  },
+  "knee-push-up": {
+   "secondaryMuscles": [
+    "triceps",
+    "shoulders",
+    "abs"
+   ],
+   "steps": {
+    "en": [
+     "Kneel on the floor and place your hands a little wider than your shoulders.",
+     "Walk your hands forward so your body forms a straight line from head to knees.",
+     "Bend your elbows and lower your chest toward the floor.",
+     "Breathe out and push back up until your arms are straight."
+    ],
+    "fr": [
+     "Mettez-vous à genoux et placez les mains un peu plus large que les épaules.",
+     "Avancez les mains pour aligner la tête, le dos et les genoux.",
+     "Pliez les coudes et descendez la poitrine vers le sol.",
+     "Soufflez et remontez jusqu’à tendre les bras."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your hips in line with your back; don’t stick your bottom up in the air.",
+     "Put a cushion or mat under your knees if the floor is hard.",
+     "Lower all the way with control before pushing back up."
+    ],
+    "fr": [
+     "Gardez les hanches dans l’alignement du dos ; ne levez pas les fesses.",
+     "Placez un coussin ou un tapis sous les genoux si le sol est dur.",
+     "Descendez complètement et avec contrôle avant de remonter."
+    ]
+   }
+  },
+  "pike-push-up": {
+   "secondaryMuscles": [
+    "triceps",
+    "chest"
+   ],
+   "steps": {
+    "en": [
+     "Start in a push-up position, then walk your feet in and lift your hips high.",
+     "Your body forms an upside-down V, hands shoulder-width apart.",
+     "Bend your elbows to lower the top of your head toward the floor.",
+     "Push back up until your arms are straight."
+    ],
+    "fr": [
+     "Partez en position de pompe, puis rapprochez les pieds et montez les hanches.",
+     "Votre corps forme un V inversé, mains écartées à la largeur des épaules.",
+     "Pliez les coudes pour descendre le haut de la tête vers le sol.",
+     "Poussez pour remonter jusqu’à avoir les bras tendus."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your hips high during the whole movement.",
+     "Go down slowly and only as low as you can control.",
+     "Bend your knees slightly if your hamstrings feel tight."
+    ],
+    "fr": [
+     "Gardez les hanches hautes pendant tout le mouvement.",
+     "Descendez lentement et seulement aussi bas que vous contrôlez.",
+     "Fléchissez un peu les genoux si l’arrière des cuisses tire."
+    ]
+   }
+  },
+  "superman": {
+   "secondaryMuscles": [
+    "glutes",
+    "hamstrings",
+    "shoulders"
+   ],
+   "steps": {
+    "en": [
+     "Lie face down on a mat with your arms stretched out in front of you.",
+     "Keep your head in line with your body, looking at the floor.",
+     "Lift your arms, chest and legs a few centimetres off the floor at the same time.",
+     "Hold for a moment, then lower everything slowly back to the floor."
+    ],
+    "fr": [
+     "Allongez-vous sur le ventre sur un tapis, bras tendus devant vous.",
+     "Gardez la tête dans l’alignement du corps, regard vers le sol.",
+     "Décollez en même temps les bras, la poitrine et les jambes de quelques centimètres.",
+     "Tenez un instant, puis reposez tout lentement au sol."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Lift only a little; a small, controlled movement is enough.",
+     "Don’t throw your head back; keep your neck relaxed.",
+     "Squeeze your glutes to help lift your legs."
+    ],
+    "fr": [
+     "Montez seulement un peu ; un petit mouvement contrôlé suffit.",
+     "Ne rejetez pas la tête en arrière ; gardez la nuque détendue.",
+     "Contractez les fessiers pour aider à lever les jambes."
+    ]
+   }
+  },
+  "bodyweight-calf-raise": {
+   "secondaryMuscles": [],
+   "steps": {
+    "en": [
+     "Stand tall with your feet hip-width apart, holding a wall or chair for balance.",
+     "Push up onto your toes as high as you can.",
+     "Pause briefly at the top.",
+     "Lower your heels slowly back to the floor."
+    ],
+    "fr": [
+     "Tenez-vous droit, pieds à la largeur des hanches, en vous tenant à un mur ou une chaise.",
+     "Montez sur la pointe des pieds le plus haut possible.",
+     "Marquez une courte pause en haut.",
+     "Redescendez lentement les talons au sol."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Do not bounce: control every rep.",
+     "Keep your weight on the balls of your feet, not the outer edges.",
+     "Stand on a step and let your heels drop below it to make it harder."
+    ],
+    "fr": [
+     "Ne rebondissez pas : contrôlez chaque répétition.",
+     "Gardez le poids sur l’avant du pied, pas sur les bords extérieurs.",
+     "Placez-vous sur une marche et laissez descendre les talons pour augmenter la difficulté."
+    ]
+   }
+  },
+  "side-plank": {
+   "secondaryMuscles": [
+    "shoulders",
+    "glutes"
+   ],
+   "steps": {
+    "en": [
+     "Lie on your side with your forearm on the floor, elbow under your shoulder.",
+     "Stack your feet or place one in front of the other.",
+     "Lift your hips so your body forms a straight line from head to feet.",
+     "Hold, then repeat on the other side."
+    ],
+    "fr": [
+     "Allongez-vous sur le côté, avant-bras au sol, coude sous l’épaule.",
+     "Superposez les pieds ou placez-en un devant l’autre.",
+     "Soulevez les hanches pour former une ligne droite de la tête aux pieds.",
+     "Tenez la position, puis changez de côté."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Do not let your hips drop toward the floor.",
+     "Keep your head in line with your body.",
+     "Bend your bottom knee and rest on it to make it easier."
+    ],
+    "fr": [
+     "Ne laissez pas les hanches descendre vers le sol.",
+     "Gardez la tête dans l’alignement du corps.",
+     "Fléchissez le genou du dessous et posez-le au sol pour faciliter."
+    ]
+   }
+  },
+  "mountain-climber": {
+   "secondaryMuscles": [
+    "abs",
+    "shoulders",
+    "quadriceps"
+   ],
+   "steps": {
+    "en": [
+     "Start in a high plank: hands under your shoulders, body straight.",
+     "Bring one knee toward your chest.",
+     "Switch legs, bringing the other knee in as the first foot goes back.",
+     "Keep alternating at a steady pace you can control."
+    ],
+    "fr": [
+     "Partez en planche bras tendus : mains sous les épaules, corps aligné.",
+     "Ramenez un genou vers la poitrine.",
+     "Changez de jambe en ramenant l’autre genou pendant que le premier pied repart en arrière.",
+     "Continuez à alterner à un rythme régulier et contrôlé."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your hips low, in line with your shoulders.",
+     "Keep your hands firmly under your shoulders.",
+     "Go slower if your form starts to break down."
+    ],
+    "fr": [
+     "Gardez les hanches basses, alignées avec les épaules.",
+     "Gardez les mains bien placées sous les épaules.",
+     "Ralentissez si votre posture commence à se dégrader."
+    ]
+   }
+  },
+  "burpee": {
+   "secondaryMuscles": [
+    "quadriceps",
+    "chest",
+    "shoulders"
+   ],
+   "steps": {
+    "en": [
+     "Stand with your feet shoulder-width apart.",
+     "Squat down and place your hands on the floor.",
+     "Jump or step your feet back into a plank.",
+     "Bring your feet back toward your hands, then stand up and jump lightly."
+    ],
+    "fr": [
+     "Tenez-vous debout, pieds à la largeur des épaules.",
+     "Accroupissez-vous et posez les mains au sol.",
+     "Sautez ou reculez les pieds pour vous placer en planche.",
+     "Ramenez les pieds vers les mains, puis relevez-vous et faites un petit saut."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Step back and forward instead of jumping to make it easier.",
+     "Keep your body straight in the plank, hips not sagging.",
+     "Land softly with your knees slightly bent."
+    ],
+    "fr": [
+     "Reculez et avancez les pieds au lieu de sauter pour faciliter.",
+     "Gardez le corps aligné en planche, sans laisser tomber les hanches.",
+     "Réceptionnez-vous en douceur, genoux légèrement fléchis."
+    ]
+   }
+  },
+  "jumping-jacks": {
+   "secondaryMuscles": [
+    "calves",
+    "shoulders",
+    "quadriceps"
+   ],
+   "steps": {
+    "en": [
+     "Stand tall with your feet together and arms by your sides.",
+     "Jump your feet apart while raising your arms above your head.",
+     "Jump back to the start position.",
+     "Repeat at a steady rhythm."
+    ],
+    "fr": [
+     "Tenez-vous droit, pieds joints, bras le long du corps.",
+     "Sautez en écartant les pieds tout en levant les bras au-dessus de la tête.",
+     "Revenez en sautant à la position de départ.",
+     "Enchaînez à un rythme régulier."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Land softly on the balls of your feet.",
+     "Step out one foot at a time instead of jumping to make it easier.",
+     "Keep your knees slightly bent when you land."
+    ],
+    "fr": [
+     "Réceptionnez-vous en douceur sur l’avant des pieds.",
+     "Écartez un pied après l’autre au lieu de sauter pour faciliter.",
+     "Gardez les genoux légèrement fléchis à la réception."
+    ]
+   }
+  },
+  "dumbbell-row": {
+   "secondaryMuscles": [
+    "biceps",
+    "shoulders",
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Place one knee and the same-side hand on a bench, back flat.",
+     "Hold a dumbbell in the other hand, arm hanging straight down.",
+     "Pull the dumbbell toward your hip, keeping your elbow close to your body.",
+     "Lower it slowly until your arm is straight, then switch sides after your set."
+    ],
+    "fr": [
+     "Posez un genou et la main du même côté sur un banc, dos plat.",
+     "Tenez un haltère dans l’autre main, bras tendu vers le sol.",
+     "Tirez l’haltère vers la hanche en gardant le coude près du corps.",
+     "Redescendez lentement jusqu’au bras tendu, puis changez de côté après la série."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your back flat; don’t round it to lift more.",
+     "Don’t twist your torso to swing the weight up.",
+     "Breathe out as you pull, breathe in as you lower."
+    ],
+    "fr": [
+     "Gardez le dos plat ; ne l’arrondissez pas pour soulever plus lourd.",
+     "Ne tournez pas le buste pour lancer la charge.",
+     "Expirez en tirant, inspirez en redescendant."
+    ]
+   }
+  },
+  "dumbbell-floor-press": {
+   "secondaryMuscles": [
+    "triceps",
+    "shoulders"
+   ],
+   "steps": {
+    "en": [
+     "Lie on your back on the floor, knees bent, a dumbbell in each hand.",
+     "Rest your upper arms on the floor, dumbbells above your chest, palms facing forward.",
+     "Breathe out and press the dumbbells up until your arms are straight.",
+     "Lower them slowly until your upper arms lightly touch the floor."
+    ],
+    "fr": [
+     "Allongez-vous sur le dos au sol, genoux fléchis, un haltère dans chaque main.",
+     "Posez le haut des bras au sol, haltères au-dessus de la poitrine, paumes vers l’avant.",
+     "Soufflez et poussez les haltères vers le haut jusqu’à tendre les bras.",
+     "Redescendez lentement jusqu’à ce que le haut des bras touche légèrement le sol."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Let your arms touch the floor softly; don’t bang your elbows down.",
+     "Keep your elbows at about 45 degrees from your body.",
+     "Keep your wrists straight, stacked above your elbows."
+    ],
+    "fr": [
+     "Laissez les bras toucher le sol en douceur ; ne cognez pas les coudes.",
+     "Gardez les coudes à environ 45 degrés du corps.",
+     "Gardez les poignets droits, alignés au-dessus des coudes."
+    ]
+   }
+  },
+  "dumbbell-romanian-deadlift": {
+   "secondaryMuscles": [
+    "glutes",
+    "back"
+   ],
+   "steps": {
+    "en": [
+     "Stand holding a dumbbell in each hand in front of your thighs.",
+     "Keep your knees slightly bent and your back straight.",
+     "Push your hips back and lower the dumbbells along your legs until you feel a stretch behind your thighs.",
+     "Push your hips forward to stand back up."
+    ],
+    "fr": [
+     "Tenez-vous debout, un haltère dans chaque main devant les cuisses.",
+     "Gardez les genoux légèrement fléchis et le dos droit.",
+     "Reculez les hanches et descendez les haltères le long des jambes jusqu’à sentir un étirement derrière les cuisses.",
+     "Avancez les hanches pour revenir debout."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep the dumbbells close to your legs.",
+     "Do not round your back: stop going down when your back starts to round.",
+     "Your knees barely bend: the movement comes from your hips."
+    ],
+    "fr": [
+     "Gardez les haltères près des jambes.",
+     "N’arrondissez pas le dos : arrêtez la descente dès qu’il commence à s’arrondir.",
+     "Les genoux plient à peine : le mouvement vient des hanches."
+    ]
+   }
+  },
+  "band-row": {
+   "secondaryMuscles": [
+    "biceps",
+    "shoulders"
+   ],
+   "steps": {
+    "en": [
+     "Sit with legs straight and loop the band around your feet, or anchor it at chest height.",
+     "Hold one end in each hand, arms straight, back tall.",
+     "Pull the handles toward your belly, squeezing your shoulder blades together.",
+     "Slowly let your arms go forward again, keeping tension in the band."
+    ],
+    "fr": [
+     "Asseyez-vous jambes tendues et passez l’élastique autour des pieds, ou fixez-le à hauteur de poitrine.",
+     "Tenez une extrémité dans chaque main, bras tendus, dos droit.",
+     "Tirez vers le ventre en serrant les omoplates.",
+     "Ramenez lentement les bras vers l’avant en gardant l’élastique tendu."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Check that the band is secure and not damaged before you start.",
+     "Don’t lean back to pull; keep your torso still.",
+     "Control the return instead of letting the band snap your arms forward."
+    ],
+    "fr": [
+     "Vérifiez que l’élastique est bien fixé et en bon état avant de commencer.",
+     "Ne vous penchez pas en arrière pour tirer ; gardez le buste immobile.",
+     "Contrôlez le retour au lieu de laisser l’élastique ramener vos bras d’un coup."
+    ]
+   }
+  },
+  "band-pull-apart": {
+   "secondaryMuscles": [
+    "back"
+   ],
+   "steps": {
+    "en": [
+     "Stand tall holding a band in front of you at shoulder height, hands shoulder-width apart.",
+     "Keep your arms straight with a slight bend in the elbows.",
+     "Pull the band apart by moving your hands out to the sides until it touches your chest.",
+     "Return slowly to the start."
+    ],
+    "fr": [
+     "Tenez-vous droit, l’élastique devant vous à hauteur d’épaules, mains écartées à la largeur des épaules.",
+     "Gardez les bras tendus, coudes légèrement fléchis.",
+     "Écartez l’élastique en ouvrant les bras sur les côtés jusqu’à ce qu’il touche la poitrine.",
+     "Revenez lentement à la position de départ."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Squeeze your shoulder blades together at the end of the movement.",
+     "Do not shrug your shoulders up toward your ears.",
+     "Control the band on the way back instead of letting it snap."
+    ],
+    "fr": [
+     "Serrez les omoplates l’une vers l’autre en fin de mouvement.",
+     "Ne haussez pas les épaules vers les oreilles.",
+     "Contrôlez le retour au lieu de laisser l’élastique claquer."
+    ]
+   }
+  },
+  "band-curl": {
+   "secondaryMuscles": [
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Stand on the middle of the band with feet hip-width apart.",
+     "Hold one end in each hand, arms straight, palms facing forward.",
+     "Curl your hands up toward your shoulders, keeping the elbows at your sides.",
+     "Lower slowly, keeping some tension in the band at the bottom."
+    ],
+    "fr": [
+     "Placez-vous debout sur le milieu de l’élastique, pieds écartés à largeur de hanches.",
+     "Tenez une extrémité dans chaque main, bras tendus, paumes vers l’avant.",
+     "Montez les mains vers les épaules en gardant les coudes le long du corps.",
+     "Redescendez lentement en gardant un peu de tension dans l’élastique en bas."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Control the way down; don't let the band snap your arms back.",
+     "Stand wider or shorten the band for more resistance.",
+     "Check the band for tears before each workout."
+    ],
+    "fr": [
+     "Contrôlez la descente ; ne laissez pas l’élastique ramener vos bras d’un coup.",
+     "Écartez davantage les pieds ou raccourcissez l’élastique pour plus de résistance.",
+     "Vérifiez que l’élastique n’est pas abîmé avant chaque séance."
+    ]
+   }
+  },
+  "band-pushdown": {
+   "secondaryMuscles": [],
+   "steps": {
+    "en": [
+     "Anchor the band high, for example over a door, and hold one end in each hand.",
+     "Stand tall with your elbows tucked at your sides, forearms around chest height.",
+     "Push your hands down until your arms are straight.",
+     "Let your hands come back up slowly."
+    ],
+    "fr": [
+     "Accrochez l’élastique en hauteur, par exemple en haut d’une porte, et tenez une extrémité dans chaque main.",
+     "Tenez-vous droit, coudes collés au corps, avant-bras à peu près à hauteur de poitrine.",
+     "Poussez les mains vers le bas jusqu’à avoir les bras tendus.",
+     "Laissez les mains remonter lentement."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Check that the band is securely anchored before you start.",
+     "Keep your elbows still: only your forearms move.",
+     "Step farther from the anchor to make it harder."
+    ],
+    "fr": [
+     "Vérifiez que l’élastique est bien fixé avant de commencer.",
+     "Gardez les coudes fixes : seuls les avant-bras bougent.",
+     "Éloignez-vous du point d’ancrage pour augmenter la difficulté."
+    ]
+   }
+  },
+  "kettlebell-swing": {
+   "secondaryMuscles": [
+    "hamstrings",
+    "back",
+    "abs"
+   ],
+   "steps": {
+    "en": [
+     "Stand with feet a bit wider than your hips, holding the kettlebell with both hands.",
+     "Push your hips back and swing the kettlebell between your legs, back straight.",
+     "Drive your hips forward to swing the kettlebell up to about chest height.",
+     "Let it swing back down between your legs and repeat in a steady rhythm."
+    ],
+    "fr": [
+     "Placez les pieds un peu plus écartés que les hanches, kettlebell tenue à deux mains.",
+     "Reculez les hanches et faites passer la kettlebell entre les jambes, dos droit.",
+     "Projetez les hanches vers l’avant pour monter la kettlebell à hauteur de poitrine environ.",
+     "Laissez-la redescendre entre les jambes et enchaînez à un rythme régulier."
+    ]
+   },
+   "tips": {
+    "en": [
+     "The power comes from your hips, not from lifting with your arms.",
+     "It is a hip hinge, not a squat: your knees bend only a little.",
+     "Keep your back straight and clear space around you."
+    ],
+    "fr": [
+     "La force vient des hanches, pas des bras qui soulèvent.",
+     "C’est une bascule des hanches, pas un squat : les genoux plient peu.",
+     "Gardez le dos droit et dégagez l’espace autour de vous."
+    ]
+   }
+  },
+  "kettlebell-deadlift": {
+   "secondaryMuscles": [
+    "glutes",
+    "quadriceps",
+    "back"
+   ],
+   "steps": {
+    "en": [
+     "Stand with your feet hip-width apart, kettlebell on the floor between your feet.",
+     "Push your hips back and bend your knees to grab the handle with both hands.",
+     "Straighten your back and tighten your stomach.",
+     "Stand up by pushing through your feet, then lower the kettlebell the same way."
+    ],
+    "fr": [
+     "Placez les pieds à la largeur des hanches, kettlebell au sol entre les pieds.",
+     "Reculez les hanches et pliez les genoux pour saisir la poignée à deux mains.",
+     "Redressez le dos et contractez le ventre.",
+     "Relevez-vous en poussant dans les pieds, puis redescendez la kettlebell de la même façon."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your back straight from start to finish.",
+     "Keep the kettlebell close to your body.",
+     "Stand tall at the top without leaning back."
+    ],
+    "fr": [
+     "Gardez le dos droit du début à la fin.",
+     "Gardez la kettlebell près du corps.",
+     "Grandissez-vous en haut sans vous pencher en arrière."
+    ]
+   }
+  },
+  "chin-up": {
+   "secondaryMuscles": [
+    "back",
+    "forearms",
+    "shoulders"
+   ],
+   "steps": {
+    "en": [
+     "Grip the bar with palms facing you, hands about shoulder-width apart.",
+     "Hang with arms straight and tighten your stomach.",
+     "Pull yourself up until your chin passes above the bar.",
+     "Lower yourself slowly until your arms are straight again."
+    ],
+    "fr": [
+     "Saisissez la barre paumes tournées vers vous, mains à largeur d’épaules.",
+     "Suspendez-vous bras tendus et gainez le ventre.",
+     "Tirez-vous vers le haut jusqu’à ce que le menton passe au-dessus de la barre.",
+     "Redescendez lentement jusqu’à ce que les bras soient de nouveau tendus."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Avoid kicking or swinging your legs to get up.",
+     "Can't do one yet? Jump to the top and lower yourself slowly, or use a band for help.",
+     "Pull your shoulders down and back at the start of each rep."
+    ],
+    "fr": [
+     "Évitez de donner des coups de jambes ou de vous balancer pour monter.",
+     "Pas encore de traction complète ? Sautez en haut puis descendez lentement, ou aidez-vous d’un élastique.",
+     "Abaissez et reculez les épaules au début de chaque répétition."
+    ]
+   }
+  },
+  "hanging-knee-raise": {
+   "secondaryMuscles": [
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Hang from a pull-up bar with straight arms, hands shoulder-width apart.",
+     "Keep your legs together and your body still.",
+     "Lift your knees toward your chest by tightening your stomach.",
+     "Lower your legs slowly without swinging."
+    ],
+    "fr": [
+     "Suspendez-vous à une barre de traction, bras tendus, mains écartées à la largeur des épaules.",
+     "Gardez les jambes serrées et le corps immobile.",
+     "Montez les genoux vers la poitrine en contractant le ventre.",
+     "Redescendez les jambes lentement sans balancer."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Avoid swinging: pause briefly at the bottom of each rep.",
+     "Tilt your hips slightly up at the top instead of only lifting your knees.",
+     "Keep your shoulders active, not relaxed up by your ears."
+    ],
+    "fr": [
+     "Évitez de balancer : marquez une courte pause en bas de chaque répétition.",
+     "Enroulez légèrement le bassin en haut au lieu de seulement monter les genoux.",
+     "Gardez les épaules actives, pas relâchées contre les oreilles."
+    ]
+   }
+  },
+  "incline-push-up": {
+   "secondaryMuscles": [
+    "triceps",
+    "shoulders",
+    "abs"
+   ],
+   "steps": {
+    "en": [
+     "Place your hands on the edge of a bench or chair, a little wider than your shoulders.",
+     "Step your feet back so your body forms a straight line from head to heels.",
+     "Bend your elbows and lower your chest toward the edge.",
+     "Breathe out and push back up until your arms are straight."
+    ],
+    "fr": [
+     "Posez les mains sur le bord d’un banc ou d’une chaise, un peu plus large que les épaules.",
+     "Reculez les pieds pour aligner la tête, le dos et les talons.",
+     "Pliez les coudes et descendez la poitrine vers le bord.",
+     "Soufflez et remontez jusqu’à tendre les bras."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Make sure the bench or chair is stable and won’t slide.",
+     "Keep your stomach tight so your hips don’t sag.",
+     "The higher your hands, the easier it is; go lower as you get stronger."
+    ],
+    "fr": [
+     "Vérifiez que le banc ou la chaise est stable et ne glisse pas.",
+     "Gardez le ventre serré pour que les hanches ne s’affaissent pas.",
+     "Plus les mains sont hautes, plus c’est facile ; descendez le support en progressant."
+    ]
+   }
+  },
+  "dumbbell-bench-press": {
+   "secondaryMuscles": [
+    "triceps",
+    "shoulders"
+   ],
+   "steps": {
+    "en": [
+     "Lie on a flat bench with a dumbbell in each hand, feet flat on the floor.",
+     "Hold the dumbbells at the sides of your chest, palms facing forward.",
+     "Breathe out and press the dumbbells up until your arms are straight.",
+     "Lower them slowly back to the sides of your chest."
+    ],
+    "fr": [
+     "Allongez-vous sur un banc plat, un haltère dans chaque main, pieds à plat au sol.",
+     "Tenez les haltères sur les côtés de la poitrine, paumes vers l’avant.",
+     "Soufflez et poussez les haltères vers le haut jusqu’à tendre les bras.",
+     "Redescendez-les lentement sur les côtés de la poitrine."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your shoulder blades squeezed together and your back on the bench.",
+     "Don’t let the dumbbells drift too far apart at the bottom; stay in control.",
+     "Keep your wrists straight, stacked above your elbows."
+    ],
+    "fr": [
+     "Gardez les omoplates serrées et le dos en contact avec le banc.",
+     "Ne laissez pas les haltères s’écarter trop en bas ; restez en contrôle.",
+     "Gardez les poignets droits, alignés au-dessus des coudes."
+    ]
+   }
+  },
+  "incline-bench-press": {
+   "secondaryMuscles": [
+    "shoulders",
+    "triceps"
+   ],
+   "steps": {
+    "en": [
+     "Lie on the incline bench with your eyes under the bar and your feet flat on the floor.",
+     "Grip the bar a little wider than shoulder width and lift it off the rack.",
+     "Lower the bar slowly to your upper chest, just below the collarbones.",
+     "Breathe out and press the bar back up until your arms are straight."
+    ],
+    "fr": [
+     "Allongez-vous sur le banc incliné, les yeux sous la barre et les pieds à plat au sol.",
+     "Saisissez la barre un peu plus large que les épaules et sortez-la du support.",
+     "Descendez lentement la barre vers le haut de la poitrine, juste sous les clavicules.",
+     "Soufflez et poussez la barre vers le haut jusqu’à tendre les bras."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your back against the bench; don’t arch up to move more weight.",
+     "Don’t bounce the bar off your chest; lower it under control.",
+     "Use a spotter or safety bars when you lift heavier weights."
+    ],
+    "fr": [
+     "Gardez le dos contre le banc ; ne cambrez pas pour soulever plus lourd.",
+     "Ne faites pas rebondir la barre sur la poitrine ; contrôlez la descente.",
+     "Faites-vous assurer ou utilisez les barres de sécurité quand la charge est lourde."
+    ]
+   }
+  },
+  "dumbbell-fly": {
+   "secondaryMuscles": [
+    "shoulders"
+   ],
+   "steps": {
+    "en": [
+     "Lie on a flat bench and hold the dumbbells above your chest, palms facing each other.",
+     "Bend your elbows slightly and keep that bend throughout.",
+     "Open your arms wide in an arc until you feel a stretch in your chest.",
+     "Bring the dumbbells back together above your chest along the same arc."
+    ],
+    "fr": [
+     "Allongez-vous sur un banc plat, haltères au-dessus de la poitrine, paumes face à face.",
+     "Fléchissez légèrement les coudes et gardez cette flexion tout le long.",
+     "Ouvrez les bras en arc de cercle jusqu’à sentir un étirement dans la poitrine.",
+     "Ramenez les haltères au-dessus de la poitrine en suivant le même arc."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Use lighter dumbbells than for presses; this is not a strength lift.",
+     "Don’t lower your arms past the level of your body.",
+     "Don’t bend your elbows more to push the weight up; keep it a hugging motion."
+    ],
+    "fr": [
+     "Prenez des haltères plus légers que pour le développé ; ce n’est pas un exercice de force.",
+     "Ne descendez pas les bras plus bas que le niveau du corps.",
+     "Ne pliez pas davantage les coudes pour pousser ; gardez un geste d’étreinte."
+    ]
+   }
+  },
+  "low-cable-fly": {
+   "secondaryMuscles": [
+    "shoulders"
+   ],
+   "steps": {
+    "en": [
+     "Set both pulleys at the lowest position and grab a handle in each hand.",
+     "Step forward between the pulleys, arms down and slightly behind you, elbows slightly bent.",
+     "Bring your hands up and together in front of your upper chest.",
+     "Lower your arms slowly back down along the same path."
+    ],
+    "fr": [
+     "Réglez les deux poulies en position basse et saisissez une poignée dans chaque main.",
+     "Avancez d’un pas entre les poulies, bras vers le bas et un peu en arrière, coudes légèrement fléchis.",
+     "Montez les mains et rapprochez-les devant le haut de la poitrine.",
+     "Redescendez lentement les bras en suivant le même trajet."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your elbows slightly bent and fixed; the movement comes from the shoulders.",
+     "Don’t lean back or swing your body to lift the weight.",
+     "Stop at chin height; lifting higher moves the work to your shoulders."
+    ],
+    "fr": [
+     "Gardez les coudes légèrement fléchis et fixes ; le mouvement part des épaules.",
+     "Ne vous penchez pas en arrière et ne balancez pas le corps pour monter la charge.",
+     "Arrêtez-vous à hauteur du menton ; plus haut, ce sont les épaules qui travaillent."
+    ]
+   }
+  },
+  "cable-crossover": {
+   "secondaryMuscles": [
+    "shoulders"
+   ],
+   "steps": {
+    "en": [
+     "Set both pulleys high and grab a handle in each hand.",
+     "Step forward into a split stance and lean slightly forward, elbows slightly bent.",
+     "Pull the handles down and together in front of your hips or lower chest.",
+     "Let your arms open slowly back up to the start."
+    ],
+    "fr": [
+     "Réglez les deux poulies en position haute et saisissez une poignée dans chaque main.",
+     "Avancez d’un pas, un pied devant l’autre, buste légèrement penché, coudes légèrement fléchis.",
+     "Tirez les poignées vers le bas et rapprochez-les devant les hanches ou le bas de la poitrine.",
+     "Laissez les bras remonter lentement jusqu’à la position de départ."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep the same slight elbow bend; don’t turn it into a pushing movement.",
+     "Keep your chest up and your back flat; don’t hunch over.",
+     "Control the return instead of letting the cables pull your arms back."
+    ],
+    "fr": [
+     "Gardez la même légère flexion des coudes ; ne transformez pas le geste en poussée.",
+     "Gardez la poitrine sortie et le dos droit ; ne vous voûtez pas.",
+     "Contrôlez le retour au lieu de laisser les câbles tirer vos bras en arrière."
+    ]
+   }
+  },
+  "step-up": {
+   "secondaryMuscles": [
+    "glutes",
+    "hamstrings"
+   ],
+   "steps": {
+    "en": [
+     "Stand facing a sturdy bench or chair.",
+     "Place one whole foot on the bench.",
+     "Push through that foot to step up until your leg is straight.",
+     "Step back down slowly with the same leg, then switch sides."
+    ],
+    "fr": [
+     "Placez-vous face à un banc ou une chaise stable.",
+     "Posez un pied entier sur le banc.",
+     "Poussez sur ce pied pour monter jusqu’à avoir la jambe tendue.",
+     "Redescendez lentement avec la même jambe, puis changez de côté."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Make sure the bench or chair is stable and will not slide.",
+     "Push with the top leg instead of jumping off the bottom one.",
+     "Keep your knee in line with your toes."
+    ],
+    "fr": [
+     "Vérifiez que le banc ou la chaise est stable et ne glisse pas.",
+     "Poussez avec la jambe du haut au lieu de sauter avec celle du bas.",
+     "Gardez le genou dans l’axe des pointes de pied."
+    ]
+   }
+  },
+  "bulgarian-split-squat": {
+   "secondaryMuscles": [
+    "glutes",
+    "hamstrings"
+   ],
+   "steps": {
+    "en": [
+     "Stand about two steps in front of a bench, facing away from it.",
+     "Place the top of your back foot on the bench.",
+     "Bend your front knee to lower your body until your back knee is close to the floor.",
+     "Push through your front foot to stand back up, then switch legs."
+    ],
+    "fr": [
+     "Placez-vous environ deux pas devant un banc, dos au banc.",
+     "Posez le dessus du pied arrière sur le banc.",
+     "Pliez le genou avant pour descendre jusqu’à ce que le genou arrière soit proche du sol.",
+     "Poussez sur le pied avant pour remonter, puis changez de jambe."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Find a foot position where your front heel stays on the floor.",
+     "Keep your front knee in line with your toes.",
+     "Start with your body weight before adding dumbbells."
+    ],
+    "fr": [
+     "Trouvez une position où le talon avant reste au sol.",
+     "Gardez le genou avant dans l’axe des pointes de pied.",
+     "Commencez au poids du corps avant d’ajouter des haltères."
+    ]
+   }
+  },
+  "assisted-dip": {
+   "secondaryMuscles": [
+    "triceps",
+    "shoulders"
+   ],
+   "steps": {
+    "en": [
+     "Choose the assistance weight; more weight on the stack makes the dip easier.",
+     "Grip the handles, step or kneel on the pad, and straighten your arms.",
+     "Lean your chest slightly forward and bend your elbows to lower your body.",
+     "Stop when your upper arms are about level with the floor, then push back up."
+    ],
+    "fr": [
+     "Choisissez la charge d’assistance ; plus la charge est lourde, plus les dips sont faciles.",
+     "Saisissez les poignées, montez ou agenouillez-vous sur le support et tendez les bras.",
+     "Penchez légèrement le buste vers l’avant et pliez les coudes pour descendre.",
+     "Arrêtez-vous quand le haut des bras est à peu près parallèle au sol, puis remontez."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your shoulders down, away from your ears.",
+     "Don’t drop too low; go only as deep as feels comfortable for your shoulders.",
+     "Move slowly; don’t let the pad bounce you back up."
+    ],
+    "fr": [
+     "Gardez les épaules basses, loin des oreilles.",
+     "Ne descendez pas trop bas ; allez seulement jusqu’où vos épaules restent à l’aise.",
+     "Bougez lentement ; ne laissez pas le support vous faire rebondir."
+    ]
+   }
+  },
+  "cable-middle-fly": {
+   "secondaryMuscles": [
+    "shoulders"
+   ],
+   "steps": {
+    "en": [
+     "Set both pulleys at chest height and grab a handle in each hand.",
+     "Step forward into a split stance, arms out to the sides, elbows slightly bent.",
+     "Bring the handles together in front of your chest in a wide arc.",
+     "Open your arms slowly back to the start."
+    ],
+    "fr": [
+     "Réglez les deux poulies à hauteur de poitrine et saisissez une poignée dans chaque main.",
+     "Avancez d’un pas, un pied devant l’autre, bras ouverts sur les côtés, coudes légèrement fléchis.",
+     "Rapprochez les poignées devant la poitrine en décrivant un grand arc de cercle.",
+     "Rouvrez lentement les bras jusqu’à la position de départ."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep the same slight elbow bend all the way through.",
+     "Stand tall; don’t lean or twist your body to pull the weight.",
+     "Only open as far as feels comfortable for your shoulders."
+    ],
+    "fr": [
+     "Gardez la même légère flexion des coudes tout le long.",
+     "Restez droit ; ne vous penchez pas et ne tournez pas le buste pour tirer.",
+     "N’ouvrez les bras que jusqu’où vos épaules restent à l’aise."
+    ]
+   }
+  },
+  "seated-cable-chest-press": {
+   "secondaryMuscles": [
+    "triceps",
+    "shoulders"
+   ],
+   "steps": {
+    "en": [
+     "Sit with your back against the pad and the handles at chest height.",
+     "Grab the handles with your elbows bent and hands beside your chest.",
+     "Breathe out and push the handles forward until your arms are almost straight.",
+     "Bring them back slowly until your hands are beside your chest again."
+    ],
+    "fr": [
+     "Asseyez-vous le dos contre le dossier, poignées à hauteur de poitrine.",
+     "Saisissez les poignées, coudes fléchis, mains à côté de la poitrine.",
+     "Soufflez et poussez les poignées vers l’avant jusqu’à presque tendre les bras.",
+     "Revenez lentement jusqu’à ce que les mains soient de nouveau à côté de la poitrine."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your back against the pad; don’t lean forward to push.",
+     "Keep your shoulders down and relaxed, away from your ears.",
+     "Control the return instead of letting the cables pull your arms back."
+    ],
+    "fr": [
+     "Gardez le dos contre le dossier ; ne vous penchez pas en avant pour pousser.",
+     "Gardez les épaules basses et relâchées, loin des oreilles.",
+     "Contrôlez le retour au lieu de laisser les câbles tirer vos bras en arrière."
+    ]
+   }
+  },
+  "decline-dumbbell-press": {
+   "secondaryMuscles": [
+    "triceps",
+    "shoulders"
+   ],
+   "steps": {
+    "en": [
+     "Hook your legs under the pads of a decline bench and lie back, a dumbbell in each hand.",
+     "Hold the dumbbells at the sides of your lower chest, palms facing forward.",
+     "Breathe out and press the dumbbells up until your arms are straight.",
+     "Lower them slowly back to the sides of your lower chest."
+    ],
+    "fr": [
+     "Calez les jambes sous les boudins d’un banc décliné et allongez-vous, un haltère dans chaque main.",
+     "Tenez les haltères sur les côtés du bas de la poitrine, paumes vers l’avant.",
+     "Soufflez et poussez les haltères vers le haut jusqu’à tendre les bras.",
+     "Redescendez-les lentement sur les côtés du bas de la poitrine."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Get into position carefully; holding the dumbbells close to your chest helps.",
+     "Keep your elbows at about 45 degrees from your body.",
+     "Sit up slowly at the end of the set; your head is lower than your hips."
+    ],
+    "fr": [
+     "Installez-vous prudemment ; tenir les haltères contre la poitrine aide.",
+     "Gardez les coudes à environ 45 degrés du corps.",
+     "Relevez-vous lentement à la fin de la série ; votre tête est plus basse que vos hanches."
+    ]
+   }
+  },
+  "incline-dumbbell-fly": {
+   "secondaryMuscles": [
+    "shoulders"
+   ],
+   "steps": {
+    "en": [
+     "Set the bench to a low incline and hold the dumbbells above your chest, palms facing each other.",
+     "Bend your elbows slightly and keep that bend throughout.",
+     "Open your arms wide in an arc until you feel a stretch in your chest.",
+     "Bring the dumbbells back together above your chest along the same arc."
+    ],
+    "fr": [
+     "Réglez le banc sur une légère inclinaison, haltères au-dessus de la poitrine, paumes face à face.",
+     "Fléchissez légèrement les coudes et gardez cette flexion tout le long.",
+     "Ouvrez les bras en arc de cercle jusqu’à sentir un étirement dans la poitrine.",
+     "Ramenez les haltères au-dessus de la poitrine en suivant le même arc."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Use lighter dumbbells than for presses; control matters more than weight.",
+     "Don’t lower your arms past the level of your body.",
+     "Keep your back and head on the bench throughout."
+    ],
+    "fr": [
+     "Prenez des haltères plus légers que pour le développé ; le contrôle compte plus que la charge.",
+     "Ne descendez pas les bras plus bas que le niveau du corps.",
+     "Gardez le dos et la tête sur le banc tout le long."
+    ]
+   }
+  },
+  "dumbbell-pullover": {
+   "secondaryMuscles": [
+    "back",
+    "triceps"
+   ],
+   "steps": {
+    "en": [
+     "Lie on a flat bench and hold one dumbbell with both hands above your chest.",
+     "Keep your elbows slightly bent and your feet flat on the floor.",
+     "Lower the dumbbell slowly behind your head in an arc until your arms are near ear level.",
+     "Breathe out and bring the dumbbell back over your chest along the same arc."
+    ],
+    "fr": [
+     "Allongez-vous sur un banc plat et tenez un haltère à deux mains au-dessus de la poitrine.",
+     "Gardez les coudes légèrement fléchis et les pieds à plat au sol.",
+     "Descendez lentement l’haltère derrière la tête en arc de cercle, bras près des oreilles.",
+     "Soufflez et ramenez l’haltère au-dessus de la poitrine en suivant le même arc."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Hold the dumbbell firmly by the top plate so it can’t slip.",
+     "Don’t arch your lower back as the weight goes behind your head.",
+     "Start light and only lower as far as feels comfortable for your shoulders."
+    ],
+    "fr": [
+     "Tenez fermement l’haltère par le disque supérieur pour qu’il ne glisse pas.",
+     "Ne cambrez pas le bas du dos quand la charge passe derrière la tête.",
+     "Commencez léger et ne descendez que jusqu’où vos épaules restent à l’aise."
+    ]
+   }
+  },
+  "reverse-grip-dumbbell-press": {
+   "secondaryMuscles": [
+    "triceps",
+    "shoulders"
+   ],
+   "steps": {
+    "en": [
+     "Lie on a flat bench with a dumbbell in each hand, palms facing toward your head.",
+     "Hold the dumbbells above your lower chest, elbows close to your sides.",
+     "Lower the dumbbells slowly to your lower chest, keeping your elbows tucked.",
+     "Breathe out and press them back up until your arms are straight."
+    ],
+    "fr": [
+     "Allongez-vous sur un banc plat, un haltère dans chaque main, paumes tournées vers votre tête.",
+     "Tenez les haltères au-dessus du bas de la poitrine, coudes près du corps.",
+     "Descendez lentement les haltères vers le bas de la poitrine en gardant les coudes serrés.",
+     "Soufflez et poussez-les vers le haut jusqu’à tendre les bras."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Start lighter than your normal press; this grip feels less stable at first.",
+     "Keep your wrists straight; don’t let them bend back.",
+     "Keep your elbows close to your body; don’t let them flare out."
+    ],
+    "fr": [
+     "Commencez plus léger qu’au développé classique ; cette prise est moins stable au début.",
+     "Gardez les poignets droits ; ne les laissez pas se casser vers l’arrière.",
+     "Gardez les coudes près du corps ; ne les écartez pas."
+    ]
+   }
+  },
+  "dumbbell-squeeze-press": {
+   "secondaryMuscles": [
+    "triceps",
+    "shoulders"
+   ],
+   "steps": {
+    "en": [
+     "Lie on a flat bench and hold the dumbbells together above your chest, palms facing each other.",
+     "Press the dumbbells firmly against each other.",
+     "Keep squeezing and lower them slowly to your chest.",
+     "Breathe out and press them back up, still pushing them together."
+    ],
+    "fr": [
+     "Allongez-vous sur un banc plat, haltères collés au-dessus de la poitrine, paumes face à face.",
+     "Serrez fermement les haltères l’un contre l’autre.",
+     "Continuez à serrer et descendez-les lentement vers la poitrine.",
+     "Soufflez et remontez-les en les gardant serrés l’un contre l’autre."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Never let the dumbbells separate during the set; the squeeze is the point.",
+     "Use lighter dumbbells than for a normal press.",
+     "Keep your elbows close to your body."
+    ],
+    "fr": [
+     "Ne laissez jamais les haltères se séparer pendant la série ; tout l’intérêt est dans la pression.",
+     "Prenez des haltères plus légers que pour un développé classique.",
+     "Gardez les coudes près du corps."
+    ]
+   }
+  },
+  "plate-loaded-chest-press": {
+   "secondaryMuscles": [
+    "triceps",
+    "shoulders"
+   ],
+   "steps": {
+    "en": [
+     "Load the same plates on both sides and adjust the seat so the handles are at chest height.",
+     "Sit with your back against the pad and grab the handles.",
+     "Breathe out and push the handles forward until your arms are almost straight.",
+     "Bring them back slowly until your hands are near your chest."
+    ],
+    "fr": [
+     "Chargez les mêmes disques des deux côtés et réglez le siège pour que les poignées soient à hauteur de poitrine.",
+     "Asseyez-vous le dos contre le dossier et saisissez les poignées.",
+     "Soufflez et poussez les poignées vers l’avant jusqu’à presque tendre les bras.",
+     "Revenez lentement jusqu’à ce que les mains soient près de la poitrine."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your back and head against the pad throughout.",
+     "Don’t lock your elbows hard at the end of the push.",
+     "Control the way back instead of letting the weight drop."
+    ],
+    "fr": [
+     "Gardez le dos et la tête contre le dossier tout le long.",
+     "Ne verrouillez pas brutalement les coudes en fin de poussée.",
+     "Contrôlez le retour au lieu de laisser la charge retomber."
+    ]
+   }
+  },
+  "machine-chest-press": {
+   "secondaryMuscles": [
+    "triceps",
+    "shoulders"
+   ],
+   "steps": {
+    "en": [
+     "Adjust the seat so the handles are at chest height.",
+     "Sit with your back against the pad and grab the handles.",
+     "Breathe out and push the handles forward until your arms are almost straight.",
+     "Bring them back slowly until your hands are near your chest."
+    ],
+    "fr": [
+     "Réglez le siège pour que les poignées soient à hauteur de poitrine.",
+     "Asseyez-vous le dos contre le dossier et saisissez les poignées.",
+     "Soufflez et poussez les poignées vers l’avant jusqu’à presque tendre les bras.",
+     "Revenez lentement jusqu’à ce que les mains soient près de la poitrine."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your back against the pad; don’t lean forward to push.",
+     "Keep your shoulders down, away from your ears.",
+     "Control the way back instead of letting the weight stack slam."
+    ],
+    "fr": [
+     "Gardez le dos contre le dossier ; ne vous penchez pas en avant pour pousser.",
+     "Gardez les épaules basses, loin des oreilles.",
+     "Contrôlez le retour au lieu de laisser les plaques claquer."
+    ]
+   }
+  },
+  "decline-machine-press": {
+   "secondaryMuscles": [
+    "triceps",
+    "shoulders"
+   ],
+   "steps": {
+    "en": [
+     "Adjust the seat so the handles line up with your lower chest.",
+     "Sit with your back against the pad and grab the handles.",
+     "Breathe out and push the handles forward and slightly down until your arms are almost straight.",
+     "Bring them back slowly to the start."
+    ],
+    "fr": [
+     "Réglez le siège pour que les poignées soient alignées avec le bas de la poitrine.",
+     "Asseyez-vous le dos contre le dossier et saisissez les poignées.",
+     "Soufflez et poussez les poignées vers l’avant et légèrement vers le bas jusqu’à presque tendre les bras.",
+     "Revenez lentement à la position de départ."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your back against the pad throughout.",
+     "Don’t lock your elbows hard at the end of the push.",
+     "Control the way back instead of letting the weight drop."
+    ],
+    "fr": [
+     "Gardez le dos contre le dossier tout le long.",
+     "Ne verrouillez pas brutalement les coudes en fin de poussée.",
+     "Contrôlez le retour au lieu de laisser la charge retomber."
+    ]
+   }
+  },
+  "pec-deck-fly": {
+   "secondaryMuscles": [
+    "shoulders"
+   ],
+   "steps": {
+    "en": [
+     "Adjust the seat so your arms are at chest height and sit with your back against the pad.",
+     "Place your forearms on the pads or grab the handles, elbows slightly bent.",
+     "Bring the pads together in front of your chest.",
+     "Squeeze briefly, then let your arms open slowly back to the start."
+    ],
+    "fr": [
+     "Réglez le siège pour que les bras soient à hauteur de poitrine et calez le dos contre le dossier.",
+     "Placez les avant-bras sur les coussins ou saisissez les poignées, coudes légèrement fléchis.",
+     "Rapprochez les coussins devant la poitrine.",
+     "Serrez un instant, puis laissez les bras se rouvrir lentement jusqu’au départ."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your back and head against the pad; don’t lean forward.",
+     "Only open as far as feels comfortable for your shoulders.",
+     "Move slowly; don’t let the weight pull your arms back fast."
+    ],
+    "fr": [
+     "Gardez le dos et la tête contre le dossier ; ne vous penchez pas en avant.",
+     "N’ouvrez les bras que jusqu’où vos épaules restent à l’aise.",
+     "Bougez lentement ; ne laissez pas la charge ramener vos bras trop vite."
+    ]
+   }
+  },
+  "incline-machine-press": {
+   "secondaryMuscles": [
+    "shoulders",
+    "triceps"
+   ],
+   "steps": {
+    "en": [
+     "Adjust the seat so the handles line up with your upper chest.",
+     "Sit with your back against the pad and grab the handles.",
+     "Breathe out and push the handles forward and up until your arms are almost straight.",
+     "Bring them back slowly to the start."
+    ],
+    "fr": [
+     "Réglez le siège pour que les poignées soient alignées avec le haut de la poitrine.",
+     "Asseyez-vous le dos contre le dossier et saisissez les poignées.",
+     "Soufflez et poussez les poignées vers l’avant et le haut jusqu’à presque tendre les bras.",
+     "Revenez lentement à la position de départ."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your back against the pad; don’t arch to push more weight.",
+     "Keep your shoulders down, away from your ears.",
+     "Control the way back instead of letting the weight drop."
+    ],
+    "fr": [
+     "Gardez le dos contre le dossier ; ne cambrez pas pour pousser plus lourd.",
+     "Gardez les épaules basses, loin des oreilles.",
+     "Contrôlez le retour au lieu de laisser la charge retomber."
+    ]
+   }
+  },
+  "smith-bench-press": {
+   "secondaryMuscles": [
+    "triceps",
+    "shoulders"
+   ],
+   "steps": {
+    "en": [
+     "Place a flat bench under the Smith bar so the bar is over your mid-chest.",
+     "Lie down, grip the bar a little wider than your shoulders, and twist it to unhook it.",
+     "Lower the bar slowly to the middle of your chest.",
+     "Breathe out and press it back up, then twist the bar to hook it back."
+    ],
+    "fr": [
+     "Placez un banc plat sous la barre de la Smith pour qu’elle soit au-dessus du milieu de la poitrine.",
+     "Allongez-vous, saisissez la barre un peu plus large que les épaules et tournez-la pour la décrocher.",
+     "Descendez lentement la barre jusqu’au milieu de la poitrine.",
+     "Soufflez et poussez-la vers le haut, puis tournez la barre pour la raccrocher."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Set the safety stops just below your chest before you start.",
+     "Check the bench position first; the bar only moves straight up and down.",
+     "Don’t bounce the bar off your chest; lower it under control."
+    ],
+    "fr": [
+     "Réglez les butées de sécurité juste sous le niveau de la poitrine avant de commencer.",
+     "Vérifiez d’abord la position du banc ; la barre monte et descend uniquement en ligne droite.",
+     "Ne faites pas rebondir la barre sur la poitrine ; contrôlez la descente."
+    ]
+   }
+  },
+  "svend-press": {
+   "secondaryMuscles": [
+    "shoulders",
+    "triceps"
+   ],
+   "steps": {
+    "en": [
+     "Stand tall and hold one or two weight plates between your palms at chest height.",
+     "Squeeze the plates hard between your hands.",
+     "Keep squeezing and push the plates straight out in front of you until your arms are straight.",
+     "Bring them back slowly to your chest, still squeezing."
+    ],
+    "fr": [
+     "Tenez-vous droit et serrez un ou deux disques entre les paumes, à hauteur de poitrine.",
+     "Pressez fortement les disques entre vos mains.",
+     "Continuez à presser et poussez les disques droit devant vous jusqu’à tendre les bras.",
+     "Ramenez-les lentement vers la poitrine en continuant à presser."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Start with light plates; the squeeze matters more than the weight.",
+     "Keep your shoulders down and your back straight; don’t lean back.",
+     "Keep the plates at chest height; don’t let them drift down."
+    ],
+    "fr": [
+     "Commencez avec des disques légers ; la pression compte plus que la charge.",
+     "Gardez les épaules basses et le dos droit ; ne vous penchez pas en arrière.",
+     "Gardez les disques à hauteur de poitrine ; ne les laissez pas descendre."
+    ]
+   }
+  },
+  "back-extension": {
+   "secondaryMuscles": [
+    "glutes",
+    "hamstrings"
+   ],
+   "steps": {
+    "en": [
+     "Set the pad so it sits just below your hips, with your heels under the foot rollers.",
+     "Cross your arms over your chest and keep your back straight.",
+     "Bend forward at the hips, lowering your upper body slowly.",
+     "Lift back up until your body forms a straight line, not past it."
+    ],
+    "fr": [
+     "Réglez l’appui juste sous les hanches, talons calés sous les rouleaux.",
+     "Croisez les bras sur la poitrine et gardez le dos droit.",
+     "Penchez-vous vers l’avant en pliant les hanches, en descendant lentement le buste.",
+     "Remontez jusqu’à ce que le corps forme une ligne droite, sans aller plus loin."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Don’t arch backward at the top; stop when your body is straight.",
+     "Move slowly; avoid jerking up from the bottom.",
+     "Squeeze your glutes as you come up."
+    ],
+    "fr": [
+     "Ne cambrez pas en haut du mouvement ; arrêtez-vous quand le corps est aligné.",
+     "Bougez lentement ; évitez de remonter d’un coup sec.",
+     "Contractez les fessiers en remontant."
+    ]
+   }
+  },
+  "assisted-pull-up": {
+   "secondaryMuscles": [
+    "biceps",
+    "forearms",
+    "shoulders"
+   ],
+   "steps": {
+    "en": [
+     "Choose the assistance weight: more weight means more help.",
+     "Kneel or stand on the platform and grab the handles above you.",
+     "Pull yourself up until your chin passes the handles, leading with your chest.",
+     "Lower yourself slowly until your arms are straight again."
+    ],
+    "fr": [
+     "Choisissez le poids d’assistance : plus il est lourd, plus la machine vous aide.",
+     "Placez-vous à genoux ou debout sur la plateforme et saisissez les poignées au-dessus de vous.",
+     "Tirez-vous vers le haut jusqu’à passer le menton au-dessus des poignées, poitrine en avant.",
+     "Redescendez lentement jusqu’à avoir les bras tendus."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Lower the assistance little by little as you get stronger.",
+     "Pull your shoulders down before you bend your arms.",
+     "Step off the platform carefully, only once your arms are straight."
+    ],
+    "fr": [
+     "Réduisez l’assistance petit à petit à mesure que vous progressez.",
+     "Abaissez les épaules avant de plier les bras.",
+     "Descendez de la plateforme prudemment, seulement bras tendus."
+    ]
+   }
+  },
+  "band-kneeling-pulldown": {
+   "secondaryMuscles": [
+    "biceps",
+    "shoulders"
+   ],
+   "steps": {
+    "en": [
+     "Anchor the band high, above your head, and kneel facing it.",
+     "Hold the band in one hand with your arm stretched up and forward.",
+     "Pull your elbow down toward your side, bringing your hand near your shoulder.",
+     "Slowly let your arm rise again, then switch sides after your set."
+    ],
+    "fr": [
+     "Fixez l’élastique en hauteur, au-dessus de la tête, et mettez-vous à genoux face à lui.",
+     "Tenez l’élastique d’une main, bras tendu vers le haut et l’avant.",
+     "Tirez le coude vers le bas, le long du corps, main près de l’épaule.",
+     "Laissez remonter lentement le bras, puis changez de côté après la série."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Check that the anchor point is solid before you start.",
+     "Keep your torso upright; don’t lean or twist to pull.",
+     "Think of pulling with your elbow, not your hand."
+    ],
+    "fr": [
+     "Vérifiez que le point d’attache est solide avant de commencer.",
+     "Gardez le buste droit ; ne vous penchez pas et ne tournez pas pour tirer.",
+     "Pensez à tirer avec le coude plutôt qu’avec la main."
+    ]
+   }
+  },
+  "barbell-row": {
+   "secondaryMuscles": [
+    "biceps",
+    "shoulders",
+    "hamstrings"
+   ],
+   "steps": {
+    "en": [
+     "Stand with feet hip-width apart and hold the bar slightly wider than shoulder width.",
+     "Bend your knees slightly and lean forward from the hips, back flat.",
+     "Pull the bar toward your lower chest, keeping your elbows close to your body.",
+     "Lower the bar slowly until your arms are straight."
+    ],
+    "fr": [
+     "Placez les pieds à largeur de hanches et tenez la barre un peu plus large que les épaules.",
+     "Fléchissez légèrement les genoux et penchez-vous en avant depuis les hanches, dos plat.",
+     "Tirez la barre vers le bas de la poitrine en gardant les coudes près du corps.",
+     "Redescendez lentement la barre jusqu’aux bras tendus."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your back flat; don’t round it to lift more.",
+     "Keep the same torso angle; don’t stand up to swing the bar.",
+     "Start light to learn the position before adding weight."
+    ],
+    "fr": [
+     "Gardez le dos plat ; ne l’arrondissez pas pour soulever plus lourd.",
+     "Gardez la même inclinaison du buste ; ne vous redressez pas pour lancer la barre.",
+     "Commencez léger pour apprendre la position avant d’ajouter du poids."
+    ]
+   }
+  },
+  "deadlift": {
+   "secondaryMuscles": [
+    "glutes",
+    "hamstrings",
+    "quadriceps"
+   ],
+   "steps": {
+    "en": [
+     "Stand with feet hip-width apart, the bar over the middle of your feet.",
+     "Bend your hips and knees to grab the bar just outside your legs, back flat.",
+     "Push the floor away and stand up tall, keeping the bar close to your legs.",
+     "Lower the bar the same way, hips back first, then bend your knees."
+    ],
+    "fr": [
+     "Placez les pieds à largeur de hanches, la barre au-dessus du milieu des pieds.",
+     "Pliez hanches et genoux pour saisir la barre juste à l’extérieur des jambes, dos plat.",
+     "Poussez dans le sol et redressez-vous complètement en gardant la barre près des jambes.",
+     "Redescendez de la même façon : hanches en arrière d’abord, puis fléchissez les genoux."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your back flat the whole time; never round it to lift more.",
+     "Don’t lean back at the top; just stand tall.",
+     "Learn the movement with a light weight first, ideally with a coach."
+    ],
+    "fr": [
+     "Gardez le dos plat du début à la fin ; ne l’arrondissez jamais pour soulever plus lourd.",
+     "Ne vous penchez pas en arrière en haut ; redressez-vous simplement.",
+     "Apprenez le mouvement avec une charge légère, idéalement avec un coach."
+    ]
+   }
+  },
+  "underhand-barbell-row": {
+   "secondaryMuscles": [
+    "biceps",
+    "shoulders",
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Hold the bar at shoulder width with palms facing up, feet hip-width apart.",
+     "Bend your knees slightly and lean forward from the hips, back flat.",
+     "Pull the bar toward your belly, keeping your elbows close to your body.",
+     "Lower the bar slowly until your arms are straight."
+    ],
+    "fr": [
+     "Tenez la barre à largeur d’épaules, paumes vers le haut, pieds à largeur de hanches.",
+     "Fléchissez légèrement les genoux et penchez-vous en avant depuis les hanches, dos plat.",
+     "Tirez la barre vers le ventre en gardant les coudes près du corps.",
+     "Redescendez lentement la barre jusqu’aux bras tendus."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your back flat; don’t round it to lift more.",
+     "Don’t stand up or swing to move the bar.",
+     "Use a weight you can control with good form."
+    ],
+    "fr": [
+     "Gardez le dos plat ; ne l’arrondissez pas pour soulever plus lourd.",
+     "Ne vous redressez pas et ne vous balancez pas pour déplacer la barre.",
+     "Prenez un poids que vous contrôlez avec une bonne technique."
+    ]
+   }
+  },
+  "barbell-shrug": {
+   "secondaryMuscles": [
+    "neck",
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Stand tall holding the bar in front of your thighs, hands at shoulder width.",
+     "Keep your arms straight and your shoulders relaxed.",
+     "Lift your shoulders straight up toward your ears.",
+     "Hold for a moment, then lower your shoulders slowly."
+    ],
+    "fr": [
+     "Tenez-vous droit, la barre devant les cuisses, mains à largeur d’épaules.",
+     "Gardez les bras tendus et les épaules relâchées.",
+     "Montez les épaules bien droit vers les oreilles.",
+     "Tenez un instant, puis redescendez lentement les épaules."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Move straight up and down; don’t roll your shoulders.",
+     "Don’t bend your arms to help; they stay straight.",
+     "Keep your head still and your chin level."
+    ],
+    "fr": [
+     "Montez et descendez bien droit ; ne faites pas tourner les épaules.",
+     "Ne pliez pas les bras pour aider ; ils restent tendus.",
+     "Gardez la tête immobile et le menton à l’horizontale."
+    ]
+   }
+  },
+  "close-grip-lat-pulldown": {
+   "secondaryMuscles": [
+    "biceps",
+    "forearms",
+    "shoulders"
+   ],
+   "steps": {
+    "en": [
+     "Sit facing the machine and set the thigh pad so your legs are held firmly.",
+     "Grab the bar with your hands close together, about shoulder width or less.",
+     "Lean back slightly and pull the bar to your upper chest, elbows close to your body.",
+     "Slowly let the bar rise until your arms are straight again."
+    ],
+    "fr": [
+     "Asseyez-vous face à la machine et réglez le boudin pour bien bloquer vos cuisses.",
+     "Saisissez la barre mains rapprochées, à largeur d’épaules ou moins.",
+     "Inclinez-vous légèrement en arrière et tirez la barre vers le haut de la poitrine, coudes près du corps.",
+     "Laissez remonter la barre lentement jusqu’à avoir les bras tendus."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Pull your shoulders down before you bend your arms.",
+     "Don’t swing your body back to move the weight.",
+     "Control the bar on the way up instead of letting it pull you."
+    ],
+    "fr": [
+     "Abaissez les épaules avant de plier les bras.",
+     "Ne basculez pas le buste en arrière pour déplacer la charge.",
+     "Contrôlez la remontée de la barre au lieu de vous laisser tirer."
+    ]
+   }
+  },
+  "v-bar-lat-pulldown": {
+   "secondaryMuscles": [
+    "biceps",
+    "forearms",
+    "shoulders"
+   ],
+   "steps": {
+    "en": [
+     "Attach the V-bar handle and sit with the thigh pad holding your legs.",
+     "Grab the handle with palms facing each other, arms straight.",
+     "Lean back slightly and pull the handle to your upper chest, elbows going down.",
+     "Slowly let the handle rise until your arms are straight again."
+    ],
+    "fr": [
+     "Fixez la poignée en V et asseyez-vous, cuisses bloquées sous le boudin.",
+     "Saisissez la poignée paumes face à face, bras tendus.",
+     "Inclinez-vous légèrement en arrière et tirez la poignée vers le haut de la poitrine, coudes vers le bas.",
+     "Laissez remonter lentement la poignée jusqu’à avoir les bras tendus."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your chest up and your shoulders down as you pull.",
+     "Don’t rock your body to move the weight.",
+     "Let your arms fully straighten at the top of each rep."
+    ],
+    "fr": [
+     "Gardez la poitrine sortie et les épaules basses pendant le tirage.",
+     "Ne vous balancez pas pour déplacer la charge.",
+     "Tendez complètement les bras en haut de chaque répétition."
+    ]
+   }
+  },
+  "low-seated-cable-row": {
+   "secondaryMuscles": [
+    "biceps",
+    "shoulders",
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Set the pulley at its lowest point and sit with feet braced, knees slightly bent.",
+     "Grab the handle with straight arms, chest up and back straight.",
+     "Pull the handle toward your belly, squeezing your shoulder blades together.",
+     "Slowly straighten your arms to return, without rounding your back."
+    ],
+    "fr": [
+     "Réglez la poulie au plus bas et asseyez-vous pieds calés, genoux légèrement fléchis.",
+     "Saisissez la poignée bras tendus, poitrine sortie et dos droit.",
+     "Tirez la poignée vers le ventre en serrant les omoplates.",
+     "Tendez lentement les bras pour revenir, sans arrondir le dos."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your torso still; don’t lean far back to finish the pull.",
+     "Keep your elbows close to your body.",
+     "Breathe out as you pull, breathe in as you return."
+    ],
+    "fr": [
+     "Gardez le buste immobile ; ne vous penchez pas loin en arrière pour finir le tirage.",
+     "Gardez les coudes près du corps.",
+     "Expirez en tirant, inspirez en revenant."
+    ]
+   }
+  },
+  "single-arm-lat-pulldown": {
+   "secondaryMuscles": [
+    "biceps",
+    "forearms",
+    "shoulders"
+   ],
+   "steps": {
+    "en": [
+     "Attach a single handle to the high pulley and sit or kneel facing it.",
+     "Grab the handle with one hand, arm stretched up.",
+     "Pull your elbow down toward your side until your hand is near your shoulder.",
+     "Slowly let your arm rise again, then switch sides after your set."
+    ],
+    "fr": [
+     "Fixez une poignée simple à la poulie haute et asseyez-vous ou mettez-vous à genoux face à elle.",
+     "Saisissez la poignée d’une main, bras tendu vers le haut.",
+     "Tirez le coude vers le bas, le long du corps, jusqu’à amener la main près de l’épaule.",
+     "Laissez remonter lentement le bras, puis changez de côté après la série."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your torso upright; don’t lean or twist to pull.",
+     "Think of pulling with your elbow, not your hand.",
+     "Do the same number of reps on both sides."
+    ],
+    "fr": [
+     "Gardez le buste droit ; ne vous penchez pas et ne tournez pas pour tirer.",
+     "Pensez à tirer avec le coude plutôt qu’avec la main.",
+     "Faites le même nombre de répétitions de chaque côté."
+    ]
+   }
+  },
+  "pro-lat-bar-pulldown": {
+   "secondaryMuscles": [
+    "biceps",
+    "forearms",
+    "shoulders"
+   ],
+   "steps": {
+    "en": [
+     "Attach the pro lat bar and sit with the thigh pad holding your legs.",
+     "Grab the angled handles, arms straight above you.",
+     "Lean back slightly and pull the bar to your upper chest, leading with your elbows.",
+     "Slowly let the bar rise until your arms are straight again."
+    ],
+    "fr": [
+     "Fixez la barre pro lat et asseyez-vous, cuisses bloquées sous le boudin.",
+     "Saisissez les poignées inclinées, bras tendus au-dessus de vous.",
+     "Inclinez-vous légèrement en arrière et tirez la barre vers le haut de la poitrine en menant avec les coudes.",
+     "Laissez remonter la barre lentement jusqu’à avoir les bras tendus."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Pull your shoulders down before you bend your arms.",
+     "Don’t swing your body back to move the weight.",
+     "Control the bar on the way up."
+    ],
+    "fr": [
+     "Abaissez les épaules avant de plier les bras.",
+     "Ne basculez pas le buste en arrière pour déplacer la charge.",
+     "Contrôlez la remontée de la barre."
+    ]
+   }
+  },
+  "cable-pulldown": {
+   "secondaryMuscles": [
+    "biceps",
+    "shoulders",
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Attach a long bar to the high pulley and sit with the thigh pad holding your legs.",
+     "Grab the bar wide, well outside shoulder width, palms facing away from you.",
+     "Lean back slightly and pull the bar to your upper chest, elbows going down and out.",
+     "Slowly let the bar rise until your arms are straight again."
+    ],
+    "fr": [
+     "Fixez une barre longue à la poulie haute et asseyez-vous, cuisses bloquées sous le boudin.",
+     "Saisissez la barre en prise large, bien au-delà des épaules, paumes vers l’avant.",
+     "Inclinez-vous légèrement en arrière et tirez la barre vers le haut de la poitrine, coudes vers le bas et l’extérieur.",
+     "Laissez remonter la barre lentement jusqu’à avoir les bras tendus."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Bring the bar to the front of your chest, never behind your neck.",
+     "Don’t swing your body back to move the weight.",
+     "Keep your chest up throughout the movement."
+    ],
+    "fr": [
+     "Amenez la barre devant la poitrine, jamais derrière la nuque.",
+     "Ne basculez pas le buste en arrière pour déplacer la charge.",
+     "Gardez la poitrine sortie pendant tout le mouvement."
+    ]
+   }
+  },
+  "straight-arm-pulldown": {
+   "secondaryMuscles": [
+    "triceps",
+    "shoulders",
+    "abs"
+   ],
+   "steps": {
+    "en": [
+     "Attach a straight bar or rope to the high pulley and stand facing it.",
+     "Grab it with straight arms and lean forward slightly from the hips.",
+     "Keeping your arms straight, push the bar down in an arc to your thighs.",
+     "Slowly let it rise back to about head height."
+    ],
+    "fr": [
+     "Fixez une barre droite ou une corde à la poulie haute et placez-vous face à elle.",
+     "Saisissez-la bras tendus et penchez-vous légèrement en avant depuis les hanches.",
+     "Bras tendus, ramenez la barre vers les cuisses en décrivant un arc de cercle.",
+     "Laissez-la remonter lentement jusqu’à hauteur de tête environ."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your elbows almost straight; bending them turns it into a triceps exercise.",
+     "Don’t move your torso up and down to help.",
+     "Use a light weight; this exercise is about control."
+    ],
+    "fr": [
+     "Gardez les coudes presque tendus ; les plier transforme l’exercice en travail des triceps.",
+     "Ne bougez pas le buste pour vous aider.",
+     "Prenez une charge légère ; cet exercice se joue sur le contrôle."
+    ]
+   }
+  },
+  "reverse-grip-high-cable-row": {
+   "secondaryMuscles": [
+    "biceps",
+    "shoulders",
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Set the pulley high and sit facing it, with your legs held firmly.",
+     "Grab the bar with palms facing up, arms straight and angled up.",
+     "Pull the bar toward your upper belly, elbows close to your body.",
+     "Slowly straighten your arms to return."
+    ],
+    "fr": [
+     "Réglez la poulie en hauteur et asseyez-vous face à elle, jambes bien calées.",
+     "Saisissez la barre paumes vers le haut, bras tendus vers le haut et l’avant.",
+     "Tirez la barre vers le haut du ventre, coudes près du corps.",
+     "Tendez lentement les bras pour revenir."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Squeeze your shoulder blades together at the end of each pull.",
+     "Keep your torso still; don’t lean back to move the weight.",
+     "Use a weight you can control on the way back."
+    ],
+    "fr": [
+     "Serrez les omoplates à la fin de chaque tirage.",
+     "Gardez le buste immobile ; ne vous penchez pas en arrière pour déplacer la charge.",
+     "Prenez un poids que vous contrôlez au retour."
+    ]
+   }
+  },
+  "single-arm-cable-row": {
+   "secondaryMuscles": [
+    "biceps",
+    "shoulders",
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Attach a single handle to the pulley at chest or waist height.",
+     "Sit or stand facing it and grab the handle with one hand, arm straight.",
+     "Pull the handle toward your hip, keeping your elbow close to your body.",
+     "Slowly straighten your arm to return, then switch sides after your set."
+    ],
+    "fr": [
+     "Fixez une poignée simple à la poulie, à hauteur de poitrine ou de taille.",
+     "Asseyez-vous ou tenez-vous face à elle et saisissez la poignée d’une main, bras tendu.",
+     "Tirez la poignée vers la hanche en gardant le coude près du corps.",
+     "Tendez lentement le bras pour revenir, puis changez de côté après la série."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your hips and shoulders facing forward; don’t twist to pull.",
+     "Squeeze your shoulder blade back at the end of each pull.",
+     "Do the same number of reps on both sides."
+    ],
+    "fr": [
+     "Gardez les hanches et les épaules face à la poulie ; ne tournez pas pour tirer.",
+     "Serrez l’omoplate vers l’arrière à la fin de chaque tirage.",
+     "Faites le même nombre de répétitions de chaque côté."
+    ]
+   }
+  },
+  "v-bar-cable-row": {
+   "secondaryMuscles": [
+    "biceps",
+    "shoulders",
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Attach the V-bar handle and sit with your feet on the platform, knees slightly bent.",
+     "Grab the handle with palms facing each other, arms straight, back straight.",
+     "Pull the handle to your belly, squeezing your shoulder blades together.",
+     "Slowly straighten your arms to return, without rounding your back."
+    ],
+    "fr": [
+     "Fixez la poignée en V et asseyez-vous pieds sur les cale-pieds, genoux légèrement fléchis.",
+     "Saisissez la poignée paumes face à face, bras tendus, dos droit.",
+     "Tirez la poignée vers le ventre en serrant les omoplates.",
+     "Tendez lentement les bras pour revenir, sans arrondir le dos."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your torso still; don’t rock back and forth.",
+     "Keep your elbows close to your body as you pull.",
+     "Breathe out as you pull, breathe in as you return."
+    ],
+    "fr": [
+     "Gardez le buste immobile ; ne vous balancez pas d’avant en arrière.",
+     "Gardez les coudes près du corps pendant le tirage.",
+     "Expirez en tirant, inspirez en revenant."
+    ]
+   }
+  },
+  "wide-grip-cable-row": {
+   "secondaryMuscles": [
+    "shoulders",
+    "biceps",
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Attach a long bar and sit with your feet on the platform, knees slightly bent.",
+     "Grab the bar wider than shoulder width, palms down, arms straight.",
+     "Pull the bar toward your lower chest, elbows pointing out to the sides.",
+     "Slowly straighten your arms to return, without rounding your back."
+    ],
+    "fr": [
+     "Fixez une barre longue et asseyez-vous pieds sur les cale-pieds, genoux légèrement fléchis.",
+     "Saisissez la barre plus large que les épaules, paumes vers le bas, bras tendus.",
+     "Tirez la barre vers le bas de la poitrine, coudes écartés sur les côtés.",
+     "Tendez lentement les bras pour revenir, sans arrondir le dos."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your chest up and your shoulders down, not shrugged.",
+     "Don’t lean back to move the weight.",
+     "Squeeze your shoulder blades together at the end of each pull."
+    ],
+    "fr": [
+     "Gardez la poitrine sortie et les épaules basses, sans les hausser.",
+     "Ne vous penchez pas en arrière pour déplacer la charge.",
+     "Serrez les omoplates à la fin de chaque tirage."
+    ]
+   }
+  },
+  "standing-rope-lat-pushdown": {
+   "secondaryMuscles": [
+    "triceps",
+    "abs"
+   ],
+   "steps": {
+    "en": [
+     "Attach a rope to a high cable pulley and hold one end in each hand.",
+     "Step back, hinge slightly at the hips and keep your arms almost straight, slightly bent at the elbows.",
+     "Push the rope down in an arc until your hands reach your thighs, breathing out.",
+     "Squeeze your back briefly, then let the rope rise slowly until your arms are at head height."
+    ],
+    "fr": [
+     "Fixez une corde à la poulie haute et tenez une extrémité dans chaque main.",
+     "Reculez d’un pas, penchez légèrement le buste et gardez les bras presque tendus, coudes un peu fléchis.",
+     "Poussez la corde vers le bas en arc de cercle jusqu’aux cuisses en expirant.",
+     "Contractez le dos un instant, puis laissez la corde remonter lentement jusqu’à hauteur de la tête."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep the elbow angle fixed; bending your elbows turns it into a triceps pushdown.",
+     "Keep your torso still; don't rock your body to move the weight.",
+     "Use a light weight you can control through the whole arc."
+    ],
+    "fr": [
+     "Gardez le même angle aux coudes ; si vous les pliez, l’exercice devient une extension des triceps.",
+     "Gardez le buste immobile ; ne vous balancez pas pour déplacer la charge.",
+     "Choisissez une charge légère que vous contrôlez sur tout le mouvement."
+    ]
+   }
+  },
+  "rope-straight-arm-pulldown": {
+   "secondaryMuscles": [
+    "triceps",
+    "abs"
+   ],
+   "steps": {
+    "en": [
+     "Set a rope on a high cable pulley and grab both ends.",
+     "Step back, lean forward slightly from the hips with a flat back and arms straight in front of you.",
+     "Keeping your arms straight, pull the rope down to your thighs while breathing out.",
+     "Pause briefly, then raise your arms slowly back to the start."
+    ],
+    "fr": [
+     "Installez une corde à la poulie haute et saisissez les deux extrémités.",
+     "Reculez, inclinez légèrement le buste vers l’avant, dos plat et bras tendus devant vous.",
+     "Bras tendus, tirez la corde jusqu’aux cuisses en expirant.",
+     "Marquez une courte pause, puis remontez lentement les bras à la position de départ."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Move only at the shoulders; keep your elbows soft but locked in position.",
+     "Keep your shoulders down, away from your ears, during the whole set.",
+     "Don't lean back or swing; let your back do the pulling."
+    ],
+    "fr": [
+     "Bougez uniquement au niveau des épaules ; coudes légèrement fléchis mais fixes.",
+     "Gardez les épaules basses, loin des oreilles, pendant toute la série.",
+     "Ne vous penchez pas en arrière et ne vous balancez pas ; laissez le dos tirer."
+    ]
+   }
+  },
+  "straight-back-cable-row": {
+   "secondaryMuscles": [
+    "biceps",
+    "shoulders",
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Sit at the cable row station, feet on the footrests, knees slightly bent.",
+     "Grab the handle with straight arms and sit tall with your back straight.",
+     "Pull the handle to your belly, elbows close to your body, breathing out.",
+     "Squeeze your shoulder blades together, then extend your arms slowly without rounding your back."
+    ],
+    "fr": [
+     "Asseyez-vous au poste de tirage, pieds sur les cale-pieds, genoux légèrement fléchis.",
+     "Saisissez la poignée bras tendus et tenez-vous bien droit, dos droit.",
+     "Tirez la poignée vers le ventre, coudes près du corps, en expirant.",
+     "Serrez les omoplates, puis tendez lentement les bras sans arrondir le dos."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your torso upright and still; don't lean back to pull more weight.",
+     "Lead with your elbows, not your hands, to feel your back working.",
+     "Keep your shoulders down and your chest up throughout."
+    ],
+    "fr": [
+     "Gardez le buste droit et immobile ; ne basculez pas en arrière pour tirer plus lourd.",
+     "Tirez avec les coudes plutôt qu’avec les mains pour sentir le dos travailler.",
+     "Gardez les épaules basses et la poitrine sortie tout au long du mouvement."
+    ]
+   }
+  },
+  "wide-grip-lat-pulldown": {
+   "secondaryMuscles": [
+    "biceps",
+    "shoulders",
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Sit at the pulldown machine and lock your thighs under the pads.",
+     "Grab the bar with an overhand grip, hands wider than your shoulders.",
+     "Lean back slightly and pull the bar to your upper chest, breathing out.",
+     "Squeeze your back, then let the bar rise slowly until your arms are straight."
+    ],
+    "fr": [
+     "Asseyez-vous à la machine et bloquez les cuisses sous les boudins.",
+     "Saisissez la barre en pronation, mains plus écartées que les épaules.",
+     "Inclinez-vous légèrement en arrière et tirez la barre vers le haut de la poitrine en expirant.",
+     "Contractez le dos, puis laissez remonter la barre lentement jusqu’à bras tendus."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Pull the bar to the front, never behind your neck.",
+     "Drive your elbows down toward your hips instead of pulling with your hands.",
+     "Don't swing your torso back to bring the bar down."
+    ],
+    "fr": [
+     "Tirez la barre devant vous, jamais derrière la nuque.",
+     "Ramenez les coudes vers les hanches au lieu de tirer avec les mains.",
+     "Ne basculez pas le buste en arrière pour faire descendre la barre."
+    ]
+   }
+  },
+  "dumbbell-bent-over-row": {
+   "secondaryMuscles": [
+    "biceps",
+    "shoulders",
+    "hamstrings"
+   ],
+   "steps": {
+    "en": [
+     "Hold a dumbbell in each hand, feet hip-width apart, knees slightly bent.",
+     "Hinge at the hips until your torso is leaning well forward, back flat, arms hanging.",
+     "Pull the dumbbells toward your hips, elbows close to your body, breathing out.",
+     "Squeeze your shoulder blades, then lower the dumbbells slowly until your arms are straight."
+    ],
+    "fr": [
+     "Tenez un haltère dans chaque main, pieds à largeur de hanches, genoux légèrement fléchis.",
+     "Penchez le buste vers l’avant en basculant les hanches, dos plat, bras pendants.",
+     "Tirez les haltères vers les hanches, coudes près du corps, en expirant.",
+     "Serrez les omoplates, puis redescendez lentement les haltères jusqu’à bras tendus."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your back flat; don't round it to lift more.",
+     "Keep your torso still; don't stand up as you pull.",
+     "Look at the floor a little ahead of you to keep your neck in line."
+    ],
+    "fr": [
+     "Gardez le dos plat ; ne l’arrondissez pas pour soulever plus lourd.",
+     "Gardez le buste fixe ; ne vous redressez pas en tirant.",
+     "Regardez le sol un peu devant vous pour garder la nuque alignée."
+    ]
+   }
+  },
+  "chest-supported-dumbbell-row": {
+   "secondaryMuscles": [
+    "biceps",
+    "shoulders"
+   ],
+   "steps": {
+    "en": [
+     "Set a bench to a low incline and lie face down with your chest on the pad.",
+     "Let a dumbbell hang in each hand, arms straight, feet on the floor.",
+     "Pull the dumbbells up toward your lower ribs, breathing out.",
+     "Squeeze your shoulder blades together, then lower the dumbbells slowly."
+    ],
+    "fr": [
+     "Réglez un banc en légère inclinaison et allongez-vous à plat ventre, poitrine sur le dossier.",
+     "Laissez pendre un haltère dans chaque main, bras tendus, pieds au sol.",
+     "Tirez les haltères vers le bas des côtes en expirant.",
+     "Serrez les omoplates, puis redescendez lentement les haltères."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your chest on the pad; don't lift it to help the weight up.",
+     "Pull with your elbows, keeping your wrists straight.",
+     "Keep your neck relaxed and in line with your spine."
+    ],
+    "fr": [
+     "Gardez la poitrine sur le banc ; ne la décollez pas pour aider à monter.",
+     "Tirez avec les coudes en gardant les poignets droits.",
+     "Gardez la nuque détendue, dans l’alignement du dos."
+    ]
+   }
+  },
+  "supported-dumbbell-row": {
+   "secondaryMuscles": [
+    "biceps",
+    "shoulders",
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Place one knee and the same-side hand on a bench, other foot on the floor.",
+     "Hold a dumbbell in your free hand, arm straight, back flat and parallel to the floor.",
+     "Pull the dumbbell toward your hip, elbow close to your body, breathing out.",
+     "Lower it slowly until your arm is straight, then switch sides after the set."
+    ],
+    "fr": [
+     "Posez un genou et la main du même côté sur un banc, l’autre pied au sol.",
+     "Tenez un haltère dans la main libre, bras tendu, dos plat et parallèle au sol.",
+     "Tirez l’haltère vers la hanche, coude près du corps, en expirant.",
+     "Redescendez lentement jusqu’à bras tendu, puis changez de côté après la série."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your shoulders and hips square; don't twist your torso to lift the weight.",
+     "Keep your back flat throughout the set.",
+     "Bring the dumbbell to your hip, not up to your chest."
+    ],
+    "fr": [
+     "Gardez épaules et hanches de face ; ne tournez pas le buste pour monter la charge.",
+     "Gardez le dos plat pendant toute la série.",
+     "Ramenez l’haltère vers la hanche, pas vers la poitrine."
+    ]
+   }
+  },
+  "dumbbell-shrug": {
+   "secondaryMuscles": [
+    "neck",
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Stand tall with a dumbbell in each hand, arms hanging at your sides.",
+     "Lift your shoulders straight up toward your ears as high as you can.",
+     "Hold the top for a second.",
+     "Lower your shoulders slowly back down."
+    ],
+    "fr": [
+     "Tenez-vous droit, un haltère dans chaque main, bras le long du corps.",
+     "Montez les épaules à la verticale vers les oreilles, le plus haut possible.",
+     "Tenez la position haute une seconde.",
+     "Redescendez lentement les épaules."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Move straight up and down; don't roll your shoulders.",
+     "Keep your arms straight; don't bend your elbows to lift.",
+     "Keep your head still and your chin level."
+    ],
+    "fr": [
+     "Montez et descendez à la verticale ; ne faites pas tourner les épaules.",
+     "Gardez les bras tendus ; ne pliez pas les coudes pour soulever.",
+     "Gardez la tête immobile et le menton à l’horizontale."
+    ]
+   }
+  },
+  "hyperextension": {
+   "secondaryMuscles": [
+    "glutes",
+    "hamstrings"
+   ],
+   "steps": {
+    "en": [
+     "Set the pad just below your hips and lock your ankles under the foot rollers.",
+     "Place your hands behind your head and keep your body in a straight line.",
+     "Bend forward at the hips slowly, keeping your back flat.",
+     "Raise your torso back up until your body is in line with your legs, breathing out."
+    ],
+    "fr": [
+     "Réglez le support juste sous les hanches et bloquez les chevilles sous les rouleaux.",
+     "Placez les mains derrière la tête et gardez le corps aligné.",
+     "Descendez lentement le buste en basculant les hanches, dos plat.",
+     "Remontez le buste jusqu’à l’alignement avec les jambes en expirant."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Stop when your body forms a straight line; don't arch back past it.",
+     "Don't pull on your head with your hands; they only rest there.",
+     "Move slowly and avoid swinging up."
+    ],
+    "fr": [
+     "Arrêtez-vous quand le corps est aligné ; ne cambrez pas au-delà.",
+     "Ne tirez pas sur la tête avec les mains ; elles sont juste posées.",
+     "Bougez lentement, sans élan pour remonter."
+    ]
+   }
+  },
+  "single-arm-machine-row": {
+   "secondaryMuscles": [
+    "biceps",
+    "shoulders"
+   ],
+   "steps": {
+    "en": [
+     "Adjust the seat so the handles are at chest height and place your chest on the pad.",
+     "Grab one handle with one hand, arm straight.",
+     "Pull the handle back, elbow close to your body, breathing out.",
+     "Return slowly until your arm is straight, then switch arms after the set."
+    ],
+    "fr": [
+     "Réglez le siège pour que les poignées soient à hauteur de poitrine et appuyez la poitrine sur le support.",
+     "Saisissez une poignée d’une main, bras tendu.",
+     "Tirez la poignée vers l’arrière, coude près du corps, en expirant.",
+     "Revenez lentement jusqu’à bras tendu, puis changez de bras après la série."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your chest on the pad; don't twist your torso to pull.",
+     "Squeeze your shoulder blade back at the end of each rep.",
+     "Use the same weight and reps on both sides."
+    ],
+    "fr": [
+     "Gardez la poitrine contre le support ; ne tournez pas le buste pour tirer.",
+     "Ramenez l’omoplate vers l’arrière en fin de chaque répétition.",
+     "Utilisez la même charge et le même nombre de répétitions des deux côtés."
+    ]
+   }
+  },
+  "machine-back-extension": {
+   "secondaryMuscles": [
+    "glutes",
+    "hamstrings"
+   ],
+   "steps": {
+    "en": [
+     "Sit in the machine with the pad against your upper back and your feet on the platform.",
+     "Fasten the belt if there is one and cross your arms over your chest.",
+     "Push back against the pad until your torso is upright or slightly behind, breathing out.",
+     "Return forward slowly under control."
+    ],
+    "fr": [
+     "Asseyez-vous dans la machine, le haut du dos contre le boudin, pieds sur le repose-pieds.",
+     "Attachez la ceinture s’il y en a une et croisez les bras sur la poitrine.",
+     "Poussez vers l’arrière contre le boudin jusqu’à ce que le buste soit droit ou légèrement en arrière, en expirant.",
+     "Revenez lentement vers l’avant en contrôlant."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Start light; this movement needs control more than weight.",
+     "Don't throw yourself back; move smoothly in both directions.",
+     "Keep your head in line with your back."
+    ],
+    "fr": [
+     "Commencez léger ; ce mouvement demande du contrôle plus que de la charge.",
+     "Ne vous jetez pas en arrière ; bougez en douceur dans les deux sens.",
+     "Gardez la tête dans l’alignement du dos."
+    ]
+   }
+  },
+  "t-bar-row": {
+   "secondaryMuscles": [
+    "biceps",
+    "shoulders",
+    "hamstrings"
+   ],
+   "steps": {
+    "en": [
+     "Stand over the bar, feet shoulder-width apart, and grab the handles.",
+     "Bend your knees slightly and hinge at the hips with a flat back, arms straight.",
+     "Pull the weight toward your chest, elbows close to your body, breathing out.",
+     "Squeeze your back, then lower slowly until your arms are straight."
+    ],
+    "fr": [
+     "Placez-vous au-dessus de la barre, pieds à largeur d’épaules, et saisissez les poignées.",
+     "Fléchissez légèrement les genoux et penchez le buste en basculant les hanches, dos plat, bras tendus.",
+     "Tirez la charge vers la poitrine, coudes près du corps, en expirant.",
+     "Contractez le dos, puis redescendez lentement jusqu’à bras tendus."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your back flat; don't round it to lift more.",
+     "Keep your torso angle fixed; don't stand up as you pull.",
+     "Use smaller plates for a full range of motion."
+    ],
+    "fr": [
+     "Gardez le dos plat ; ne l’arrondissez pas pour soulever plus lourd.",
+     "Gardez la même inclinaison du buste ; ne vous redressez pas en tirant.",
+     "Utilisez des disques plus petits pour garder toute l’amplitude."
+    ]
+   }
+  },
+  "machine-lat-pulldown": {
+   "secondaryMuscles": [
+    "biceps",
+    "shoulders"
+   ],
+   "steps": {
+    "en": [
+     "Adjust the seat and thigh pads so your legs are locked in place.",
+     "Grab the handles above you, arms straight, chest up.",
+     "Pull the handles down toward your upper chest, breathing out.",
+     "Squeeze your back, then let the handles rise slowly until your arms are straight."
+    ],
+    "fr": [
+     "Réglez le siège et les boudins pour bien bloquer les cuisses.",
+     "Saisissez les poignées au-dessus de vous, bras tendus, poitrine sortie.",
+     "Tirez les poignées vers le haut de la poitrine en expirant.",
+     "Contractez le dos, puis laissez remonter les poignées lentement jusqu’à bras tendus."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Drive your elbows down toward your sides rather than pulling with your hands.",
+     "Keep your shoulders down, away from your ears.",
+     "Don't let the weight stack slam between reps."
+    ],
+    "fr": [
+     "Ramenez les coudes vers les flancs au lieu de tirer avec les mains.",
+     "Gardez les épaules basses, loin des oreilles.",
+     "Ne laissez pas les plaques retomber brutalement entre les répétitions."
+    ]
+   }
+  },
+  "machine-high-row": {
+   "secondaryMuscles": [
+    "biceps",
+    "shoulders"
+   ],
+   "steps": {
+    "en": [
+     "Sit with your chest against the pad and your thighs under the support if there is one.",
+     "Reach up and forward to grab the handles, arms straight.",
+     "Pull the handles down and back toward your sides, breathing out.",
+     "Squeeze your shoulder blades, then return slowly to the start."
+    ],
+    "fr": [
+     "Asseyez-vous, poitrine contre le support et cuisses sous le boudin s’il y en a un.",
+     "Saisissez les poignées vers le haut et l’avant, bras tendus.",
+     "Tirez les poignées vers le bas et l’arrière, vers les flancs, en expirant.",
+     "Serrez les omoplates, puis revenez lentement à la position de départ."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your chest on the pad throughout the set.",
+     "Lead with your elbows and keep your wrists straight.",
+     "Don't shrug; keep your shoulders down."
+    ],
+    "fr": [
+     "Gardez la poitrine contre le support pendant toute la série.",
+     "Tirez avec les coudes en gardant les poignets droits.",
+     "Ne haussez pas les épaules ; gardez-les basses."
+    ]
+   }
+  },
+  "plate-loaded-lat-pulldown": {
+   "secondaryMuscles": [
+    "biceps",
+    "shoulders"
+   ],
+   "steps": {
+    "en": [
+     "Load the same weight on both sides and adjust the seat so your thighs fit under the pads.",
+     "Grab the handles above you, arms straight, chest up.",
+     "Pull the handles down toward your upper chest, breathing out.",
+     "Squeeze your back, then let the handles rise slowly until your arms are straight."
+    ],
+    "fr": [
+     "Chargez le même poids de chaque côté et réglez le siège pour bloquer les cuisses sous les boudins.",
+     "Saisissez les poignées au-dessus de vous, bras tendus, poitrine sortie.",
+     "Tirez les poignées vers le haut de la poitrine en expirant.",
+     "Contractez le dos, puis laissez remonter les poignées lentement jusqu’à bras tendus."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Drive your elbows down toward your sides rather than pulling with your hands.",
+     "Keep your torso still; don't swing back to move the weight.",
+     "Control the way up; don't let the handles snap back."
+    ],
+    "fr": [
+     "Ramenez les coudes vers les flancs au lieu de tirer avec les mains.",
+     "Gardez le buste fixe ; ne basculez pas en arrière pour déplacer la charge.",
+     "Contrôlez la remontée ; ne laissez pas les poignées repartir d’un coup."
+    ]
+   }
+  },
+  "machine-low-row": {
+   "secondaryMuscles": [
+    "biceps",
+    "shoulders"
+   ],
+   "steps": {
+    "en": [
+     "Sit with your chest against the pad and feet flat on the floor or footrests.",
+     "Grab the low handles in front of you, arms straight.",
+     "Pull the handles back toward your hips, elbows close to your body, breathing out.",
+     "Squeeze your shoulder blades, then return slowly until your arms are straight."
+    ],
+    "fr": [
+     "Asseyez-vous, poitrine contre le support, pieds à plat au sol ou sur les cale-pieds.",
+     "Saisissez les poignées basses devant vous, bras tendus.",
+     "Tirez les poignées vers les hanches, coudes près du corps, en expirant.",
+     "Serrez les omoplates, puis revenez lentement jusqu’à bras tendus."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your chest on the pad; don't lean back to pull.",
+     "Lead with your elbows to feel your back working.",
+     "Keep your shoulders down, away from your ears."
+    ],
+    "fr": [
+     "Gardez la poitrine contre le support ; ne basculez pas en arrière pour tirer.",
+     "Tirez avec les coudes pour sentir le dos travailler.",
+     "Gardez les épaules basses, loin des oreilles."
+    ]
+   }
+  },
+  "chest-supported-t-bar-row": {
+   "secondaryMuscles": [
+    "biceps",
+    "shoulders"
+   ],
+   "steps": {
+    "en": [
+     "Step onto the platform and lie with your chest against the angled pad.",
+     "Grab the handles, arms straight, and lift the weight off its rest.",
+     "Pull the handles toward your chest, elbows close to your body, breathing out.",
+     "Squeeze your back, then lower slowly until your arms are straight."
+    ],
+    "fr": [
+     "Montez sur la plateforme et appuyez la poitrine contre le support incliné.",
+     "Saisissez les poignées bras tendus et décollez la charge de son support.",
+     "Tirez les poignées vers la poitrine, coudes près du corps, en expirant.",
+     "Contractez le dos, puis redescendez lentement jusqu’à bras tendus."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your chest on the pad; don't lift it to help the weight up.",
+     "Squeeze your shoulder blades together at the top of each rep.",
+     "Lower the weight under control; don't let it drop."
+    ],
+    "fr": [
+     "Gardez la poitrine sur le support ; ne la décollez pas pour aider à monter.",
+     "Serrez les omoplates en haut de chaque répétition.",
+     "Redescendez la charge en contrôlant ; ne la laissez pas tomber."
+    ]
+   }
+  },
+  "neutral-grip-machine-row": {
+   "secondaryMuscles": [
+    "biceps",
+    "shoulders",
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Adjust the seat so the handles are at chest height and place your chest on the pad.",
+     "Grab the handles with palms facing each other, arms straight.",
+     "Pull the handles back, elbows close to your body, breathing out.",
+     "Squeeze your shoulder blades, then return slowly until your arms are straight."
+    ],
+    "fr": [
+     "Réglez le siège pour que les poignées soient à hauteur de poitrine et appuyez la poitrine sur le support.",
+     "Saisissez les poignées paumes face à face, bras tendus.",
+     "Tirez les poignées vers l’arrière, coudes près du corps, en expirant.",
+     "Serrez les omoplates, puis revenez lentement jusqu’à bras tendus."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your chest on the pad; don't lean back to pull.",
+     "Keep your elbows close to your sides throughout.",
+     "Don't shrug; keep your shoulders down."
+    ],
+    "fr": [
+     "Gardez la poitrine contre le support ; ne basculez pas en arrière pour tirer.",
+     "Gardez les coudes près du corps tout au long du mouvement.",
+     "Ne haussez pas les épaules ; gardez-les basses."
+    ]
+   }
+  },
+  "reverse-grip-machine-pulldown": {
+   "secondaryMuscles": [
+    "biceps",
+    "shoulders",
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Adjust the seat and thigh pads so your legs are locked in place.",
+     "Grab the handles with palms facing you, arms straight, chest up.",
+     "Pull the handles down toward your upper chest, elbows close to your body, breathing out.",
+     "Squeeze your back, then let the handles rise slowly until your arms are straight."
+    ],
+    "fr": [
+     "Réglez le siège et les boudins pour bien bloquer les cuisses.",
+     "Saisissez les poignées paumes vers vous, bras tendus, poitrine sortie.",
+     "Tirez les poignées vers le haut de la poitrine, coudes près du corps, en expirant.",
+     "Contractez le dos, puis laissez remonter les poignées lentement jusqu’à bras tendus."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Drive your elbows down toward your hips, not just your hands.",
+     "Keep your torso still; don't swing back to move the weight.",
+     "Control the way up all the way to straight arms."
+    ],
+    "fr": [
+     "Ramenez les coudes vers les hanches, pas seulement les mains.",
+     "Gardez le buste fixe ; ne basculez pas en arrière pour déplacer la charge.",
+     "Contrôlez la remontée jusqu’à bras tendus."
+    ]
+   }
+  },
+  "cable-machine-row": {
+   "secondaryMuscles": [
+    "biceps",
+    "shoulders",
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Sit at the cable row station, feet on the footrests, knees slightly bent.",
+     "Grab the handle and sit tall with your arms straight and your back straight.",
+     "Pull the handle toward your belly, elbows close to your body, breathing out.",
+     "Squeeze your shoulder blades, then extend your arms slowly."
+    ],
+    "fr": [
+     "Asseyez-vous au poste de tirage à la poulie, pieds sur les cale-pieds, genoux légèrement fléchis.",
+     "Saisissez la poignée et tenez-vous droit, bras tendus, dos droit.",
+     "Tirez la poignée vers le ventre, coudes près du corps, en expirant.",
+     "Serrez les omoplates, puis tendez lentement les bras."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your back straight; don't round it when your arms go forward.",
+     "Don't rock back and forth to move the weight.",
+     "Keep your shoulders down and your chest up."
+    ],
+    "fr": [
+     "Gardez le dos droit ; ne l’arrondissez pas quand les bras reviennent vers l’avant.",
+     "Ne vous balancez pas d’avant en arrière pour déplacer la charge.",
+     "Gardez les épaules basses et la poitrine sortie."
+    ]
+   }
+  },
+  "machine-row": {
+   "secondaryMuscles": [
+    "biceps",
+    "shoulders"
+   ],
+   "steps": {
+    "en": [
+     "Adjust the seat so the handles are at chest height and place your chest on the pad.",
+     "Grab the handles, arms straight.",
+     "Pull the handles back, elbows close to your body, breathing out.",
+     "Squeeze your shoulder blades, then return slowly until your arms are straight."
+    ],
+    "fr": [
+     "Réglez le siège pour que les poignées soient à hauteur de poitrine et appuyez la poitrine sur le support.",
+     "Saisissez les poignées, bras tendus.",
+     "Tirez les poignées vers l’arrière, coudes près du corps, en expirant.",
+     "Serrez les omoplates, puis revenez lentement jusqu’à bras tendus."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your chest on the pad; don't lean back to pull.",
+     "Lead with your elbows rather than your hands.",
+     "Don't let the weight stack slam between reps."
+    ],
+    "fr": [
+     "Gardez la poitrine contre le support ; ne basculez pas en arrière pour tirer.",
+     "Tirez avec les coudes plutôt qu’avec les mains.",
+     "Ne laissez pas les plaques retomber brutalement entre les répétitions."
+    ]
+   }
+  },
+  "machine-t-bar-row": {
+   "secondaryMuscles": [
+    "biceps",
+    "shoulders"
+   ],
+   "steps": {
+    "en": [
+     "Step onto the machine and place your chest against the pad if there is one.",
+     "Grab the handles with arms straight and a flat back.",
+     "Pull the handles toward your chest, elbows close to your body, breathing out.",
+     "Squeeze your back, then lower slowly until your arms are straight."
+    ],
+    "fr": [
+     "Installez-vous sur la machine, poitrine contre le support s’il y en a un.",
+     "Saisissez les poignées bras tendus, dos plat.",
+     "Tirez les poignées vers la poitrine, coudes près du corps, en expirant.",
+     "Contractez le dos, puis redescendez lentement jusqu’à bras tendus."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your back flat; don't round it to lift more.",
+     "Keep your torso still; don't jerk the weight up.",
+     "Squeeze your shoulder blades together at the top of each rep."
+    ],
+    "fr": [
+     "Gardez le dos plat ; ne l’arrondissez pas pour soulever plus lourd.",
+     "Gardez le buste fixe ; ne donnez pas d’à-coups pour monter la charge.",
+     "Serrez les omoplates en haut de chaque répétition."
+    ]
+   }
+  },
+  "smith-shrug": {
+   "secondaryMuscles": [
+    "neck",
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Set the Smith bar at about mid-thigh height and stand close to it.",
+     "Grab the bar with hands shoulder-width apart, unhook it and stand tall with straight arms.",
+     "Lift your shoulders straight up toward your ears and hold for a second.",
+     "Lower your shoulders slowly, then hook the bar back after the set."
+    ],
+    "fr": [
+     "Réglez la barre de la Smith à mi-cuisse et placez-vous près d’elle.",
+     "Saisissez la barre, mains à largeur d’épaules, décrochez-la et tenez-vous droit, bras tendus.",
+     "Montez les épaules à la verticale vers les oreilles et tenez une seconde.",
+     "Redescendez lentement les épaules, puis raccrochez la barre après la série."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Move straight up and down; don't roll your shoulders.",
+     "Keep your arms straight; don't bend your elbows to lift.",
+     "Keep your head still and your chin level."
+    ],
+    "fr": [
+     "Montez et descendez à la verticale ; ne faites pas tourner les épaules.",
+     "Gardez les bras tendus ; ne pliez pas les coudes pour soulever.",
+     "Gardez la tête immobile et le menton à l’horizontale."
+    ]
+   }
+  },
+  "weighted-pull-up": {
+   "secondaryMuscles": [
+    "biceps",
+    "shoulders",
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Attach a weight to a dip belt around your hips, or hold a dumbbell between your feet.",
+     "Hang from the bar with an overhand grip, hands slightly wider than your shoulders.",
+     "Pull yourself up until your chin is over the bar, breathing out.",
+     "Lower yourself slowly until your arms are straight."
+    ],
+    "fr": [
+     "Attachez une charge à une ceinture de lest autour des hanches, ou tenez un haltère entre les pieds.",
+     "Suspendez-vous à la barre en pronation, mains un peu plus écartées que les épaules.",
+     "Tirez-vous jusqu’à passer le menton au-dessus de la barre en expirant.",
+     "Redescendez lentement jusqu’à bras tendus."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Add weight only once you can do several clean pull-ups without it.",
+     "Don't swing or kick your legs to get up.",
+     "Go all the way down to straight arms on each rep."
+    ],
+    "fr": [
+     "Ajoutez du lest seulement quand vous faites plusieurs tractions propres sans charge.",
+     "Ne vous balancez pas et ne donnez pas de coups de jambes pour monter.",
+     "Redescendez jusqu’à bras tendus à chaque répétition."
+    ]
+   }
+  },
+  "barbell-curl": {
+   "secondaryMuscles": [
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Stand tall holding a barbell with palms facing forward, hands shoulder-width apart.",
+     "Let the bar rest against your thighs with arms straight.",
+     "Curl the bar up toward your chest, keeping your elbows at your sides.",
+     "Lower the bar slowly back to your thighs."
+    ],
+    "fr": [
+     "Tenez-vous droit, la barre en main, paumes vers l’avant, mains à largeur d’épaules.",
+     "Laissez la barre contre les cuisses, bras tendus.",
+     "Montez la barre vers la poitrine en gardant les coudes le long du corps.",
+     "Redescendez lentement la barre jusqu’aux cuisses."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your back straight; don't lean back or swing the bar up.",
+     "Keep your wrists straight, not bent back.",
+     "Use a weight you can lift with strict form for every rep."
+    ],
+    "fr": [
+     "Gardez le dos droit ; ne vous penchez pas en arrière et ne lancez pas la barre.",
+     "Gardez les poignets droits, sans les casser vers l’arrière.",
+     "Choisissez une charge que vous pouvez monter proprement à chaque répétition."
+    ]
+   }
+  },
+  "barbell-preacher-curl": {
+   "secondaryMuscles": [
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Sit at the preacher bench and rest the back of your upper arms on the pad.",
+     "Hold the barbell with palms facing up, hands shoulder-width apart.",
+     "Curl the bar up toward your shoulders without lifting your arms off the pad.",
+     "Lower the bar slowly until your arms are almost straight."
+    ],
+    "fr": [
+     "Asseyez-vous au pupitre et posez l’arrière du haut des bras sur le coussin.",
+     "Tenez la barre paumes vers le haut, mains à largeur d’épaules.",
+     "Montez la barre vers les épaules sans décoller les bras du coussin.",
+     "Redescendez lentement la barre jusqu’à ce que les bras soient presque tendus."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Adjust the seat so your armpits sit near the top of the pad.",
+     "Go slowly at the bottom; don't let the bar drop into a locked arm.",
+     "Start lighter than a standing barbell curl."
+    ],
+    "fr": [
+     "Réglez le siège pour que les aisselles soient près du haut du coussin.",
+     "Allez doucement en bas ; ne laissez pas la barre tomber bras verrouillés.",
+     "Commencez plus léger qu’au curl barre debout."
+    ]
+   }
+  },
+  "cable-ez-bar-curl": {
+   "secondaryMuscles": [
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Attach an EZ bar to a low pulley and stand facing the machine.",
+     "Grip the angled parts of the bar, palms facing up, arms straight.",
+     "Curl the bar toward your chest, keeping your elbows at your sides.",
+     "Lower slowly until your arms are straight, keeping the cable tight."
+    ],
+    "fr": [
+     "Fixez une barre EZ à la poulie basse et placez-vous face à l’appareil.",
+     "Saisissez les parties coudées de la barre, paumes vers le haut, bras tendus.",
+     "Montez la barre vers la poitrine en gardant les coudes le long du corps.",
+     "Redescendez lentement jusqu’à tendre les bras, en gardant le câble tendu."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Stand close enough that the cable pulls straight up, not from far in front.",
+     "Don't lean back to move the weight; keep your body still.",
+     "The angled grip is often more comfortable for the wrists than a straight bar."
+    ],
+    "fr": [
+     "Placez-vous assez près pour que le câble tire vers le haut, pas de loin devant.",
+     "Ne vous penchez pas en arrière pour déplacer la charge ; gardez le corps immobile.",
+     "La prise coudée est souvent plus confortable pour les poignets qu’une barre droite."
+    ]
+   }
+  },
+  "cable-close-grip-curl": {
+   "secondaryMuscles": [
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Attach a bar to a low pulley and stand facing the machine.",
+     "Grip the bar with palms up, hands close together in the middle.",
+     "Curl the bar up toward your chest, elbows tucked at your sides.",
+     "Lower the bar slowly until your arms are straight."
+    ],
+    "fr": [
+     "Fixez une barre à la poulie basse et placez-vous face à l’appareil.",
+     "Saisissez la barre paumes vers le haut, mains rapprochées au centre.",
+     "Montez la barre vers la poitrine, coudes serrés le long du corps.",
+     "Redescendez lentement la barre jusqu’à tendre les bras."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your hands a few centimetres apart, not touching.",
+     "Keep your elbows from flaring out as the bar rises.",
+     "Avoid rocking your hips to start the movement."
+    ],
+    "fr": [
+     "Gardez les mains espacées de quelques centimètres, sans qu’elles se touchent.",
+     "Empêchez les coudes de s’écarter quand la barre monte.",
+     "Évitez de donner un coup de hanches pour lancer le mouvement."
+    ]
+   }
+  },
+  "cable-curl": {
+   "secondaryMuscles": [
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Attach a short bar to the low pulley and stand facing the machine, feet hip-width apart.",
+     "Hold the bar with palms facing up, arms straight in front of your thighs.",
+     "Curl the bar up toward your shoulders without moving your elbows.",
+     "Lower it slowly, stopping before the weight stack touches down."
+    ],
+    "fr": [
+     "Fixez une barre courte à la poulie basse et placez-vous face à l’appareil, pieds à largeur de hanches.",
+     "Tenez la barre paumes vers le haut, bras tendus devant les cuisses.",
+     "Montez la barre vers les épaules sans bouger les coudes.",
+     "Redescendez lentement, en vous arrêtant avant que les poids ne touchent."
+    ]
+   },
+   "tips": {
+    "en": [
+     "The cable keeps tension all the way, so move smoothly without jerking.",
+     "Keep your shoulders relaxed and down, not shrugged.",
+     "Don't swing your body; lower the weight if you need to."
+    ],
+    "fr": [
+     "Le câble garde la tension tout du long : bougez de façon fluide, sans à-coups.",
+     "Gardez les épaules basses et relâchées, sans les hausser.",
+     "Ne balancez pas le corps ; baissez la charge si nécessaire."
+    ]
+   }
+  },
+  "cable-straight-bar-curl": {
+   "secondaryMuscles": [
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Attach a straight bar to a low pulley and stand facing the machine.",
+     "Grip the bar shoulder-width apart, palms facing up, arms straight.",
+     "Curl the bar up toward your chest, keeping your upper arms still.",
+     "Lower slowly until your arms are straight again."
+    ],
+    "fr": [
+     "Fixez une barre droite à la poulie basse et placez-vous face à l’appareil.",
+     "Saisissez la barre à largeur d’épaules, paumes vers le haut, bras tendus.",
+     "Montez la barre vers la poitrine en gardant le haut des bras immobile.",
+     "Redescendez lentement jusqu’à ce que les bras soient de nouveau tendus."
+    ]
+   },
+   "tips": {
+    "en": [
+     "If the straight bar feels uncomfortable on your wrists, try the EZ bar version.",
+     "Keep your wrists in line with your forearms.",
+     "Don't lean back at the top of the rep."
+    ],
+    "fr": [
+     "Si la barre droite gêne vos poignets, essayez la version avec barre EZ.",
+     "Gardez les poignets dans l’alignement des avant-bras.",
+     "Ne vous penchez pas en arrière en haut du mouvement."
+    ]
+   }
+  },
+  "single-arm-cable-curl": {
+   "secondaryMuscles": [
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Attach a single handle to a low pulley and hold it in one hand, palm facing up.",
+     "Stand facing the machine with your arm straight and elbow at your side.",
+     "Curl the handle up toward your shoulder without moving your elbow.",
+     "Lower slowly, finish all reps, then switch arms."
+    ],
+    "fr": [
+     "Fixez une poignée à la poulie basse et tenez-la d’une main, paume vers le haut.",
+     "Placez-vous face à l’appareil, bras tendu, coude le long du corps.",
+     "Montez la poignée vers l’épaule sans bouger le coude.",
+     "Redescendez lentement, faites toutes les répétitions, puis changez de bras."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your hips and shoulders square; don't twist toward the working arm.",
+     "Do the same number of reps with each arm.",
+     "Hold the machine with your free hand for balance if needed."
+    ],
+    "fr": [
+     "Gardez les hanches et les épaules de face ; ne pivotez pas vers le bras qui travaille.",
+     "Faites le même nombre de répétitions avec chaque bras.",
+     "Tenez-vous à l’appareil avec la main libre si besoin d’équilibre."
+    ]
+   }
+  },
+  "cable-reverse-curl": {
+   "secondaryMuscles": [
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Attach a straight bar to a low pulley and stand facing the machine.",
+     "Grip the bar with palms facing down, hands shoulder-width apart.",
+     "Curl the bar up toward your chest, keeping your elbows at your sides.",
+     "Lower slowly until your arms are straight."
+    ],
+    "fr": [
+     "Fixez une barre droite à la poulie basse et placez-vous face à l’appareil.",
+     "Saisissez la barre paumes vers le bas, mains à largeur d’épaules.",
+     "Montez la barre vers la poitrine en gardant les coudes le long du corps.",
+     "Redescendez lentement jusqu’à tendre les bras."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Use a lighter weight than a normal curl; the palms-down grip is harder.",
+     "Keep your wrists straight, not dropping or curling.",
+     "Avoid swinging; move slowly in both directions."
+    ],
+    "fr": [
+     "Prenez plus léger que pour un curl classique : la prise paumes vers le bas est plus difficile.",
+     "Gardez les poignets droits, sans les plier ni les enrouler.",
+     "Évitez de vous balancer ; bougez lentement dans les deux sens."
+    ]
+   }
+  },
+  "rope-hammer-preacher-curl": {
+   "secondaryMuscles": [
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Place a preacher bench in front of a low pulley with a rope attached.",
+     "Rest your upper arms on the pad and hold the rope ends with palms facing each other.",
+     "Curl the rope up toward your face without lifting your arms off the pad.",
+     "Lower slowly until your arms are almost straight."
+    ],
+    "fr": [
+     "Placez un pupitre devant une poulie basse équipée d’une corde.",
+     "Posez le haut des bras sur le coussin et tenez les extrémités de la corde, paumes face à face.",
+     "Montez la corde vers le visage sans décoller les bras du coussin.",
+     "Redescendez lentement jusqu’à ce que les bras soient presque tendus."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your thumbs pointing up the whole time, like holding a hammer.",
+     "Keep the back of your arms flat on the pad.",
+     "Control the bottom of the movement; don't let the weight pull your arms straight."
+    ],
+    "fr": [
+     "Gardez les pouces vers le haut tout du long, comme si vous teniez un marteau.",
+     "Gardez l’arrière des bras bien à plat sur le coussin.",
+     "Contrôlez le bas du mouvement ; ne laissez pas la charge vous tendre les bras."
+    ]
+   }
+  },
+  "high-cable-curl": {
+   "secondaryMuscles": [
+    "forearms",
+    "shoulders"
+   ],
+   "steps": {
+    "en": [
+     "Set a pulley at shoulder height or above and attach a single handle.",
+     "Stand side-on to the machine and hold the handle, arm straight out to the side, palm up.",
+     "Curl the handle toward the side of your head, keeping your upper arm still.",
+     "Straighten your arm slowly, finish your reps, then switch sides."
+    ],
+    "fr": [
+     "Réglez une poulie à hauteur d’épaule ou plus haut et fixez une poignée.",
+     "Placez-vous de profil, la poignée en main, bras tendu sur le côté, paume vers le haut.",
+     "Ramenez la poignée vers le côté de la tête en gardant le haut du bras immobile.",
+     "Tendez lentement le bras, finissez vos répétitions, puis changez de côté."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your elbow at the same height during the whole rep.",
+     "Don't lean toward or away from the machine to move the weight.",
+     "Use a light weight and focus on a slow, controlled squeeze."
+    ],
+    "fr": [
+     "Gardez le coude à la même hauteur pendant toute la répétition.",
+     "Ne vous penchez pas vers l’appareil ni à l’opposé pour déplacer la charge.",
+     "Prenez une charge légère et misez sur une contraction lente et contrôlée."
+    ]
+   }
+  },
+  "bayesian-curl": {
+   "secondaryMuscles": [
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Attach a single handle to a low pulley and stand facing away from the machine.",
+     "Hold the handle in one hand and step forward until your arm is pulled slightly behind your body.",
+     "Curl the handle forward and up toward your shoulder, keeping the elbow back.",
+     "Lower slowly until your arm is straight behind you, then switch arms."
+    ],
+    "fr": [
+     "Fixez une poignée à la poulie basse et placez-vous dos à l’appareil.",
+     "Tenez la poignée d’une main et avancez jusqu’à ce que le bras soit tiré légèrement derrière le corps.",
+     "Montez la poignée vers l’épaule en gardant le coude en arrière.",
+     "Redescendez lentement jusqu’à tendre le bras derrière vous, puis changez de bras."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Take a staggered stance, one foot forward, for better balance.",
+     "Keep your elbow from drifting forward as you curl.",
+     "Start light; the stretched position makes this curl feel harder."
+    ],
+    "fr": [
+     "Placez un pied devant l’autre pour un meilleur équilibre.",
+     "Empêchez le coude de partir vers l’avant pendant la montée.",
+     "Commencez léger : la position étirée rend ce curl plus difficile."
+    ]
+   }
+  },
+  "seated-alternate-hammer-curl": {
+   "secondaryMuscles": [
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Sit on the end of a bench with your back straight and feet flat on the floor.",
+     "Hold a dumbbell in each hand at your sides, palms facing in.",
+     "Curl one dumbbell up toward your shoulder, thumb pointing up.",
+     "Lower it slowly, then repeat with the other arm."
+    ],
+    "fr": [
+     "Asseyez-vous au bout d’un banc, dos droit, pieds à plat au sol.",
+     "Tenez un haltère dans chaque main le long du corps, paumes vers l’intérieur.",
+     "Montez un haltère vers l’épaule, pouce vers le haut.",
+     "Redescendez-le lentement, puis répétez avec l’autre bras."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Sitting stops you from using your legs; keep your upper body still too.",
+     "Don't let the dumbbells hit the bench at the bottom.",
+     "Keep your palms facing in the whole time; don't rotate them."
+    ],
+    "fr": [
+     "La position assise empêche d’utiliser les jambes ; gardez aussi le buste immobile.",
+     "Ne laissez pas les haltères taper le banc en bas.",
+     "Gardez les paumes vers l’intérieur tout du long, sans les tourner."
+    ]
+   }
+  },
+  "dumbbell-reverse-curl": {
+   "secondaryMuscles": [
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Stand tall holding a dumbbell in each hand, palms facing behind you.",
+     "Keep your elbows close to your sides and your wrists straight.",
+     "Curl both dumbbells up toward your shoulders, palms staying down.",
+     "Lower slowly until your arms are straight."
+    ],
+    "fr": [
+     "Tenez-vous droit, un haltère dans chaque main, paumes tournées vers l’arrière.",
+     "Gardez les coudes près du corps et les poignets droits.",
+     "Montez les deux haltères vers les épaules, paumes toujours vers le bas.",
+     "Redescendez lentement jusqu’à tendre les bras."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Pick lighter dumbbells than for a regular curl.",
+     "Don't let your wrists bend down as you lift.",
+     "Keep your body still; no swinging from the hips."
+    ],
+    "fr": [
+     "Choisissez des haltères plus légers que pour un curl classique.",
+     "Ne laissez pas les poignets plier vers le bas pendant la montée.",
+     "Gardez le corps immobile ; pas d’élan avec les hanches."
+    ]
+   }
+  },
+  "dumbbell-biceps-curl": {
+   "secondaryMuscles": [
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Stand tall with a dumbbell in each hand, arms straight, palms facing forward.",
+     "Brace your stomach and keep your elbows at your sides.",
+     "Curl both dumbbells up together toward your shoulders.",
+     "Lower them slowly until your arms are straight."
+    ],
+    "fr": [
+     "Tenez-vous droit, un haltère dans chaque main, bras tendus, paumes vers l’avant.",
+     "Gainez le ventre et gardez les coudes le long du corps.",
+     "Montez les deux haltères ensemble vers les épaules.",
+     "Redescendez-les lentement jusqu’à tendre les bras."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your elbows still; don't swing your body to lift the weight.",
+     "Straighten your arms fully at the bottom of each rep.",
+     "Keep your shoulders down; don't shrug as the dumbbells rise."
+    ],
+    "fr": [
+     "Gardez les coudes immobiles ; ne balancez pas le corps pour monter la charge.",
+     "Tendez complètement les bras en bas de chaque répétition.",
+     "Gardez les épaules basses ; ne les haussez pas quand les haltères montent."
+    ]
+   }
+  },
+  "concentration-curl": {
+   "secondaryMuscles": [
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Sit on a bench with your feet wide and a dumbbell in one hand.",
+     "Lean forward slightly and rest the back of that upper arm against your inner thigh.",
+     "Curl the dumbbell up toward your shoulder, keeping your arm against your thigh.",
+     "Lower slowly until your arm is straight, then switch sides after your reps."
+    ],
+    "fr": [
+     "Asseyez-vous sur un banc, pieds écartés, un haltère dans une main.",
+     "Penchez-vous légèrement et appuyez l’arrière du haut du bras contre l’intérieur de la cuisse.",
+     "Montez l’haltère vers l’épaule en gardant le bras contre la cuisse.",
+     "Redescendez lentement jusqu’à tendre le bras, puis changez de côté après vos répétitions."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Only your forearm moves; your shoulder and upper body stay still.",
+     "Don't push off your thigh with your arm to help the lift.",
+     "Rest your free hand on your other knee for support."
+    ],
+    "fr": [
+     "Seul l’avant-bras bouge ; l’épaule et le buste restent immobiles.",
+     "Ne poussez pas sur la cuisse avec le bras pour aider la montée.",
+     "Posez la main libre sur l’autre genou pour vous stabiliser."
+    ]
+   }
+  },
+  "cross-body-hammer-curl": {
+   "secondaryMuscles": [
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Stand tall with a dumbbell in each hand, palms facing your thighs.",
+     "Curl one dumbbell up and across your body toward the opposite shoulder.",
+     "Keep your thumb pointing up as the dumbbell rises.",
+     "Lower it slowly back to your side, then repeat with the other arm."
+    ],
+    "fr": [
+     "Tenez-vous droit, un haltère dans chaque main, paumes tournées vers les cuisses.",
+     "Montez un haltère en diagonale devant le corps, vers l’épaule opposée.",
+     "Gardez le pouce vers le haut pendant la montée.",
+     "Redescendez-le lentement le long du corps, puis répétez avec l’autre bras."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Don't twist your torso; only the arm moves across.",
+     "Keep the elbow close to your body throughout.",
+     "Lower with control instead of letting the dumbbell drop."
+    ],
+    "fr": [
+     "Ne tournez pas le buste ; seul le bras traverse devant le corps.",
+     "Gardez le coude près du corps pendant tout le mouvement.",
+     "Contrôlez la descente au lieu de laisser tomber l’haltère."
+    ]
+   }
+  },
+  "alternate-hammer-curl": {
+   "secondaryMuscles": [
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Stand tall with a dumbbell in each hand at your sides, palms facing in.",
+     "Curl one dumbbell straight up toward your shoulder, thumb pointing up.",
+     "Lower it slowly until your arm is straight.",
+     "Repeat with the other arm, alternating on each rep."
+    ],
+    "fr": [
+     "Tenez-vous droit, un haltère dans chaque main le long du corps, paumes vers l’intérieur.",
+     "Montez un haltère droit vers l’épaule, pouce vers le haut.",
+     "Redescendez-le lentement jusqu’à tendre le bras.",
+     "Répétez avec l’autre bras, en alternant à chaque répétition."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Finish lowering one arm before starting the other.",
+     "Don't rock side to side as you switch arms.",
+     "Keep your elbows by your sides instead of letting them move forward."
+    ],
+    "fr": [
+     "Terminez la descente d’un bras avant de commencer l’autre.",
+     "Ne vous balancez pas d’un côté à l’autre en changeant de bras.",
+     "Gardez les coudes le long du corps au lieu de les laisser avancer."
+    ]
+   }
+  },
+  "incline-biceps-curl": {
+   "secondaryMuscles": [
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Sit back on an incline bench with a dumbbell in each hand.",
+     "Let both arms hang straight down, palms facing forward.",
+     "Curl both dumbbells up at the same time, keeping your upper arms still.",
+     "Lower both slowly until your arms are straight."
+    ],
+    "fr": [
+     "Asseyez-vous dos contre un banc incliné, un haltère dans chaque main.",
+     "Laissez les deux bras pendre tendus, paumes vers l’avant.",
+     "Montez les deux haltères en même temps en gardant le haut des bras immobile.",
+     "Redescendez-les lentement jusqu’à tendre les bras."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Move both arms at the same speed so they stay level.",
+     "Keep your shoulders back against the bench; don't roll them forward.",
+     "Choose a weight light enough to lift both arms without swinging."
+    ],
+    "fr": [
+     "Bougez les deux bras à la même vitesse pour qu’ils restent au même niveau.",
+     "Gardez les épaules plaquées contre le banc ; ne les enroulez pas vers l’avant.",
+     "Choisissez une charge assez légère pour monter les deux bras sans élan."
+    ]
+   }
+  },
+  "alternate-incline-curl": {
+   "secondaryMuscles": [
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Set the bench to a slight incline and sit back with a dumbbell in each hand.",
+     "Let both arms hang straight down, palms facing forward.",
+     "Curl one dumbbell up toward your shoulder, keeping your upper arm still.",
+     "Lower it slowly until the arm is fully straight again.",
+     "Repeat with the other arm and keep alternating."
+    ],
+    "fr": [
+     "Réglez le banc légèrement incliné et asseyez-vous dos appuyé, un haltère dans chaque main.",
+     "Laissez les deux bras pendre vers le bas, paumes tournées vers l’avant.",
+     "Montez un haltère vers l’épaule en gardant le haut du bras immobile.",
+     "Redescendez lentement jusqu’à ce que le bras soit de nouveau tendu.",
+     "Répétez avec l’autre bras et continuez en alternant."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your back and head on the bench; don't let your shoulders roll forward.",
+     "Start lighter than on standing curls: the reclined position makes the start of the lift harder.",
+     "Lower all the way down each rep instead of stopping halfway."
+    ],
+    "fr": [
+     "Gardez le dos et la tête contre le banc ; ne laissez pas les épaules partir vers l’avant.",
+     "Prenez plus léger que pour un curl debout : la position inclinée rend le début du mouvement plus difficile.",
+     "Redescendez complètement à chaque répétition au lieu de vous arrêter à mi-chemin."
+    ]
+   }
+  },
+  "incline-hammer-curl": {
+   "secondaryMuscles": [
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Set the bench to a slight incline and sit back with a dumbbell in each hand.",
+     "Let your arms hang straight down with palms facing each other.",
+     "Curl the dumbbells up, keeping your palms facing in the whole time.",
+     "Stop just before your forearms are vertical, then lower slowly to full extension."
+    ],
+    "fr": [
+     "Réglez le banc légèrement incliné et asseyez-vous dos appuyé, un haltère dans chaque main.",
+     "Laissez les bras pendre vers le bas, paumes face à face.",
+     "Montez les haltères en gardant les paumes face à face tout au long du mouvement.",
+     "Arrêtez-vous juste avant que les avant-bras soient verticaux, puis redescendez lentement bras tendus."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your elbows pointing down; don't let them drift forward as you lift.",
+     "Keep your wrists straight, like holding a hammer, and don't twist the dumbbells."
+    ],
+    "fr": [
+     "Gardez les coudes orientés vers le bas ; ne les laissez pas avancer pendant la montée.",
+     "Gardez les poignets droits, comme si vous teniez un marteau, sans tourner les haltères."
+    ]
+   }
+  },
+  "hammer-preacher-curl": {
+   "secondaryMuscles": [
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Sit at the preacher bench and rest the back of one upper arm flat on the pad.",
+     "Hold a dumbbell with your palm facing in, thumb pointing up.",
+     "Curl the dumbbell up toward your shoulder, keeping your thumb up.",
+     "Lower it slowly until your arm is almost straight, then repeat before switching arms."
+    ],
+    "fr": [
+     "Asseyez-vous au pupitre et posez l’arrière d’un bras bien à plat sur le coussin.",
+     "Tenez un haltère paume tournée vers l’intérieur, pouce vers le haut.",
+     "Montez l’haltère vers l’épaule en gardant le pouce vers le haut.",
+     "Redescendez lentement jusqu’à ce que le bras soit presque tendu, puis répétez avant de changer de bras."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your armpit snug against the top of the pad so the arm can't lift off.",
+     "Control the way down; don't let the dumbbell drop at the bottom."
+    ],
+    "fr": [
+     "Gardez l’aisselle bien calée en haut du coussin pour que le bras ne décolle pas.",
+     "Contrôlez la descente ; ne laissez pas l’haltère tomber en bas du mouvement."
+    ]
+   }
+  },
+  "zottman-preacher-curl": {
+   "secondaryMuscles": [
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Sit at the preacher bench with one upper arm flat on the pad, palm facing up.",
+     "Curl the dumbbell up toward your shoulder.",
+     "At the top, turn your wrist so your palm faces down.",
+     "Lower slowly with the palm down, then turn it back up at the bottom."
+    ],
+    "fr": [
+     "Asseyez-vous au pupitre, un bras à plat sur le coussin, paume vers le haut.",
+     "Montez l’haltère vers l’épaule.",
+     "En haut, tournez le poignet pour que la paume regarde vers le bas.",
+     "Redescendez lentement paume vers le bas, puis retournez-la vers le haut en bas du mouvement."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Turn your hand only at the top and bottom, not while the weight is moving.",
+     "Use a light dumbbell: the palm-down lowering is the harder part.",
+     "Keep the back of your arm on the pad for the whole set."
+    ],
+    "fr": [
+     "Tournez la main seulement en haut et en bas, pas pendant que la charge bouge.",
+     "Prenez un haltère léger : la descente paume vers le bas est la partie la plus difficile.",
+     "Gardez l’arrière du bras sur le coussin pendant toute la série."
+    ]
+   }
+  },
+  "dumbbell-preacher-curl": {
+   "secondaryMuscles": [
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Adjust the seat so your armpits sit just over the top of the preacher pad.",
+     "Rest the back of your upper arm on the pad and hold the dumbbell palm up.",
+     "Curl the dumbbell up until your forearm is nearly vertical.",
+     "Lower it slowly until your arm is almost straight."
+    ],
+    "fr": [
+     "Réglez le siège pour que vos aisselles arrivent juste au-dessus du haut du pupitre.",
+     "Posez l’arrière du bras sur le coussin et tenez l’haltère paume vers le haut.",
+     "Montez l’haltère jusqu’à ce que l’avant-bras soit presque vertical.",
+     "Redescendez lentement jusqu’à ce que le bras soit presque tendu."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Stop just short of locking your elbow at the bottom and keep control there.",
+     "Don't lift your elbow or shoulder off the pad to help the weight up."
+    ],
+    "fr": [
+     "Arrêtez-vous juste avant de verrouiller le coude en bas et gardez le contrôle à ce moment-là.",
+     "Ne décollez pas le coude ni l’épaule du coussin pour aider à monter la charge."
+    ]
+   }
+  },
+  "reverse-spider-curl": {
+   "secondaryMuscles": [
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Set a bench to an incline and lie chest-down on it, a dumbbell in each hand.",
+     "Let your arms hang straight down, palms facing behind you.",
+     "Curl the dumbbells up, keeping your palms facing down and your elbows still.",
+     "Lower them slowly until your arms are straight again."
+    ],
+    "fr": [
+     "Réglez un banc incliné et allongez-vous dessus sur le ventre, un haltère dans chaque main.",
+     "Laissez les bras pendre vers le bas, paumes tournées vers l’arrière.",
+     "Montez les haltères en gardant les paumes vers le bas et les coudes immobiles.",
+     "Redescendez lentement jusqu’à ce que les bras soient de nouveau tendus."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your chest on the bench; don't lift your torso to help the weight.",
+     "Keep your wrists straight in line with your forearms.",
+     "Go light: the palms-down grip makes this curl harder."
+    ],
+    "fr": [
+     "Gardez la poitrine sur le banc ; ne relevez pas le buste pour aider la charge.",
+     "Gardez les poignets droits, dans l’alignement des avant-bras.",
+     "Prenez léger : la prise paumes vers le bas rend ce curl plus difficile."
+    ]
+   }
+  },
+  "seated-dumbbell-curl": {
+   "secondaryMuscles": [
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Sit on the bench with your back straight and feet flat on the floor.",
+     "Hold a dumbbell in each hand, arms straight at your sides, palms facing forward.",
+     "Curl the dumbbells up toward your shoulders, keeping your elbows by your sides.",
+     "Lower them slowly until your arms are straight."
+    ],
+    "fr": [
+     "Asseyez-vous sur le banc, le dos droit et les pieds à plat au sol.",
+     "Tenez un haltère dans chaque main, bras tendus le long du corps, paumes vers l’avant.",
+     "Montez les haltères vers les épaules en gardant les coudes près du corps.",
+     "Redescendez lentement jusqu’à ce que les bras soient tendus."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Sit tall and don't lean back to lift the weight.",
+     "Keep your elbows still; only your forearms should move."
+    ],
+    "fr": [
+     "Restez bien droit et ne vous penchez pas en arrière pour monter la charge.",
+     "Gardez les coudes immobiles ; seuls les avant-bras bougent."
+    ]
+   }
+  },
+  "seated-hammer-curl": {
+   "secondaryMuscles": [
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Sit on the end of the bench with your feet flat and back straight.",
+     "Hold a dumbbell in each hand at your sides, palms facing your body.",
+     "Curl the dumbbells up with your thumbs pointing up.",
+     "Lower them slowly back to your sides."
+    ],
+    "fr": [
+     "Asseyez-vous au bout du banc, pieds à plat et dos droit.",
+     "Tenez un haltère dans chaque main le long du corps, paumes tournées vers vous.",
+     "Montez les haltères en gardant les pouces vers le haut.",
+     "Redescendez lentement le long du corps."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your palms facing in for the whole movement; don't rotate your wrists.",
+     "Avoid rocking your upper body to get the dumbbells moving."
+    ],
+    "fr": [
+     "Gardez les paumes vers l’intérieur pendant tout le mouvement ; ne tournez pas les poignets.",
+     "Évitez de balancer le haut du corps pour lancer les haltères."
+    ]
+   }
+  },
+  "two-arm-dumbbell-preacher-curl": {
+   "secondaryMuscles": [
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Sit at the preacher bench and rest the backs of both upper arms on the pad.",
+     "Hold a dumbbell in each hand, palms facing up.",
+     "Curl both dumbbells up together until your forearms are nearly vertical.",
+     "Lower them slowly together until your arms are almost straight."
+    ],
+    "fr": [
+     "Asseyez-vous au pupitre et posez l’arrière des deux bras sur le coussin.",
+     "Tenez un haltère dans chaque main, paumes vers le haut.",
+     "Montez les deux haltères en même temps jusqu’à ce que les avant-bras soient presque verticaux.",
+     "Redescendez-les lentement ensemble jusqu’à ce que les bras soient presque tendus."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Move both arms at the same speed so one side doesn't take over.",
+     "Keep both elbows on the pad; don't lean back to finish the rep."
+    ],
+    "fr": [
+     "Bougez les deux bras à la même vitesse pour qu’un côté ne prenne pas le dessus.",
+     "Gardez les deux coudes sur le coussin ; ne basculez pas en arrière pour finir la répétition."
+    ]
+   }
+  },
+  "single-arm-dumbbell-preacher-curl": {
+   "secondaryMuscles": [
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Sit or stand at the preacher bench and place one upper arm flat on the pad.",
+     "Hold the dumbbell palm up; rest your free hand on the pad for balance.",
+     "Curl the dumbbell up toward your shoulder.",
+     "Lower it slowly until your arm is almost straight, then switch arms after the set."
+    ],
+    "fr": [
+     "Asseyez-vous ou tenez-vous debout au pupitre et posez un bras à plat sur le coussin.",
+     "Tenez l’haltère paume vers le haut ; posez la main libre sur le coussin pour vous stabiliser.",
+     "Montez l’haltère vers l’épaule.",
+     "Redescendez lentement jusqu’à ce que le bras soit presque tendu, puis changez de bras à la fin de la série."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Do the same number of reps with each arm, starting with your weaker side.",
+     "Don't twist your torso or shrug your shoulder to lift the weight."
+    ],
+    "fr": [
+     "Faites le même nombre de répétitions de chaque côté, en commençant par le bras le plus faible.",
+     "Ne tournez pas le buste et ne haussez pas l’épaule pour monter la charge."
+    ]
+   }
+  },
+  "incline-bench-support-curl": {
+   "secondaryMuscles": [
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Set a bench to a steep incline and stand behind it.",
+     "Drape one upper arm over the top of the backrest, holding a dumbbell palm up.",
+     "Curl the dumbbell up toward your shoulder, keeping your arm on the bench.",
+     "Lower it slowly until your arm is almost straight, then switch arms after the set."
+    ],
+    "fr": [
+     "Réglez un banc fortement incliné et placez-vous derrière.",
+     "Posez un bras par-dessus le haut du dossier, l’haltère en main paume vers le haut.",
+     "Montez l’haltère vers l’épaule en gardant le bras appuyé sur le banc.",
+     "Redescendez lentement jusqu’à ce que le bras soit presque tendu, puis changez de bras à la fin de la série."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Place the backrest high in your armpit so your arm stays steady.",
+     "Don't let the dumbbell drop at the bottom; slow down near full extension."
+    ],
+    "fr": [
+     "Placez le haut du dossier bien sous l’aisselle pour que le bras reste stable.",
+     "Ne laissez pas l’haltère tomber en bas ; ralentissez à l’approche du bras tendu."
+    ]
+   }
+  },
+  "zottman-curl": {
+   "secondaryMuscles": [
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Stand tall with a dumbbell in each hand, arms at your sides, palms facing forward.",
+     "Curl the dumbbells up toward your shoulders.",
+     "At the top, turn your wrists so your palms face down.",
+     "Lower slowly with palms down, then turn them forward again at the bottom."
+    ],
+    "fr": [
+     "Tenez-vous droit, un haltère dans chaque main, bras le long du corps, paumes vers l’avant.",
+     "Montez les haltères vers les épaules.",
+     "En haut, tournez les poignets pour que les paumes regardent vers le bas.",
+     "Redescendez lentement paumes vers le bas, puis retournez-les vers l’avant en bas."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Rotate your hands only at the top and bottom of each rep.",
+     "Pick a weight you can lower with control palms down.",
+     "Keep your elbows by your sides; don't swing your body."
+    ],
+    "fr": [
+     "Tournez les mains uniquement en haut et en bas de chaque répétition.",
+     "Choisissez une charge que vous pouvez descendre en contrôle, paumes vers le bas.",
+     "Gardez les coudes près du corps ; ne balancez pas le corps."
+    ]
+   }
+  },
+  "close-grip-ez-bar-curl": {
+   "secondaryMuscles": [
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Stand tall and hold the EZ bar on its inner angled grips, palms facing up.",
+     "Let the bar hang at arm's length in front of your thighs.",
+     "Curl the bar up toward your chest, keeping your elbows by your sides.",
+     "Lower it slowly until your arms are straight."
+    ],
+    "fr": [
+     "Tenez-vous droit et saisissez la barre EZ sur les poignées intérieures, paumes vers le haut.",
+     "Laissez la barre pendre bras tendus devant les cuisses.",
+     "Montez la barre vers la poitrine en gardant les coudes près du corps.",
+     "Redescendez lentement jusqu’à ce que les bras soient tendus."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your hands a little narrower than shoulder width, on the inner bends.",
+     "Don't lean back or use your hips to swing the bar up."
+    ],
+    "fr": [
+     "Gardez les mains un peu plus serrées que la largeur des épaules, sur les angles intérieurs.",
+     "Ne vous penchez pas en arrière et n’utilisez pas les hanches pour lancer la barre."
+    ]
+   }
+  },
+  "close-grip-preacher-curl": {
+   "secondaryMuscles": [
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Sit at the preacher bench with the backs of your upper arms flat on the pad.",
+     "Hold the EZ bar on its inner angled grips, palms facing up.",
+     "Curl the bar up until your forearms are nearly vertical.",
+     "Lower it slowly until your arms are almost straight."
+    ],
+    "fr": [
+     "Asseyez-vous au pupitre, l’arrière des bras à plat sur le coussin.",
+     "Saisissez la barre EZ sur les poignées intérieures, paumes vers le haut.",
+     "Montez la barre jusqu’à ce que les avant-bras soient presque verticaux.",
+     "Redescendez lentement jusqu’à ce que les bras soient presque tendus."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your elbows on the pad and about shoulder-width apart.",
+     "Slow down at the bottom; don't let the bar drop onto straight arms."
+    ],
+    "fr": [
+     "Gardez les coudes sur le coussin, écartés environ de la largeur des épaules.",
+     "Ralentissez en bas ; ne laissez pas la barre tomber sur des bras tendus."
+    ]
+   }
+  },
+  "ez-bar-curl": {
+   "secondaryMuscles": [
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Stand with feet hip-width apart and hold the EZ bar on its outer angled grips, palms up.",
+     "Let the bar hang at arm's length in front of your thighs.",
+     "Curl the bar up toward your shoulders, keeping your upper arms still.",
+     "Lower it slowly until your arms are straight."
+    ],
+    "fr": [
+     "Tenez-vous debout, pieds écartés de la largeur des hanches, et saisissez la barre EZ sur les poignées extérieures, paumes vers le haut.",
+     "Laissez la barre pendre bras tendus devant les cuisses.",
+     "Montez la barre vers les épaules en gardant le haut des bras immobile.",
+     "Redescendez lentement jusqu’à ce que les bras soient tendus."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Brace your stomach and keep your body still; don't swing the bar up.",
+     "Keep your elbows close to your sides instead of letting them move forward."
+    ],
+    "fr": [
+     "Gainez le ventre et gardez le corps immobile ; ne lancez pas la barre.",
+     "Gardez les coudes près du corps au lieu de les laisser avancer."
+    ]
+   }
+  },
+  "preacher-curl": {
+   "secondaryMuscles": [
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Adjust the seat so your armpits rest just over the top of the pad.",
+     "Place the backs of your upper arms on the pad and hold the EZ bar palms up.",
+     "Curl the bar up until your forearms are nearly vertical.",
+     "Lower it slowly until your arms are almost straight."
+    ],
+    "fr": [
+     "Réglez le siège pour que vos aisselles arrivent juste au-dessus du haut du coussin.",
+     "Posez l’arrière des bras sur le coussin et saisissez la barre EZ paumes vers le haut.",
+     "Montez la barre jusqu’à ce que les avant-bras soient presque verticaux.",
+     "Redescendez lentement jusqu’à ce que les bras soient presque tendus."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your arms on the pad; don't lift your elbows or lean back.",
+     "Use a weight you can lower slowly; the bottom of the rep needs the most control."
+    ],
+    "fr": [
+     "Gardez les bras sur le coussin ; ne décollez pas les coudes et ne basculez pas en arrière.",
+     "Utilisez une charge que vous pouvez descendre lentement : le bas du mouvement demande le plus de contrôle."
+    ]
+   }
+  },
+  "ez-bar-reverse-curl": {
+   "secondaryMuscles": [
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Stand tall and hold the EZ bar with an overhand grip, palms facing down.",
+     "Let the bar hang at arm's length in front of your thighs.",
+     "Curl the bar up toward your shoulders, keeping your palms down.",
+     "Lower it slowly until your arms are straight."
+    ],
+    "fr": [
+     "Tenez-vous droit et saisissez la barre EZ en pronation, paumes vers le bas.",
+     "Laissez la barre pendre bras tendus devant les cuisses.",
+     "Montez la barre vers les épaules en gardant les paumes vers le bas.",
+     "Redescendez lentement jusqu’à ce que les bras soient tendus."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your wrists straight; don't let them bend back as you lift.",
+     "Use less weight than a regular curl: this grip is harder.",
+     "Keep your elbows by your sides and avoid swinging."
+    ],
+    "fr": [
+     "Gardez les poignets droits ; ne les laissez pas se casser vers l’arrière pendant la montée.",
+     "Prenez moins lourd qu’un curl classique : cette prise est plus difficile.",
+     "Gardez les coudes près du corps et évitez de vous balancer."
+    ]
+   }
+  },
+  "ez-bar-spider-curl": {
+   "secondaryMuscles": [
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Set a bench to an incline and lie chest-down on it, chest at the top edge.",
+     "Hold the EZ bar palms up, arms hanging straight down.",
+     "Curl the bar up toward your face, keeping your upper arms pointing down.",
+     "Lower it slowly until your arms are straight again."
+    ],
+    "fr": [
+     "Réglez un banc incliné et allongez-vous dessus sur le ventre, la poitrine au bord du haut.",
+     "Saisissez la barre EZ paumes vers le haut, bras pendant à la verticale.",
+     "Montez la barre vers le visage en gardant le haut des bras orienté vers le bas.",
+     "Redescendez lentement jusqu’à ce que les bras soient de nouveau tendus."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your chest on the bench; don't push off with your legs.",
+     "Don't let your elbows swing forward at the top of the rep."
+    ],
+    "fr": [
+     "Gardez la poitrine sur le banc ; ne poussez pas avec les jambes.",
+     "Ne laissez pas les coudes avancer en haut de la répétition."
+    ]
+   }
+  },
+  "machine-biceps-curl": {
+   "secondaryMuscles": [
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Adjust the seat so your elbows line up with the machine's pivot point.",
+     "Rest your upper arms on the pad and grip the handles, palms up.",
+     "Curl the handles toward your shoulders in a smooth movement.",
+     "Return slowly until your arms are almost straight."
+    ],
+    "fr": [
+     "Réglez le siège pour que vos coudes soient alignés avec l’axe de rotation de la machine.",
+     "Posez le haut des bras sur le coussin et saisissez les poignées, paumes vers le haut.",
+     "Ramenez les poignées vers les épaules d’un mouvement fluide.",
+     "Revenez lentement jusqu’à ce que les bras soient presque tendus."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Check the seat height first: elbows level with the pivot makes the movement smoother.",
+     "Don't let the weight stack slam down between reps."
+    ],
+    "fr": [
+     "Vérifiez d’abord la hauteur du siège : des coudes à hauteur de l’axe rendent le mouvement plus fluide.",
+     "Ne laissez pas les plaques de la machine retomber brusquement entre les répétitions."
+    ]
+   }
+  },
+  "plate-loaded-preacher-curl": {
+   "secondaryMuscles": [
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Load the same plates on each side and adjust the seat to your height.",
+     "Sit down, place the backs of your upper arms on the pad and grip the handles.",
+     "Curl the handles up toward your shoulders.",
+     "Lower them slowly until your arms are almost straight."
+    ],
+    "fr": [
+     "Chargez les mêmes disques de chaque côté et réglez le siège à votre taille.",
+     "Asseyez-vous, posez l’arrière des bras sur le coussin et saisissez les poignées.",
+     "Montez les poignées vers les épaules.",
+     "Redescendez lentement jusqu’à ce que les bras soient presque tendus."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Start with light plates; it's easy to add more once the movement feels smooth.",
+     "Keep your elbows on the pad and your back still for the whole set."
+    ],
+    "fr": [
+     "Commencez avec des disques légers ; il est facile d’en ajouter une fois le mouvement maîtrisé.",
+     "Gardez les coudes sur le coussin et le dos immobile pendant toute la série."
+    ]
+   }
+  },
+  "machine-preacher-curl": {
+   "secondaryMuscles": [
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Choose the weight on the stack and adjust the seat so your armpits reach the top of the pad.",
+     "Rest the backs of your upper arms on the pad and grip the handles, palms up.",
+     "Curl the handles toward your shoulders.",
+     "Return slowly until your arms are almost straight."
+    ],
+    "fr": [
+     "Choisissez la charge et réglez le siège pour que vos aisselles arrivent en haut du coussin.",
+     "Posez l’arrière des bras sur le coussin et saisissez les poignées, paumes vers le haut.",
+     "Ramenez les poignées vers les épaules.",
+     "Revenez lentement jusqu’à ce que les bras soient presque tendus."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Move slowly in both directions; let your arms do the work, not momentum.",
+     "Don't rise off the seat or lean back to finish a rep."
+    ],
+    "fr": [
+     "Bougez lentement dans les deux sens ; laissez travailler les bras, pas l’élan.",
+     "Ne vous soulevez pas du siège et ne basculez pas en arrière pour finir une répétition."
+    ]
+   }
+  },
+  "machine-bar-preacher-curl": {
+   "secondaryMuscles": [
+    "forearms"
+   ],
+   "steps": {
+    "en": [
+     "Choose the weight and adjust the seat so your upper arms lie flat on the pad.",
+     "Grip the bar with both hands about shoulder-width apart, palms up.",
+     "Curl the bar up toward your shoulders.",
+     "Lower it slowly until your arms are almost straight."
+    ],
+    "fr": [
+     "Choisissez la charge et réglez le siège pour que le haut des bras repose à plat sur le coussin.",
+     "Saisissez la barre à deux mains, écartées d’environ la largeur des épaules, paumes vers le haut.",
+     "Montez la barre vers les épaules.",
+     "Redescendez lentement jusqu’à ce que les bras soient presque tendus."
+    ]
+   },
+   "tips": {
+    "en": [
+     "Keep your wrists straight and in line with your forearms on the bar.",
+     "Keep both elbows on the pad; don't let one arm do more of the work."
+    ],
+    "fr": [
+     "Gardez les poignets droits, dans l’alignement des avant-bras sur la barre.",
+     "Gardez les deux coudes sur le coussin ; ne laissez pas un bras travailler plus que l’autre."
+    ]
+   }
+  }
+ }
+}

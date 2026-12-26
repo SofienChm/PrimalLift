@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:primallift/features/auth/presentation/auth_providers.dart';
 import 'package:primallift/features/auth/presentation/auth_screen.dart';
+import 'package:primallift/features/exercises/presentation/exercise_detail_screen.dart';
 import 'package:primallift/features/explore/presentation/explore_screen.dart';
 import 'package:primallift/features/explore/presentation/program_detail_screen.dart';
 import 'package:primallift/features/home/presentation/home_screen.dart';
@@ -34,6 +35,10 @@ abstract final class AppRoutes {
 
   /// `/exercise-log/{exerciseId}?day=yyyy-MM-dd`; day defaults to today.
   static const String exerciseLog = '/exercise-log/:exerciseId';
+
+  /// `/exercise/{exerciseId}?from=log`: an exercise's page (how to do it);
+  /// `from=log` hides its log button, the logger being already open.
+  static const String exercise = '/exercise/:exerciseId';
 
   /// `/exercise-progress/{exerciseId}`: charts of one exercise.
   static const String exerciseProgress = '/exercise-progress/:exerciseId';
@@ -133,6 +138,13 @@ final routerProvider = Provider<GoRouter>((ref) {
             day: day,
           );
         },
+      ),
+      GoRoute(
+        path: AppRoutes.exercise,
+        builder: (context, state) => ExerciseDetailScreen(
+          exerciseId: state.pathParameters['exerciseId']!,
+          showLogButton: state.uri.queryParameters['from'] != 'log',
+        ),
       ),
       GoRoute(
         path: AppRoutes.exerciseProgress,

@@ -1660,6 +1660,72 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Please enter your password again.'**
   String get errorRecentLogin;
+
+  /// No description provided for @librarySubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Every exercise, with how to do it.'**
+  String get librarySubtitle;
+
+  /// No description provided for @librarySearchHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Search exercises'**
+  String get librarySearchHint;
+
+  /// No description provided for @librarySearchClear.
+  ///
+  /// In en, this message translates to:
+  /// **'Clear search'**
+  String get librarySearchClear;
+
+  /// No description provided for @librarySearchEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'No exercise matches your search.'**
+  String get librarySearchEmpty;
+
+  /// No description provided for @exerciseMuscles.
+  ///
+  /// In en, this message translates to:
+  /// **'Muscles worked'**
+  String get exerciseMuscles;
+
+  /// No description provided for @exerciseEquipment.
+  ///
+  /// In en, this message translates to:
+  /// **'Equipment'**
+  String get exerciseEquipment;
+
+  /// No description provided for @exerciseBodyweight.
+  ///
+  /// In en, this message translates to:
+  /// **'Bodyweight'**
+  String get exerciseBodyweight;
+
+  /// No description provided for @exerciseSteps.
+  ///
+  /// In en, this message translates to:
+  /// **'How to do it'**
+  String get exerciseSteps;
+
+  /// No description provided for @exerciseTips.
+  ///
+  /// In en, this message translates to:
+  /// **'Tips'**
+  String get exerciseTips;
+
+  /// No description provided for @exerciseNoGuide.
+  ///
+  /// In en, this message translates to:
+  /// **'Instructions for this exercise are coming soon.'**
+  String get exerciseNoGuide;
+
+  /// No description provided for @exerciseLogThis.
+  ///
+  /// In en, this message translates to:
+  /// **'Log this exercise'**
+  String get exerciseLogThis;
 }
 
 class _AppLocalizationsDelegate

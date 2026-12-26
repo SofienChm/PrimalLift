@@ -88,6 +88,13 @@ class ExerciseLogScreen extends ConsumerWidget {
           title: Text(exercise?.localizedName(language) ?? l10n.logTitle),
           actions: [
             IconButton(
+              tooltip: l10n.exerciseSteps,
+              icon: const Icon(Icons.info_outline_rounded),
+              onPressed: () => unawaited(
+                context.push('/exercise/$exerciseId?from=log'),
+              ),
+            ),
+            IconButton(
               tooltip: l10n.progressTitle,
               icon: const Icon(Icons.show_chart_rounded),
               onPressed: () =>
