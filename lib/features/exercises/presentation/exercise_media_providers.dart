@@ -10,15 +10,33 @@ final bundledAssetsProvider = FutureProvider<Set<String>>((ref) async {
   return manifest.listAssets().toSet();
 });
 
+/// Bundled exercise photos by exercise id.
+final exercisePhotosProvider = FutureProvider<Map<String, String>>(
+  (ref) async => indexExerciseMedia(
+    await ref.watch(bundledAssetsProvider.future),
+    folder: exercisePhotosFolder,
+    extension: '.webp',
+  ),
+);
+
+/// Bundled exercise videos by exercise id.
+final exerciseBundledVideosProvider = FutureProvider<Map<String, String>>(
+  (ref) async => indexExerciseMedia(
+    await ref.watch(bundledAssetsProvider.future),
+    folder: exerciseBundledVideosFolder,
+    extension: '.mp4',
+  ),
+);
+
 /// Video tutorial of an exercise (by id): the bundled one when the app ships
 /// it, else the R2 copy once downloaded; null when there is none (or
 /// offline before the first download).
 final FutureProviderFamily<ExerciseVideo?, String> exerciseVideoProvider =
     FutureProvider.family<ExerciseVideo?, String>((ref, id) async {
-      final bundled = exerciseBundledVideoPath(id);
-      if ((await ref.watch(bundledAssetsProvider.future)).contains(bundled)) {
-        return (path: bundled, bundled: true);
-      }
+      final bundled = (await ref.watch(
+        exerciseBundledVideosProvider.future,
+      ))[id];
+      if (bundled != null) return (path: bundled, bundled: true);
       final file = await ref
           .watch(mediaCacheProvider)
           .get(mediaUri(exerciseVideoPath(id)));

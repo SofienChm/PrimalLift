@@ -80,8 +80,14 @@ flutter:
   assets:
     - assets/branding/splash_logo.png
     - assets/exercises/
-    - assets/exercises/images/
-    - assets/exercises/videos/
+    # Photos and videos sit in one subfolder per muscle: list each one
+    # (Flutter does not include subfolders on its own).
+    - assets/exercises/images/back/
+    - assets/exercises/images/biceps/
+    - assets/exercises/images/chest/
+    - assets/exercises/videos/back/
+    - assets/exercises/videos/biceps/
+    - assets/exercises/videos/chest/
     - assets/filter-exercice/
     - assets/filter-exercice/back/
     - assets/filter-exercice/biceps/

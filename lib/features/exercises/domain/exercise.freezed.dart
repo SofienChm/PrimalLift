@@ -18,8 +18,8 @@ mixin _$Exercise {
 
  String get id;/// Display names keyed by language code (`en`, `fr`).
  Map<String, String> get name; MuscleGroup get primaryMuscle;/// Everything needed to do the exercise; empty for bodyweight only.
- List<Equipment> get equipment;/// Bundled picture, shown until the downloaded one (see
-/// [exerciseImagePath]) is available; the muscle icon when null.
+ List<Equipment> get equipment;/// Older bundled picture, used when the exercise has no photo in
+/// [exercisePhotosFolder] yet; the muscle icon when null too.
  String? get image;
 /// Create a copy of Exercise
 /// with the given fields replaced by the non-null parameter values.
@@ -246,8 +246,8 @@ class _Exercise implements Exercise {
   return EqualUnmodifiableListView(_equipment);
 }
 
-/// Bundled picture, shown until the downloaded one (see
-/// [exerciseImagePath]) is available; the muscle icon when null.
+/// Older bundled picture, used when the exercise has no photo in
+/// [exercisePhotosFolder] yet; the muscle icon when null too.
 @override final  String? image;
 
 /// Create a copy of Exercise

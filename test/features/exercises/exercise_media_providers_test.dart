@@ -41,14 +41,15 @@ void main() {
   }
 
   test('a video bundled in the app is used, without downloading', () async {
+    const asset = 'assets/exercises/videos/quadriceps/squat.mp4';
     final c = container(
-      bundled: {'assets/exercises/videos/squat.mp4'},
+      bundled: {asset},
       onR2: {'/exercises/videos/squat.mp4'},
     );
 
     final video = await c.read(exerciseVideoProvider('squat').future);
 
-    expect(video, (path: 'assets/exercises/videos/squat.mp4', bundled: true));
+    expect(video, (path: asset, bundled: true));
     expect(fetched, isEmpty);
   });
 
