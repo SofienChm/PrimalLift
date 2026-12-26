@@ -79,6 +79,7 @@ flutter:
 
   assets:
     - assets/branding/splash_logo.png
+    - assets/branding/splash_arc.png
     - assets/exercises/
     # Photos and videos sit in one subfolder per muscle: list each one
     # (Flutter does not include subfolders on its own).
