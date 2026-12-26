@@ -6,6 +6,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:primallift/app/app.dart';
 import 'package:primallift/features/auth/domain/auth_user.dart';
 import 'package:primallift/features/auth/presentation/auth_providers.dart';
+import 'package:primallift/features/onboarding/presentation/loading_screen.dart';
 import 'package:primallift/features/settings/presentation/settings_providers.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -72,6 +73,25 @@ void main() {
     expect(find.text('Get started'), findsNothing);
 
     auth.finishRestore();
+    await tester.pumpAndSettle();
+
+    expect(find.text('Get started'), findsOneWidget);
+  });
+
+  testWidgets('the launch animation finishes before leaving loading', (
+    tester,
+  ) async {
+    final auth = _SlowRestoreAuth(null);
+    await _pump(tester, auth);
+    auth.finishRestore();
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 300));
+
+    // Session restored, but the arc is still drawing.
+    expect(find.byType(LoadingScreen), findsOneWidget);
+    expect(find.text('Get started'), findsNothing);
+
+    await tester.pump(LoadingScreen.duration);
     await tester.pumpAndSettle();
 
     expect(find.text('Get started'), findsOneWidget);

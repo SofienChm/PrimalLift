@@ -63,6 +63,7 @@ final routerProvider = Provider<GoRouter>((ref) {
   final refresh = ValueNotifier<int>(0);
   ref
     ..listen(authStateProvider, (_, _) => refresh.value++)
+    ..listen(splashDoneProvider, (_, _) => refresh.value++)
     ..onDispose(refresh.dispose);
 
   final router = GoRouter(
@@ -76,6 +77,10 @@ final routerProvider = Provider<GoRouter>((ref) {
       // the welcome screen and the app, so a signed-in user never sees welcome.
       if (auth.isLoading) {
         return path == AppRoutes.loading ? null : AppRoutes.loading;
+      }
+      // Let the launch animation finish before leaving the loading screen.
+      if (path == AppRoutes.loading && !ref.read(splashDoneProvider)) {
+        return null;
       }
 
       final user = auth.value;
