@@ -33,6 +33,10 @@ abstract class AppSettings with _$AppSettings {
     /// Equipment the user has at home; empty means bodyweight only. Null
     /// until they choose, so Home workout asks on the first visit.
     List<Equipment>? homeEquipment,
+
+    /// Training days per week the user aims for (1 to 7; product owner's
+    /// default). Feeds the Home goal and the weekly streak.
+    @Default(3) int weeklyGoal,
   }) = _AppSettings;
 
   factory AppSettings.fromJson(Map<String, dynamic> json) =>

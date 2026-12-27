@@ -69,6 +69,20 @@ class DriftWorkoutRepository implements WorkoutRepository {
   }
 
   @override
+  Stream<Set<DateTime>> watchTrainingDays(String userId) {
+    final day = _db.workoutSets.day;
+    final query = _db.selectOnly(_db.workoutSets, distinct: true)
+      ..addColumns([day])
+      ..where(
+        _db.workoutSets.userId.equals(userId) &
+            _db.workoutSets.deletedAt.isNull(),
+      );
+    return query.watch().map(
+      (rows) => {for (final row in rows) domain.parseDayKey(row.read(day)!)},
+    );
+  }
+
+  @override
   Future<List<domain.WorkoutSet>> exerciseDay(
     String userId,
     String exerciseId,

@@ -24,7 +24,9 @@ mixin _$AppSettings {
 /// summary; it is shown on the first summary only.
  bool get summaryGuestPromptShown;/// Equipment the user has at home; empty means bodyweight only. Null
 /// until they choose, so Home workout asks on the first visit.
- List<Equipment>? get homeEquipment;
+ List<Equipment>? get homeEquipment;/// Training days per week the user aims for (1 to 7; product owner's
+/// default). Feeds the Home goal and the weekly streak.
+ int get weeklyGoal;
 /// Create a copy of AppSettings
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -38,20 +40,20 @@ $AppSettingsCopyWith<AppSettings> get copyWith => _$AppSettingsCopyWithImpl<AppS
 @override
 bool operator ==(Object other) {
   final _this = this as AppSettings;
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is AppSettings&&(identical(other.weightUnit, _this.weightUnit) || other.weightUnit == _this.weightUnit)&&(identical(other.themeMode, _this.themeMode) || other.themeMode == _this.themeMode)&&(identical(other.languageCode, _this.languageCode) || other.languageCode == _this.languageCode)&&(identical(other.analyticsConsent, _this.analyticsConsent) || other.analyticsConsent == _this.analyticsConsent)&&(identical(other.crashReportsConsent, _this.crashReportsConsent) || other.crashReportsConsent == _this.crashReportsConsent)&&(identical(other.restSeconds, _this.restSeconds) || other.restSeconds == _this.restSeconds)&&(identical(other.restAlertsAsked, _this.restAlertsAsked) || other.restAlertsAsked == _this.restAlertsAsked)&&(identical(other.summaryGuestPromptShown, _this.summaryGuestPromptShown) || other.summaryGuestPromptShown == _this.summaryGuestPromptShown)&&const DeepCollectionEquality().equals(other.homeEquipment, _this.homeEquipment));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is AppSettings&&(identical(other.weightUnit, _this.weightUnit) || other.weightUnit == _this.weightUnit)&&(identical(other.themeMode, _this.themeMode) || other.themeMode == _this.themeMode)&&(identical(other.languageCode, _this.languageCode) || other.languageCode == _this.languageCode)&&(identical(other.analyticsConsent, _this.analyticsConsent) || other.analyticsConsent == _this.analyticsConsent)&&(identical(other.crashReportsConsent, _this.crashReportsConsent) || other.crashReportsConsent == _this.crashReportsConsent)&&(identical(other.restSeconds, _this.restSeconds) || other.restSeconds == _this.restSeconds)&&(identical(other.restAlertsAsked, _this.restAlertsAsked) || other.restAlertsAsked == _this.restAlertsAsked)&&(identical(other.summaryGuestPromptShown, _this.summaryGuestPromptShown) || other.summaryGuestPromptShown == _this.summaryGuestPromptShown)&&const DeepCollectionEquality().equals(other.homeEquipment, _this.homeEquipment)&&(identical(other.weeklyGoal, _this.weeklyGoal) || other.weeklyGoal == _this.weeklyGoal));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
 int get hashCode {
   final _this = this as AppSettings;
-  return Object.hash(runtimeType,_this.weightUnit,_this.themeMode,_this.languageCode,_this.analyticsConsent,_this.crashReportsConsent,_this.restSeconds,_this.restAlertsAsked,_this.summaryGuestPromptShown,const DeepCollectionEquality().hash(_this.homeEquipment));
+  return Object.hash(runtimeType,_this.weightUnit,_this.themeMode,_this.languageCode,_this.analyticsConsent,_this.crashReportsConsent,_this.restSeconds,_this.restAlertsAsked,_this.summaryGuestPromptShown,const DeepCollectionEquality().hash(_this.homeEquipment),_this.weeklyGoal);
 }
 
 @override
 String toString() {
   final _this = this as AppSettings;
-  return 'AppSettings(weightUnit: ${_this.weightUnit}, themeMode: ${_this.themeMode}, languageCode: ${_this.languageCode}, analyticsConsent: ${_this.analyticsConsent}, crashReportsConsent: ${_this.crashReportsConsent}, restSeconds: ${_this.restSeconds}, restAlertsAsked: ${_this.restAlertsAsked}, summaryGuestPromptShown: ${_this.summaryGuestPromptShown}, homeEquipment: ${_this.homeEquipment})';
+  return 'AppSettings(weightUnit: ${_this.weightUnit}, themeMode: ${_this.themeMode}, languageCode: ${_this.languageCode}, analyticsConsent: ${_this.analyticsConsent}, crashReportsConsent: ${_this.crashReportsConsent}, restSeconds: ${_this.restSeconds}, restAlertsAsked: ${_this.restAlertsAsked}, summaryGuestPromptShown: ${_this.summaryGuestPromptShown}, homeEquipment: ${_this.homeEquipment}, weeklyGoal: ${_this.weeklyGoal})';
 }
 
 
@@ -62,7 +64,7 @@ abstract mixin class $AppSettingsCopyWith<$Res>  {
   factory $AppSettingsCopyWith(AppSettings value, $Res Function(AppSettings) _then) = _$AppSettingsCopyWithImpl;
 @useResult
 $Res call({
- WeightUnit weightUnit, AppThemeMode themeMode, String? languageCode, bool analyticsConsent, bool crashReportsConsent, int restSeconds, bool restAlertsAsked, bool summaryGuestPromptShown, List<Equipment>? homeEquipment
+ WeightUnit weightUnit, AppThemeMode themeMode, String? languageCode, bool analyticsConsent, bool crashReportsConsent, int restSeconds, bool restAlertsAsked, bool summaryGuestPromptShown, List<Equipment>? homeEquipment, int weeklyGoal
 });
 
 
@@ -79,7 +81,7 @@ class _$AppSettingsCopyWithImpl<$Res>
 
 /// Create a copy of AppSettings
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? weightUnit = null,Object? themeMode = null,Object? languageCode = freezed,Object? analyticsConsent = null,Object? crashReportsConsent = null,Object? restSeconds = null,Object? restAlertsAsked = null,Object? summaryGuestPromptShown = null,Object? homeEquipment = freezed,}) {
+@pragma('vm:prefer-inline') @override $Res call({Object? weightUnit = null,Object? themeMode = null,Object? languageCode = freezed,Object? analyticsConsent = null,Object? crashReportsConsent = null,Object? restSeconds = null,Object? restAlertsAsked = null,Object? summaryGuestPromptShown = null,Object? homeEquipment = freezed,Object? weeklyGoal = null,}) {
   return _then(AppSettings(
 weightUnit: null == weightUnit ? _self.weightUnit : weightUnit // ignore: cast_nullable_to_non_nullable
 as WeightUnit,themeMode: null == themeMode ? _self.themeMode : themeMode // ignore: cast_nullable_to_non_nullable
@@ -90,7 +92,8 @@ as bool,restSeconds: null == restSeconds ? _self.restSeconds : restSeconds // ig
 as int,restAlertsAsked: null == restAlertsAsked ? _self.restAlertsAsked : restAlertsAsked // ignore: cast_nullable_to_non_nullable
 as bool,summaryGuestPromptShown: null == summaryGuestPromptShown ? _self.summaryGuestPromptShown : summaryGuestPromptShown // ignore: cast_nullable_to_non_nullable
 as bool,homeEquipment: freezed == homeEquipment ? _self.homeEquipment : homeEquipment // ignore: cast_nullable_to_non_nullable
-as List<Equipment>?,
+as List<Equipment>?,weeklyGoal: null == weeklyGoal ? _self.weeklyGoal : weeklyGoal // ignore: cast_nullable_to_non_nullable
+as int,
   ));
 }
 
@@ -175,10 +178,10 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( WeightUnit weightUnit,  AppThemeMode themeMode,  String? languageCode,  bool analyticsConsent,  bool crashReportsConsent,  int restSeconds,  bool restAlertsAsked,  bool summaryGuestPromptShown,  List<Equipment>? homeEquipment)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( WeightUnit weightUnit,  AppThemeMode themeMode,  String? languageCode,  bool analyticsConsent,  bool crashReportsConsent,  int restSeconds,  bool restAlertsAsked,  bool summaryGuestPromptShown,  List<Equipment>? homeEquipment,  int weeklyGoal)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _AppSettings() when $default != null:
-return $default(_that.weightUnit,_that.themeMode,_that.languageCode,_that.analyticsConsent,_that.crashReportsConsent,_that.restSeconds,_that.restAlertsAsked,_that.summaryGuestPromptShown,_that.homeEquipment);case _:
+return $default(_that.weightUnit,_that.themeMode,_that.languageCode,_that.analyticsConsent,_that.crashReportsConsent,_that.restSeconds,_that.restAlertsAsked,_that.summaryGuestPromptShown,_that.homeEquipment,_that.weeklyGoal);case _:
   return orElse();
 
 }
@@ -196,10 +199,10 @@ return $default(_that.weightUnit,_that.themeMode,_that.languageCode,_that.analyt
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( WeightUnit weightUnit,  AppThemeMode themeMode,  String? languageCode,  bool analyticsConsent,  bool crashReportsConsent,  int restSeconds,  bool restAlertsAsked,  bool summaryGuestPromptShown,  List<Equipment>? homeEquipment)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( WeightUnit weightUnit,  AppThemeMode themeMode,  String? languageCode,  bool analyticsConsent,  bool crashReportsConsent,  int restSeconds,  bool restAlertsAsked,  bool summaryGuestPromptShown,  List<Equipment>? homeEquipment,  int weeklyGoal)  $default,) {final _that = this;
 switch (_that) {
 case _AppSettings():
-return $default(_that.weightUnit,_that.themeMode,_that.languageCode,_that.analyticsConsent,_that.crashReportsConsent,_that.restSeconds,_that.restAlertsAsked,_that.summaryGuestPromptShown,_that.homeEquipment);case _:
+return $default(_that.weightUnit,_that.themeMode,_that.languageCode,_that.analyticsConsent,_that.crashReportsConsent,_that.restSeconds,_that.restAlertsAsked,_that.summaryGuestPromptShown,_that.homeEquipment,_that.weeklyGoal);case _:
   throw StateError('Unexpected subclass');
 
 }
@@ -216,10 +219,10 @@ return $default(_that.weightUnit,_that.themeMode,_that.languageCode,_that.analyt
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( WeightUnit weightUnit,  AppThemeMode themeMode,  String? languageCode,  bool analyticsConsent,  bool crashReportsConsent,  int restSeconds,  bool restAlertsAsked,  bool summaryGuestPromptShown,  List<Equipment>? homeEquipment)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( WeightUnit weightUnit,  AppThemeMode themeMode,  String? languageCode,  bool analyticsConsent,  bool crashReportsConsent,  int restSeconds,  bool restAlertsAsked,  bool summaryGuestPromptShown,  List<Equipment>? homeEquipment,  int weeklyGoal)?  $default,) {final _that = this;
 switch (_that) {
 case _AppSettings() when $default != null:
-return $default(_that.weightUnit,_that.themeMode,_that.languageCode,_that.analyticsConsent,_that.crashReportsConsent,_that.restSeconds,_that.restAlertsAsked,_that.summaryGuestPromptShown,_that.homeEquipment);case _:
+return $default(_that.weightUnit,_that.themeMode,_that.languageCode,_that.analyticsConsent,_that.crashReportsConsent,_that.restSeconds,_that.restAlertsAsked,_that.summaryGuestPromptShown,_that.homeEquipment,_that.weeklyGoal);case _:
   return null;
 
 }
@@ -231,7 +234,7 @@ return $default(_that.weightUnit,_that.themeMode,_that.languageCode,_that.analyt
 @JsonSerializable()
 
 class _AppSettings implements AppSettings {
-  const _AppSettings({this.weightUnit = WeightUnit.kg, this.themeMode = AppThemeMode.dark, this.languageCode, this.analyticsConsent = false, this.crashReportsConsent = false, this.restSeconds = 90, this.restAlertsAsked = false, this.summaryGuestPromptShown = false,  List<Equipment>? homeEquipment}): _homeEquipment = homeEquipment;
+  const _AppSettings({this.weightUnit = WeightUnit.kg, this.themeMode = AppThemeMode.dark, this.languageCode, this.analyticsConsent = false, this.crashReportsConsent = false, this.restSeconds = 90, this.restAlertsAsked = false, this.summaryGuestPromptShown = false,  List<Equipment>? homeEquipment, this.weeklyGoal = 3}): _homeEquipment = homeEquipment;
   factory _AppSettings.fromJson(Map<String, dynamic> json) => _$AppSettingsFromJson(json);
 
 @override@JsonKey() final  WeightUnit weightUnit;
@@ -261,6 +264,9 @@ class _AppSettings implements AppSettings {
   return EqualUnmodifiableListView(value);
 }
 
+/// Training days per week the user aims for (1 to 7; product owner's
+/// default). Feeds the Home goal and the weekly streak.
+@override@JsonKey() final  int weeklyGoal;
 
 /// Create a copy of AppSettings
 /// with the given fields replaced by the non-null parameter values.
@@ -275,18 +281,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-    return identical(this, other) || (other.runtimeType == runtimeType&&other is _AppSettings&&(identical(other.weightUnit, weightUnit) || other.weightUnit == weightUnit)&&(identical(other.themeMode, themeMode) || other.themeMode == themeMode)&&(identical(other.languageCode, languageCode) || other.languageCode == languageCode)&&(identical(other.analyticsConsent, analyticsConsent) || other.analyticsConsent == analyticsConsent)&&(identical(other.crashReportsConsent, crashReportsConsent) || other.crashReportsConsent == crashReportsConsent)&&(identical(other.restSeconds, restSeconds) || other.restSeconds == restSeconds)&&(identical(other.restAlertsAsked, restAlertsAsked) || other.restAlertsAsked == restAlertsAsked)&&(identical(other.summaryGuestPromptShown, summaryGuestPromptShown) || other.summaryGuestPromptShown == summaryGuestPromptShown)&&const DeepCollectionEquality().equals(other.homeEquipment, _homeEquipment));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _AppSettings&&(identical(other.weightUnit, weightUnit) || other.weightUnit == weightUnit)&&(identical(other.themeMode, themeMode) || other.themeMode == themeMode)&&(identical(other.languageCode, languageCode) || other.languageCode == languageCode)&&(identical(other.analyticsConsent, analyticsConsent) || other.analyticsConsent == analyticsConsent)&&(identical(other.crashReportsConsent, crashReportsConsent) || other.crashReportsConsent == crashReportsConsent)&&(identical(other.restSeconds, restSeconds) || other.restSeconds == restSeconds)&&(identical(other.restAlertsAsked, restAlertsAsked) || other.restAlertsAsked == restAlertsAsked)&&(identical(other.summaryGuestPromptShown, summaryGuestPromptShown) || other.summaryGuestPromptShown == summaryGuestPromptShown)&&const DeepCollectionEquality().equals(other.homeEquipment, _homeEquipment)&&(identical(other.weeklyGoal, weeklyGoal) || other.weeklyGoal == weeklyGoal));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
 int get hashCode {
-    return Object.hash(runtimeType,weightUnit,themeMode,languageCode,analyticsConsent,crashReportsConsent,restSeconds,restAlertsAsked,summaryGuestPromptShown,const DeepCollectionEquality().hash(_homeEquipment));
+    return Object.hash(runtimeType,weightUnit,themeMode,languageCode,analyticsConsent,crashReportsConsent,restSeconds,restAlertsAsked,summaryGuestPromptShown,const DeepCollectionEquality().hash(_homeEquipment),weeklyGoal);
 }
 
 @override
 String toString() {
-    return 'AppSettings(weightUnit: $weightUnit, themeMode: $themeMode, languageCode: $languageCode, analyticsConsent: $analyticsConsent, crashReportsConsent: $crashReportsConsent, restSeconds: $restSeconds, restAlertsAsked: $restAlertsAsked, summaryGuestPromptShown: $summaryGuestPromptShown, homeEquipment: $homeEquipment)';
+    return 'AppSettings(weightUnit: $weightUnit, themeMode: $themeMode, languageCode: $languageCode, analyticsConsent: $analyticsConsent, crashReportsConsent: $crashReportsConsent, restSeconds: $restSeconds, restAlertsAsked: $restAlertsAsked, summaryGuestPromptShown: $summaryGuestPromptShown, homeEquipment: $homeEquipment, weeklyGoal: $weeklyGoal)';
 }
 
 
@@ -297,7 +303,7 @@ abstract mixin class _$AppSettingsCopyWith<$Res> implements $AppSettingsCopyWith
   factory _$AppSettingsCopyWith(_AppSettings value, $Res Function(_AppSettings) _then) = __$AppSettingsCopyWithImpl;
 @override @useResult
 $Res call({
- WeightUnit weightUnit, AppThemeMode themeMode, String? languageCode, bool analyticsConsent, bool crashReportsConsent, int restSeconds, bool restAlertsAsked, bool summaryGuestPromptShown, List<Equipment>? homeEquipment
+ WeightUnit weightUnit, AppThemeMode themeMode, String? languageCode, bool analyticsConsent, bool crashReportsConsent, int restSeconds, bool restAlertsAsked, bool summaryGuestPromptShown, List<Equipment>? homeEquipment, int weeklyGoal
 });
 
 
@@ -314,7 +320,7 @@ class __$AppSettingsCopyWithImpl<$Res>
 
 /// Create a copy of AppSettings
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? weightUnit = null,Object? themeMode = null,Object? languageCode = freezed,Object? analyticsConsent = null,Object? crashReportsConsent = null,Object? restSeconds = null,Object? restAlertsAsked = null,Object? summaryGuestPromptShown = null,Object? homeEquipment = freezed,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? weightUnit = null,Object? themeMode = null,Object? languageCode = freezed,Object? analyticsConsent = null,Object? crashReportsConsent = null,Object? restSeconds = null,Object? restAlertsAsked = null,Object? summaryGuestPromptShown = null,Object? homeEquipment = freezed,Object? weeklyGoal = null,}) {
   return _then(_AppSettings(
 weightUnit: null == weightUnit ? _self.weightUnit : weightUnit // ignore: cast_nullable_to_non_nullable
 as WeightUnit,themeMode: null == themeMode ? _self.themeMode : themeMode // ignore: cast_nullable_to_non_nullable
@@ -325,7 +331,8 @@ as bool,restSeconds: null == restSeconds ? _self.restSeconds : restSeconds // ig
 as int,restAlertsAsked: null == restAlertsAsked ? _self.restAlertsAsked : restAlertsAsked // ignore: cast_nullable_to_non_nullable
 as bool,summaryGuestPromptShown: null == summaryGuestPromptShown ? _self.summaryGuestPromptShown : summaryGuestPromptShown // ignore: cast_nullable_to_non_nullable
 as bool,homeEquipment: freezed == homeEquipment ? _self._homeEquipment : homeEquipment // ignore: cast_nullable_to_non_nullable
-as List<Equipment>?,
+as List<Equipment>?,weeklyGoal: null == weeklyGoal ? _self.weeklyGoal : weeklyGoal // ignore: cast_nullable_to_non_nullable
+as int,
   ));
 }
 

@@ -8,6 +8,7 @@ import 'package:primallift/core/time/clock_provider.dart';
 import 'package:primallift/data/database/database_provider.dart';
 import 'package:primallift/features/auth/presentation/auth_providers.dart';
 import 'package:primallift/features/explore/presentation/program_providers.dart';
+import 'package:primallift/features/notifications/presentation/reminder_providers.dart';
 import 'package:primallift/features/profile/presentation/account_providers.dart';
 import 'package:primallift/features/profile/presentation/profile_providers.dart';
 import 'package:primallift/features/settings/presentation/settings_providers.dart';
@@ -55,10 +56,13 @@ final Override accountActionsLink = accountActionsProvider.overrideWith((ref) {
       final telemetry = ref.read(telemetryGatewayProvider);
       await telemetry.setAnalyticsEnabled(enabled: false);
       await telemetry.setCrashReportsEnabled(enabled: false);
+      // Their settings are erased with the preferences; so are they.
+      await ref.read(reminderSchedulerProvider).cancelAll();
       ref
         ..invalidate(settingsProvider)
         ..invalidate(profileProvider)
-        ..invalidate(activeProgramProvider);
+        ..invalidate(activeProgramProvider)
+        ..invalidate(reminderSettingsProvider);
     },
   );
 });

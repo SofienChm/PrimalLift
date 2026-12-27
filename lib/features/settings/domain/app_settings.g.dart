@@ -22,6 +22,7 @@ _AppSettings _$AppSettingsFromJson(Map<String, dynamic> json) => _AppSettings(
   homeEquipment: (json['homeEquipment'] as List<dynamic>?)
       ?.map((e) => $enumDecode(_$EquipmentEnumMap, e))
       .toList(),
+  weeklyGoal: (json['weeklyGoal'] as num?)?.toInt() ?? 3,
 );
 
 Map<String, dynamic> _$AppSettingsToJson(_AppSettings instance) =>
@@ -37,6 +38,7 @@ Map<String, dynamic> _$AppSettingsToJson(_AppSettings instance) =>
       'homeEquipment': instance.homeEquipment
           ?.map((e) => _$EquipmentEnumMap[e]!)
           .toList(),
+      'weeklyGoal': instance.weeklyGoal,
     };
 
 const _$WeightUnitEnumMap = {WeightUnit.kg: 'kg', WeightUnit.lb: 'lb'};

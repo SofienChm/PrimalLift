@@ -313,5 +313,22 @@
   "targetHold": "Maintien (secondes)",
   "targetDone": "OK",
   "targetDecrease": "Diminuer : {label}",
-  "targetIncrease": "Augmenter : {label}"
+  "targetIncrease": "Augmenter : {label}",
+  "homeGoalRemaining": "{count, plural, =1{Encore 1 jour pour atteindre votre objectif} other{Encore {count} jours pour atteindre votre objectif}}",
+  "homeGoalMet": "Objectif de la semaine atteint !",
+  "homeStreak": "{count, plural, =1{1 semaine d'affilée} other{{count} semaines d'affilée}}",
+  "sectionTraining": "Entraînement",
+  "weeklyGoalTitle": "Objectif hebdomadaire",
+  "weeklyGoalValue": "{count, plural, =1{1 jour par semaine} other{{count} jours par semaine}}",
+  "remindersTitle": "Rappels d'entraînement",
+  "remindersOff": "Désactivés",
+  "remindersSummary": "{days} · {time}",
+  "remindersIntro": "Recevez une notification les jours où vous prévoyez de vous entraîner. Les rappels restent sur ce téléphone.",
+  "remindersSwitch": "Me rappeler de m'entraîner",
+  "remindersDays": "Jours",
+  "remindersTime": "Heure",
+  "remindersNoDays": "Choisissez au moins un jour.",
+  "remindersPermissionDenied": "Les notifications sont bloquées pour PrimalLift. Autorisez-les dans les réglages du téléphone pour recevoir les rappels.",
+  "reminderNotificationTitle": "C'est l'heure de s'entraîner",
+  "reminderNotificationBody": "Votre séance vous attend."
 }

@@ -57,6 +57,10 @@ class SettingsNotifier extends Notifier<AppSettings> {
   Future<void> setRestSeconds(int seconds) =>
       _update(state.copyWith(restSeconds: seconds));
 
+  /// Clamped to 1–7 training days per week.
+  Future<void> setWeeklyGoal(int days) =>
+      _update(state.copyWith(weeklyGoal: days.clamp(1, 7)));
+
   Future<void> markRestAlertsAsked() =>
       _update(state.copyWith(restAlertsAsked: true));
 

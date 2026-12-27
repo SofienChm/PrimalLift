@@ -1978,6 +1978,108 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Increase {label}'**
   String targetIncrease(String label);
+
+  /// No description provided for @homeGoalRemaining.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 more day to reach your goal} other{{count} more days to reach your goal}}'**
+  String homeGoalRemaining(int count);
+
+  /// No description provided for @homeGoalMet.
+  ///
+  /// In en, this message translates to:
+  /// **'Weekly goal reached!'**
+  String get homeGoalMet;
+
+  /// No description provided for @homeStreak.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1-week streak} other{{count}-week streak}}'**
+  String homeStreak(int count);
+
+  /// No description provided for @sectionTraining.
+  ///
+  /// In en, this message translates to:
+  /// **'Training'**
+  String get sectionTraining;
+
+  /// No description provided for @weeklyGoalTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Weekly goal'**
+  String get weeklyGoalTitle;
+
+  /// No description provided for @weeklyGoalValue.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 day a week} other{{count} days a week}}'**
+  String weeklyGoalValue(int count);
+
+  /// No description provided for @remindersTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Workout reminders'**
+  String get remindersTitle;
+
+  /// No description provided for @remindersOff.
+  ///
+  /// In en, this message translates to:
+  /// **'Off'**
+  String get remindersOff;
+
+  /// No description provided for @remindersSummary.
+  ///
+  /// In en, this message translates to:
+  /// **'{days} · {time}'**
+  String remindersSummary(String days, String time);
+
+  /// No description provided for @remindersIntro.
+  ///
+  /// In en, this message translates to:
+  /// **'Get a notification on the days you plan to train. Reminders stay on this phone.'**
+  String get remindersIntro;
+
+  /// No description provided for @remindersSwitch.
+  ///
+  /// In en, this message translates to:
+  /// **'Remind me to train'**
+  String get remindersSwitch;
+
+  /// No description provided for @remindersDays.
+  ///
+  /// In en, this message translates to:
+  /// **'Days'**
+  String get remindersDays;
+
+  /// No description provided for @remindersTime.
+  ///
+  /// In en, this message translates to:
+  /// **'Time'**
+  String get remindersTime;
+
+  /// No description provided for @remindersNoDays.
+  ///
+  /// In en, this message translates to:
+  /// **'Pick at least one day.'**
+  String get remindersNoDays;
+
+  /// No description provided for @remindersPermissionDenied.
+  ///
+  /// In en, this message translates to:
+  /// **'Notifications are blocked for PrimalLift. Allow them in your phone settings to get reminders.'**
+  String get remindersPermissionDenied;
+
+  /// No description provided for @reminderNotificationTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Time to train'**
+  String get reminderNotificationTitle;
+
+  /// No description provided for @reminderNotificationBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Your workout is waiting for you.'**
+  String get reminderNotificationBody;
 }
 
 class _AppLocalizationsDelegate

@@ -16,6 +16,7 @@ class SettingsSyncedDoc implements SyncedDoc {
     'languageCode',
     'restSeconds',
     'homeEquipment',
+    'weeklyGoal',
   ];
 
   @override
@@ -47,6 +48,7 @@ class SettingsSyncedDoc implements SyncedDoc {
         languageCode: remote.languageCode,
         restSeconds: remote.restSeconds,
         homeEquipment: remote.homeEquipment,
+        weeklyGoal: remote.weeklyGoal,
       ),
     );
   }

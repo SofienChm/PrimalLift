@@ -113,11 +113,24 @@ void main() {
       user: const AuthUser(uid: 'u', isAnonymous: false, email: 'a@b.com'),
     );
 
+    // Below the Training card: bring it on screen first.
+    await tester.ensureVisible(find.text('System default'));
+    await tester.pumpAndSettle();
     await tester.tap(find.text('System default'));
     await tester.pumpAndSettle();
     await tester.tap(find.text('Français').last);
     await tester.pumpAndSettle();
 
+    await tester.scrollUntilVisible(
+      find.text('Modifier le profil'),
+      -300,
+      scrollable: find
+          .ancestor(
+            of: find.text('Langue'),
+            matching: find.byType(Scrollable),
+          )
+          .first,
+    );
     expect(find.text('Modifier le profil'), findsOneWidget);
     expect(find.text('Accueil'), findsOneWidget);
   });

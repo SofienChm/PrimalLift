@@ -59,7 +59,7 @@ service cloud.firestore {
         ? ['displayName', 'gender', 'birthDate', 'heightCm', 'weightKg', 'goal']
         : kind == 'settings'
           ? ['weightUnit', 'themeMode', 'languageCode', 'restSeconds',
-             'homeEquipment']
+             'homeEquipment', 'weeklyGoal']
           : ['programId', 'startedOn'];
     }
 

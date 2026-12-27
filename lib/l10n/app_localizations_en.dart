@@ -1098,4 +1098,83 @@ class AppLocalizationsEn extends AppLocalizations {
   String targetIncrease(String label) {
     return 'Increase $label';
   }
+
+  @override
+  String homeGoalRemaining(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count more days to reach your goal',
+      one: '1 more day to reach your goal',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get homeGoalMet => 'Weekly goal reached!';
+
+  @override
+  String homeStreak(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count-week streak',
+      one: '1-week streak',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get sectionTraining => 'Training';
+
+  @override
+  String get weeklyGoalTitle => 'Weekly goal';
+
+  @override
+  String weeklyGoalValue(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count days a week',
+      one: '1 day a week',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get remindersTitle => 'Workout reminders';
+
+  @override
+  String get remindersOff => 'Off';
+
+  @override
+  String remindersSummary(String days, String time) {
+    return '$days · $time';
+  }
+
+  @override
+  String get remindersIntro =>
+      'Get a notification on the days you plan to train. Reminders stay on this phone.';
+
+  @override
+  String get remindersSwitch => 'Remind me to train';
+
+  @override
+  String get remindersDays => 'Days';
+
+  @override
+  String get remindersTime => 'Time';
+
+  @override
+  String get remindersNoDays => 'Pick at least one day.';
+
+  @override
+  String get remindersPermissionDenied =>
+      'Notifications are blocked for PrimalLift. Allow them in your phone settings to get reminders.';
+
+  @override
+  String get reminderNotificationTitle => 'Time to train';
+
+  @override
+  String get reminderNotificationBody => 'Your workout is waiting for you.';
 }

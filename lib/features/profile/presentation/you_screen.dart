@@ -16,6 +16,7 @@ import 'package:primallift/features/profile/presentation/widgets/profile_header.
 import 'package:primallift/features/profile/presentation/widgets/rest_time_sheet.dart';
 import 'package:primallift/features/profile/presentation/widgets/settings_card.dart';
 import 'package:primallift/features/profile/presentation/widgets/stat_tile.dart';
+import 'package:primallift/features/profile/presentation/widgets/training_card.dart';
 import 'package:primallift/features/settings/domain/app_settings.dart';
 import 'package:primallift/features/settings/presentation/settings_providers.dart';
 import 'package:primallift/features/workouts/domain/rest_timer.dart';
@@ -104,6 +105,8 @@ class YouScreen extends ConsumerWidget {
                 ),
               ],
             ),
+            const SizedBox(height: AppSpacing.xl),
+            const TrainingCard(),
             const SizedBox(height: AppSpacing.xl),
             SettingsCard(
               title: l10n.sectionPreferences,
