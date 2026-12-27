@@ -49,6 +49,20 @@ class FakeWorkoutRepository implements WorkoutRepository {
   }
 
   @override
+  Stream<Set<DateTime>> watchTrainingDays(String userId) async* {
+    Set<DateTime> current() => {
+      for (final entry in _sessions.entries)
+        if (entry.key.startsWith('$userId|'))
+          for (final set in entry.value)
+            DateTime(set.day.year, set.day.month, set.day.day),
+    };
+    yield current();
+    await for (final _ in _changes.stream) {
+      yield current();
+    }
+  }
+
+  @override
   Stream<List<WorkoutSet>> watchExercisesUpTo(
     String userId,
     Set<String> exerciseIds,

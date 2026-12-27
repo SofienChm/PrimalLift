@@ -620,5 +620,53 @@
         "type": "String"
       }
     }
-  }
+  },
+  "homeGoalRemaining": "{count, plural, =1{1 more day to reach your goal} other{{count} more days to reach your goal}}",
+  "@homeGoalRemaining": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeGoalMet": "Weekly goal reached!",
+  "homeStreak": "{count, plural, =1{1-week streak} other{{count}-week streak}}",
+  "@homeStreak": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "sectionTraining": "Training",
+  "weeklyGoalTitle": "Weekly goal",
+  "weeklyGoalValue": "{count, plural, =1{1 day a week} other{{count} days a week}}",
+  "@weeklyGoalValue": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "remindersTitle": "Workout reminders",
+  "remindersOff": "Off",
+  "remindersSummary": "{days} · {time}",
+  "@remindersSummary": {
+    "placeholders": {
+      "days": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "remindersIntro": "Get a notification on the days you plan to train. Reminders stay on this phone.",
+  "remindersSwitch": "Remind me to train",
+  "remindersDays": "Days",
+  "remindersTime": "Time",
+  "remindersNoDays": "Pick at least one day.",
+  "remindersPermissionDenied": "Notifications are blocked for PrimalLift. Allow them in your phone settings to get reminders.",
+  "reminderNotificationTitle": "Time to train",
+  "reminderNotificationBody": "Your workout is waiting for you."
 }

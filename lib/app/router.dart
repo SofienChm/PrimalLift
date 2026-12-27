@@ -10,6 +10,8 @@ import 'package:primallift/features/home/presentation/home_screen.dart';
 import 'package:primallift/features/home_workout/presentation/home_equipment_screen.dart';
 import 'package:primallift/features/home_workout/presentation/home_workout_screen.dart';
 import 'package:primallift/features/library/presentation/library_screen.dart';
+import 'package:primallift/features/notifications/presentation/reminder_host.dart';
+import 'package:primallift/features/notifications/presentation/reminders_screen.dart';
 import 'package:primallift/features/onboarding/presentation/loading_screen.dart';
 import 'package:primallift/features/onboarding/presentation/welcome_screen.dart';
 import 'package:primallift/features/profile/presentation/edit_profile_screen.dart';
@@ -62,6 +64,9 @@ abstract final class AppRoutes {
   /// `/routine-edit`: creates a routine, prefilled with a `RoutineDraft`
   /// passed as `extra` when there is one (e.g. a copied program day).
   static const String routineNew = '/routine-edit';
+
+  /// `/reminders`: workout reminder days and time.
+  static const String reminders = '/reminders';
 
   /// `/home-workout`: exercises doable with the equipment owned at home.
   static const String homeWorkout = '/home-workout';
@@ -204,6 +209,10 @@ final routerProvider = Provider<GoRouter>((ref) {
         ),
       ),
       GoRoute(
+        path: AppRoutes.reminders,
+        builder: (context, state) => const RemindersScreen(),
+      ),
+      GoRoute(
         path: AppRoutes.homeWorkout,
         builder: (context, state) => const HomeWorkoutScreen(),
       ),
@@ -212,7 +221,9 @@ final routerProvider = Provider<GoRouter>((ref) {
         builder: (context, state) => const HomeEquipmentScreen(),
       ),
       StatefulShellRoute.indexedStack(
-        builder: (context, state, shell) => MainShell(navigationShell: shell),
+        // Reminders are kept scheduled while the app is in use.
+        builder: (context, state, shell) =>
+            ReminderHost(child: MainShell(navigationShell: shell)),
         branches: [
           _branch(AppRoutes.home, (_) => const HomeScreen()),
           _branch(AppRoutes.explore, (_) => const ExploreScreen()),

@@ -136,6 +136,7 @@ void main() {
           weightUnit: WeightUnit.lb,
           restSeconds: 120,
           homeEquipment: [Equipment.dumbbells],
+          weeklyGoal: 5,
         ),
       );
       await first.programs.save(
@@ -160,6 +161,7 @@ void main() {
       expect(settings.weightUnit, WeightUnit.lb);
       expect(settings.restSeconds, 120);
       expect(settings.homeEquipment, [Equipment.dumbbells]);
+      expect(settings.weeklyGoal, 5);
       expect(
         settings.crashReportsConsent,
         isTrue,

@@ -87,6 +87,25 @@ void main() {
     );
   });
 
+  test('watchTrainingDays lists each day with live sets once', () async {
+    await repo.saveSession('u1', 'bench-press', monday, [
+      (weightKg: 60, reps: 8),
+      (weightKg: 60, reps: 8),
+    ]);
+    await repo.saveSession('u1', 'squat', monday, [(weightKg: 80, reps: 5)]);
+    await repo.saveSession('u1', 'squat', wednesday, [(weightKg: 80, reps: 5)]);
+    await repo.saveSession('u2', 'squat', DateTime(2026, 12, 8), [
+      (weightKg: 80, reps: 5),
+    ]);
+    // A day whose only session was deleted does not count.
+    await repo.saveSession('u1', 'row', DateTime(2026, 12, 10), [
+      (weightKg: 40, reps: 10),
+    ]);
+    await repo.saveSession('u1', 'row', DateTime(2026, 12, 10), []);
+
+    expect(await repo.watchTrainingDays('u1').first, {monday, wednesday});
+  });
+
   test('watchRange returns live sets of the days in range only', () async {
     await repo.saveSession('u1', 'bench-press', monday, [
       (weightKg: 60, reps: 8),

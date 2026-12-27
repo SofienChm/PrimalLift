@@ -80,6 +80,7 @@ class HomeScreen extends ConsumerWidget {
               week: week,
               today: today,
               summary: summarize(sets),
+              goal: ref.watch(goalProgressProvider),
               unit: unit,
               program: program,
             ),

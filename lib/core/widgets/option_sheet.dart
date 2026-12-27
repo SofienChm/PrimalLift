@@ -41,18 +41,28 @@ Future<({T value})?> showOptionSheet<T>(
                 ),
               ),
               const SizedBox(height: AppSpacing.sm),
-              for (final option in options)
-                ListTile(
-                  contentPadding: EdgeInsets.zero,
-                  title: Text(option.label),
-                  trailing: option.value == selected
-                      ? Icon(
-                          Icons.check_rounded,
-                          color: theme.colorScheme.primary,
-                        )
-                      : null,
-                  onTap: () => Navigator.of(context).pop((value: option.value)),
+              // Scrolls when the options are taller than the sheet.
+              Flexible(
+                child: SingleChildScrollView(
+                  child: Column(
+                    children: [
+                      for (final option in options)
+                        ListTile(
+                          contentPadding: EdgeInsets.zero,
+                          title: Text(option.label),
+                          trailing: option.value == selected
+                              ? Icon(
+                                  Icons.check_rounded,
+                                  color: theme.colorScheme.primary,
+                                )
+                              : null,
+                          onTap: () =>
+                              Navigator.of(context).pop((value: option.value)),
+                        ),
+                    ],
+                  ),
                 ),
+              ),
             ],
           ),
         ),

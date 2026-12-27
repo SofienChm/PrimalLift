@@ -1,18 +1,22 @@
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
+import 'package:primallift/core/theme/app_colors.dart';
 import 'package:primallift/core/theme/app_spacing.dart';
 import 'package:primallift/core/units/weight_unit.dart';
 import 'package:primallift/features/explore/domain/program.dart';
 import 'package:primallift/features/workouts/domain/week.dart';
 import 'package:primallift/features/workouts/domain/week_summary.dart';
+import 'package:primallift/features/workouts/domain/weekly_goal.dart';
 import 'package:primallift/l10n/app_localizations.dart';
 
-/// The current week: a cell per day (done / planned / today) and totals.
+/// The current week: weekly goal and streak, a cell per day (done /
+/// planned / today) and totals.
 class WeekCard extends StatelessWidget {
   const WeekCard({
     required this.week,
     required this.today,
     required this.summary,
+    required this.goal,
     required this.unit,
     this.program,
     super.key,
@@ -22,6 +26,7 @@ class WeekCard extends StatelessWidget {
   final List<DateTime> week;
   final DateTime today;
   final TrainingSummary summary;
+  final GoalProgress goal;
   final WeightUnit unit;
   final Program? program;
 
@@ -31,7 +36,6 @@ class WeekCard extends StatelessWidget {
     final l10n = AppLocalizations.of(context);
     final locale = Localizations.localeOf(context).toLanguageTag();
     final program = this.program;
-    final workouts = summary.trainedDays.length;
     final volume = NumberFormat.decimalPattern(
       locale,
     ).format(unit.fromKg(summary.volumeKg).round());
@@ -45,12 +49,21 @@ class WeekCard extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Text(
-              l10n.homeWeekTitle,
-              style: theme.textTheme.titleMedium?.copyWith(
-                fontWeight: FontWeight.w800,
-              ),
+            Row(
+              children: [
+                Expanded(
+                  child: Text(
+                    l10n.homeWeekTitle,
+                    style: theme.textTheme.titleMedium?.copyWith(
+                      fontWeight: FontWeight.w800,
+                    ),
+                  ),
+                ),
+                if (goal.streakWeeks > 0) _StreakChip(weeks: goal.streakWeeks),
+              ],
             ),
+            const SizedBox(height: AppSpacing.xs),
+            _GoalLine(goal: goal),
             const SizedBox(height: AppSpacing.lg),
             Row(
               children: [
@@ -71,9 +84,7 @@ class WeekCard extends StatelessWidget {
               children: [
                 _Stat(
                   label: l10n.homeStatWorkouts,
-                  value: program == null
-                      ? '$workouts'
-                      : '$workouts / ${program.daysPerWeek}',
+                  value: '${goal.daysThisWeek} / ${goal.goal}',
                 ),
                 _Stat(label: l10n.homeStatSets, value: '${summary.setCount}'),
                 _Stat(
@@ -84,6 +95,81 @@ class WeekCard extends StatelessWidget {
             ),
           ],
         ),
+      ),
+    );
+  }
+}
+
+/// "2 more days to reach your goal", or a check once it is reached.
+class _GoalLine extends StatelessWidget {
+  const _GoalLine({required this.goal});
+
+  final GoalProgress goal;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final l10n = AppLocalizations.of(context);
+    if (!goal.met) {
+      return Text(
+        l10n.homeGoalRemaining(goal.remaining),
+        style: theme.textTheme.bodyMedium?.copyWith(
+          color: theme.colorScheme.onSurfaceVariant,
+        ),
+      );
+    }
+    const color = AppColors.success;
+    return Row(
+      children: [
+        const Icon(Icons.check_circle_rounded, size: 18, color: color),
+        const SizedBox(width: AppSpacing.xs),
+        Text(
+          l10n.homeGoalMet,
+          style: theme.textTheme.bodyMedium?.copyWith(
+            color: color,
+            fontWeight: FontWeight.w700,
+          ),
+        ),
+      ],
+    );
+  }
+}
+
+class _StreakChip extends StatelessWidget {
+  const _StreakChip({required this.weeks});
+
+  final int weeks;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final scheme = theme.colorScheme;
+    return Container(
+      padding: const EdgeInsets.symmetric(
+        horizontal: AppSpacing.md,
+        vertical: AppSpacing.xs,
+      ),
+      decoration: BoxDecoration(
+        color: scheme.primary.withValues(alpha: 0.15),
+        borderRadius: BorderRadius.circular(AppSpacing.radiusPill),
+      ),
+      child: Row(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          Icon(
+            Icons.local_fire_department_rounded,
+            size: 16,
+            color: scheme.primary,
+          ),
+          const SizedBox(width: AppSpacing.xs),
+          Text(
+            AppLocalizations.of(context).homeStreak(weeks),
+            style: theme.textTheme.labelMedium?.copyWith(
+              color: scheme.primary,
+              fontWeight: FontWeight.w800,
+            ),
+          ),
+        ],
       ),
     );
   }

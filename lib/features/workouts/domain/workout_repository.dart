@@ -23,6 +23,10 @@ abstract interface class WorkoutRepository {
     DateTime day,
   );
 
+  /// Days (local midnight) with at least one live set, live-updated. Feeds
+  /// the weekly goal and the streak.
+  Stream<Set<DateTime>> watchTrainingDays(String userId);
+
   /// The sets of [exerciseId] on [day], in order.
   Future<List<WorkoutSet>> exerciseDay(
     String userId,

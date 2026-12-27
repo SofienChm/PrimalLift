@@ -138,6 +138,38 @@ void main() {
     expect(find.bySemanticsLabel('Sun: nothing'), findsOneWidget);
   });
 
+  testWidgets('shows what is left of the weekly goal', (tester) async {
+    await _pump(tester);
+
+    expect(find.text('3 more days to reach your goal'), findsOneWidget);
+    expect(find.textContaining('streak'), findsNothing);
+  });
+
+  testWidgets('goal met: check and weekly streak', (tester) async {
+    final workouts = FakeWorkoutRepository();
+    // Goal of 1 day: met this week and the two weeks before; the week of
+    // 16 November was missed, so the 10th does not count.
+    for (final day in [
+      DateTime(2026, 11, 10),
+      DateTime(2026, 11, 24),
+      DateTime(2026, 11, 30),
+      DateTime(2026, 12, 2),
+      DateTime(2026, 12, 6),
+      DateTime(2026, 12, 8),
+    ]) {
+      await workouts.saveSession('u1', 'bench', day, [(weightKg: 60, reps: 8)]);
+    }
+    await _pump(
+      tester,
+      workouts: workouts,
+      prefsValues: const {'app_settings': '{"weeklyGoal":1}'},
+    );
+
+    expect(find.text('Weekly goal reached!'), findsOneWidget);
+    expect(find.text('3-week streak'), findsOneWidget);
+    expect(find.text('1 / 1'), findsOneWidget);
+  });
+
   testWidgets("saving the session's last exercise opens the day summary", (
     tester,
   ) async {

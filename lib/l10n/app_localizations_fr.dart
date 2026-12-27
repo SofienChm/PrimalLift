@@ -1110,4 +1110,83 @@ class AppLocalizationsFr extends AppLocalizations {
   String targetIncrease(String label) {
     return 'Augmenter : $label';
   }
+
+  @override
+  String homeGoalRemaining(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Encore $count jours pour atteindre votre objectif',
+      one: 'Encore 1 jour pour atteindre votre objectif',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get homeGoalMet => 'Objectif de la semaine atteint !';
+
+  @override
+  String homeStreak(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count semaines d\'affilée',
+      one: '1 semaine d\'affilée',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get sectionTraining => 'Entraînement';
+
+  @override
+  String get weeklyGoalTitle => 'Objectif hebdomadaire';
+
+  @override
+  String weeklyGoalValue(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count jours par semaine',
+      one: '1 jour par semaine',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get remindersTitle => 'Rappels d\'entraînement';
+
+  @override
+  String get remindersOff => 'Désactivés';
+
+  @override
+  String remindersSummary(String days, String time) {
+    return '$days · $time';
+  }
+
+  @override
+  String get remindersIntro =>
+      'Recevez une notification les jours où vous prévoyez de vous entraîner. Les rappels restent sur ce téléphone.';
+
+  @override
+  String get remindersSwitch => 'Me rappeler de m\'entraîner';
+
+  @override
+  String get remindersDays => 'Jours';
+
+  @override
+  String get remindersTime => 'Heure';
+
+  @override
+  String get remindersNoDays => 'Choisissez au moins un jour.';
+
+  @override
+  String get remindersPermissionDenied =>
+      'Les notifications sont bloquées pour PrimalLift. Autorisez-les dans les réglages du téléphone pour recevoir les rappels.';
+
+  @override
+  String get reminderNotificationTitle => 'C\'est l\'heure de s\'entraîner';
+
+  @override
+  String get reminderNotificationBody => 'Votre séance vous attend.';
 }
