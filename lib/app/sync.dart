@@ -6,7 +6,11 @@ import 'package:primallift/data/database/database_provider.dart';
 import 'package:primallift/data/sync/doc_sync.dart';
 import 'package:primallift/data/sync/doc_sync_marks.dart';
 import 'package:primallift/data/sync/firestore_doc_remote.dart';
+import 'package:primallift/data/sync/firestore_routine_remote.dart';
 import 'package:primallift/data/sync/firestore_workout_set_remote.dart';
+import 'package:primallift/data/sync/pending_counts.dart';
+import 'package:primallift/data/sync/routine_remote.dart';
+import 'package:primallift/data/sync/routine_sync.dart';
 import 'package:primallift/data/sync/sync_scheduler.dart';
 import 'package:primallift/data/sync/synced_doc.dart';
 import 'package:primallift/data/sync/workout_set_remote.dart';
@@ -41,6 +45,11 @@ final workoutSetRemoteProvider = Provider<WorkoutSetRemote>(
   (ref) => FirestoreWorkoutSetRemote(ref.watch(_firestoreProvider)),
 );
 
+/// Cloud copy of routines. Override with a fake in tests.
+final routineRemoteProvider = Provider<RoutineRemote>(
+  (ref) => FirestoreRoutineRemote(ref.watch(_firestoreProvider)),
+);
+
 /// Cloud copy of profile, settings and active program. Override in tests.
 final docRemoteProvider = Provider<DocRemote>(
   (ref) => FirestoreDocRemote(ref.watch(_firestoreProvider)),
@@ -60,9 +69,14 @@ final docSyncProvider = Provider<DocSync>((ref) {
 
 /// Keeps the signed-in user's data in sync while the app runs.
 final syncSchedulerProvider = Provider<SyncScheduler>((ref) {
+  final db = ref.watch(appDatabaseProvider);
   final sets = WorkoutSetSync(
-    db: ref.watch(appDatabaseProvider),
+    db: db,
     remote: ref.watch(workoutSetRemoteProvider),
+  );
+  final routines = RoutineSync(
+    db: db,
+    remote: ref.watch(routineRemoteProvider),
   );
   final docs = ref.watch(docSyncProvider);
   final scheduler = SyncScheduler(
@@ -79,8 +93,12 @@ final syncSchedulerProvider = Provider<SyncScheduler>((ref) {
         ref.invalidate(activeProgramProvider);
       }
       await sets.sync(uid);
+      await routines.sync(uid);
     },
-    pendingCount: sets.watchPendingCount,
+    pendingCount: (uid) => sumOfLatest([
+      sets.watchPendingCount(uid),
+      routines.watchPendingCount(uid),
+    ]),
     onError: (error, _) {
       // Error type only: messages may contain the user's document path.
       if (kDebugMode) debugPrint('Sync failed: ${error.runtimeType}');

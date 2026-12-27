@@ -41,6 +41,34 @@ class WorkoutSets extends Table {
   Set<Column<Object>> get primaryKey => {id};
 }
 
+/// A workout the user built: a name and an ordered list of exercises with
+/// their targets. Named `RoutineRow` so it does not clash with the domain type.
+@DataClassName('RoutineRow')
+@TableIndex(name: 'idx_routines_user', columns: {#userId})
+class Routines extends Table {
+  /// UUID v4, generated on the device.
+  TextColumn get id => text()();
+  TextColumn get userId => text()();
+  TextColumn get name => text()();
+
+  /// JSON list of `{exerciseId, sets, min, max, unit}`, in display order.
+  /// One column rather than a child table: a routine is always read and
+  /// written whole, and syncs as one cloud document.
+  TextColumn get exercises => text()();
+
+  DateTimeColumn get createdAt => dateTime()();
+  DateTimeColumn get updatedAt => dateTime()();
+
+  /// Soft delete, so deletions sync to other devices.
+  DateTimeColumn get deletedAt => dateTime().nullable()();
+
+  /// True while the latest local change has not reached the cloud yet.
+  BoolColumn get pendingSync => boolean().withDefault(const Constant(true))();
+
+  @override
+  Set<Column<Object>> get primaryKey => {id};
+}
+
 /// Where the sync engine stopped reading a cloud collection, per user. Kept in
 /// the same database as the rows so both are updated in one transaction.
 class SyncCursors extends Table {
@@ -57,13 +85,13 @@ class SyncCursors extends Table {
 }
 
 /// The on-device database: the source of truth for user data (offline-first).
-@DriftDatabase(tables: [WorkoutSets, SyncCursors])
+@DriftDatabase(tables: [WorkoutSets, SyncCursors, Routines])
 class AppDatabase extends _$AppDatabase {
   AppDatabase([QueryExecutor? executor])
     : super(executor ?? driftDatabase(name: 'primallift'));
 
   @override
-  int get schemaVersion => 2;
+  int get schemaVersion => 3;
 
   @override
   MigrationStrategy get migration => MigrationStrategy(
@@ -72,6 +100,10 @@ class AppDatabase extends _$AppDatabase {
         // Existing rows default to pending, so they are uploaded once.
         await m.addColumn(workoutSets, workoutSets.pendingSync);
         await m.createTable(syncCursors);
+      }
+      if (from < 3) {
+        await m.createTable(routines);
+        await m.createIndex(idxRoutinesUser);
       }
     },
   );

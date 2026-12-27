@@ -958,4 +958,156 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get exerciseLogThis => 'Enregistrer cet exercice';
+
+  @override
+  String get exploreIntro => 'Vos routines et des programmes prêts à suivre.';
+
+  @override
+  String get routinesTitle => 'Mes routines';
+
+  @override
+  String get routinesNew => 'Nouvelle';
+
+  @override
+  String get routinesEmptyTitle => 'Créez votre propre séance';
+
+  @override
+  String get routinesEmptyBody =>
+      'Choisissez vos exercices, réglez les séries et les répétitions, et utilisez-la à chaque entraînement.';
+
+  @override
+  String get routinesCreate => 'Créer une routine';
+
+  @override
+  String get routineNotFound => 'Cette routine n\'existe plus.';
+
+  @override
+  String get routineTapToLog =>
+      'Touchez un exercice pour noter les séries du jour.';
+
+  @override
+  String get routineEdit => 'Modifier';
+
+  @override
+  String get routineMore => 'Plus d\'options';
+
+  @override
+  String get routineDelete => 'Supprimer la routine';
+
+  @override
+  String get routineDeleteTitle => 'Supprimer cette routine ?';
+
+  @override
+  String get routineDeleteBody =>
+      'Seule la routine est supprimée. Vos séances enregistrées sont conservées.';
+
+  @override
+  String get routineDeleteConfirm => 'Supprimer';
+
+  @override
+  String get routineNewTitle => 'Nouvelle routine';
+
+  @override
+  String get routineEditTitle => 'Modifier la routine';
+
+  @override
+  String get routineNameLabel => 'Nom de la routine';
+
+  @override
+  String get routineNameHint => 'ex. : Pectoraux et dos';
+
+  @override
+  String get routineExercisesTitle => 'Exercices';
+
+  @override
+  String get routineAddExercises => 'Ajouter des exercices';
+
+  @override
+  String get routineNoExercises =>
+      'Aucun exercice pour l\'instant. Ajoutez-en pour créer votre routine.';
+
+  @override
+  String get routineEditHint =>
+      'Touchez un exercice pour changer son objectif. Faites glisser la poignée pour réordonner.';
+
+  @override
+  String get routineSave => 'Enregistrer';
+
+  @override
+  String get routineSaved => 'Routine enregistrée.';
+
+  @override
+  String get routineSaveError =>
+      'Impossible d\'enregistrer la routine. Réessayez.';
+
+  @override
+  String routineRemoveExercise(String name) {
+    return 'Retirer $name';
+  }
+
+  @override
+  String routineReorder(String name) {
+    return 'Faire glisser pour déplacer $name';
+  }
+
+  @override
+  String routineFull(int count) {
+    return 'Une routine contient au plus $count exercices.';
+  }
+
+  @override
+  String get routineDiscardBody =>
+      'Les modifications de cette routine ne sont pas encore enregistrées.';
+
+  @override
+  String get routineSaveAsRoutine => 'Enregistrer comme ma routine';
+
+  @override
+  String get pickerSearchHint => 'Rechercher un exercice';
+
+  @override
+  String pickerAdd(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Ajouter $count exercices',
+      one: 'Ajouter 1 exercice',
+      zero: 'Ajouter',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get pickerAlreadyAdded => 'Déjà dans la routine';
+
+  @override
+  String get targetSets => 'Séries';
+
+  @override
+  String get targetReps => 'Répétitions';
+
+  @override
+  String get targetSeconds => 'Secondes';
+
+  @override
+  String get targetMinReps => 'Rép. min';
+
+  @override
+  String get targetMaxReps => 'Rép. max';
+
+  @override
+  String get targetHold => 'Maintien (secondes)';
+
+  @override
+  String get targetDone => 'OK';
+
+  @override
+  String targetDecrease(String label) {
+    return 'Diminuer : $label';
+  }
+
+  @override
+  String targetIncrease(String label) {
+    return 'Augmenter : $label';
+  }
 }

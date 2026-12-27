@@ -34,6 +34,24 @@ service cloud.firestore {
         && d.serverUpdatedAt == request.time;
     }
 
+    // A routine the user built. Exercises are checked on the device; here
+    // only their shape and count (RoutineDraft.maxExercises).
+    function isValidRoutine(uid, routineId) {
+      let d = request.resource.data;
+      return d.keys().hasOnly(['id', 'userId', 'name', 'exercises',
+          'createdAt', 'updatedAt', 'deletedAt', 'serverUpdatedAt'])
+        && d.keys().hasAll(['id', 'userId', 'name', 'exercises',
+          'createdAt', 'updatedAt', 'deletedAt', 'serverUpdatedAt'])
+        && d.id == routineId
+        && d.userId == uid
+        && d.name is string && d.name.size() > 0 && d.name.size() <= 40
+        && d.exercises is list && d.exercises.size() <= 20
+        && d.createdAt is timestamp
+        && d.updatedAt is timestamp
+        && (d.deletedAt == null || d.deletedAt is timestamp)
+        && d.serverUpdatedAt == request.time;
+    }
+
     // Synced fields of each small document (see the app's SyncedDoc
     // adapters). Values are checked on the device; here only their names.
     function stateFields(kind) {
@@ -70,6 +88,14 @@ service cloud.firestore {
         && isValidWorkoutSet(uid, setId);
       // Deletions are soft (deletedAt) so they reach other devices. Account
       // deletion will use the Admin SDK, which bypasses these rules.
+      allow delete: if false;
+    }
+
+    match /users/{uid}/routines/{routineId} {
+      allow read: if isAccountOwner(uid);
+      allow create, update: if isAccountOwner(uid)
+        && isValidRoutine(uid, routineId);
+      // Soft deletes only, as for workout sets.
       allow delete: if false;
     }
   }

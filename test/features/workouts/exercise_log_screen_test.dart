@@ -41,6 +41,8 @@ Future<void> _pump(
   FakeRestAlarm? alarm,
   DateTime Function()? clock,
   ProgramExercise? target,
+  String? routineId,
+  ProgramExercise? routineTarget,
 }) async {
   tester.view.physicalSize = const Size(1170, 2532);
   tester.view.devicePixelRatio = 3;
@@ -59,6 +61,11 @@ Future<void> _pump(
         if (clock != null) clockProvider.overrideWithValue(clock),
         if (target != null)
           programTargetProvider.overrideWith((ref, id) => target),
+        routineTargetProvider.overrideWith(
+          (ref, key) => key.routineId == 'r1' && key.exerciseId == 'bench'
+              ? routineTarget
+              : null,
+        ),
       ],
       child: MaterialApp(
         localizationsDelegates: const [
@@ -74,8 +81,11 @@ Future<void> _pump(
             body: TextButton(
               onPressed: () => Navigator.of(context).push(
                 MaterialPageRoute<void>(
-                  builder: (_) =>
-                      ExerciseLogScreen(exerciseId: 'bench', day: _day),
+                  builder: (_) => ExerciseLogScreen(
+                    exerciseId: 'bench',
+                    day: _day,
+                    routineId: routineId,
+                  ),
                 ),
               ),
               child: const Text('open'),
@@ -231,6 +241,26 @@ void main() {
     );
     // Advice only: the fields keep last time's values as hints.
     expect(find.widgetWithText(TextFormField, '62.5'), findsNothing);
+  });
+
+  testWidgets('opened from a routine, its target replaces the program', (
+    tester,
+  ) async {
+    final workouts = FakeWorkoutRepository();
+    await workouts.saveSession('u1', 'bench', DateTime(2026, 12, 7), [
+      (weightKg: 60, reps: 12),
+    ]);
+    await _pump(
+      tester,
+      workouts,
+      // The program's top (12) was reached, the routine's (15) was not.
+      target: const ProgramExercise('bench', sets: 1, min: 8, max: 12),
+      routineId: 'r1',
+      routineTarget: const ProgramExercise('bench', sets: 1, min: 10, max: 15),
+    );
+
+    expect(find.text('Aim for one more rep per set at 60 kg.'), findsOneWidget);
+    expect(find.textContaining('You hit'), findsNothing);
   });
 
   testWidgets('exercises outside a program get no tip', (tester) async {

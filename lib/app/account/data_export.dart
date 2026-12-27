@@ -1,3 +1,5 @@
+import 'dart:convert';
+
 import 'package:primallift/data/database/app_database.dart';
 import 'package:primallift/features/explore/domain/active_program.dart';
 import 'package:primallift/features/profile/domain/user_profile.dart';
@@ -7,7 +9,7 @@ import 'package:primallift/features/settings/domain/app_settings.dart';
 const exportFormatVersion = 1;
 
 /// Everything a user created, as plain JSON (GDPR data portability).
-/// Deleted sets are left out; the photo is on the device, so only its
+/// Deleted sets and routines are left out; the photo is on the device, so only its
 /// presence is noted.
 Map<String, Object?> buildDataExport({
   required DateTime exportedAt,
@@ -17,6 +19,7 @@ Map<String, Object?> buildDataExport({
   required AppSettings settings,
   required ActiveProgram? activeProgram,
   required List<WorkoutSet> sets,
+  List<RoutineRow> routines = const [],
 }) {
   final live = sets.where((s) => s.deletedAt == null).toList()
     ..sort(
@@ -26,6 +29,8 @@ Map<String, Object?> buildDataExport({
           ? a.exerciseId.compareTo(b.exerciseId)
           : a.setIndex.compareTo(b.setIndex),
     );
+  final liveRoutines = routines.where((r) => r.deletedAt == null).toList()
+    ..sort((a, b) => a.createdAt.compareTo(b.createdAt));
   final profileJson = profile.toJson()..remove('photoFile');
   return {
     'app': 'PrimalLift',
@@ -47,6 +52,17 @@ Map<String, Object?> buildDataExport({
           'reps': s.reps,
           'createdAt': s.createdAt.toUtc().toIso8601String(),
           'updatedAt': s.updatedAt.toUtc().toIso8601String(),
+        },
+    ],
+    'routines': [
+      for (final r in liveRoutines)
+        {
+          'id': r.id,
+          'name': r.name,
+          // Stored as JSON text; exported as real JSON.
+          'exercises': jsonDecode(r.exercises),
+          'createdAt': r.createdAt.toUtc().toIso8601String(),
+          'updatedAt': r.updatedAt.toUtc().toIso8601String(),
         },
     ],
   };

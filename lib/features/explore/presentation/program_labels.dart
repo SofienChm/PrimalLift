@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:primallift/features/explore/domain/program.dart';
+import 'package:primallift/features/routines/presentation/target_label.dart';
 import 'package:primallift/l10n/app_localizations.dart';
 
 extension ProgramKindUi on ProgramKind {
@@ -60,9 +61,6 @@ extension ProgramLevelUi on ProgramLevel {
 
 extension ProgramExerciseUi on ProgramExercise {
   /// Target such as "3 × 8–12 reps" or "3 × 30 s".
-  String target(AppLocalizations l10n) => switch (unit) {
-    TargetUnit.seconds => l10n.programTargetSeconds(sets, max),
-    TargetUnit.reps when min == max => l10n.programTargetRepsFixed(sets, max),
-    TargetUnit.reps => l10n.programTargetReps(sets, min, max),
-  };
+  /// Same wording as the user's routines.
+  String target(AppLocalizations l10n) => targetLabel(l10n);
 }

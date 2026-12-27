@@ -6,9 +6,10 @@ import 'package:go_router/go_router.dart';
 import 'package:primallift/core/theme/app_spacing.dart';
 import 'package:primallift/features/explore/presentation/program_providers.dart';
 import 'package:primallift/features/explore/presentation/widgets/program_card.dart';
+import 'package:primallift/features/routines/presentation/widgets/routines_section.dart';
 import 'package:primallift/l10n/app_localizations.dart';
 
-/// Explore tab: the training programs a user can follow.
+/// Explore tab: the user's own routines, then the programs to follow.
 class ExploreScreen extends ConsumerWidget {
   const ExploreScreen({super.key});
 
@@ -42,8 +43,27 @@ class ExploreScreen extends ConsumerWidget {
                     Semantics(
                       header: true,
                       child: Text(
-                        l10n.exploreTitle,
+                        l10n.navExplore,
                         style: theme.textTheme.headlineMedium?.copyWith(
+                          fontWeight: FontWeight.w800,
+                        ),
+                      ),
+                    ),
+                    const SizedBox(height: AppSpacing.xs),
+                    Text(
+                      l10n.exploreIntro,
+                      style: theme.textTheme.bodyMedium?.copyWith(
+                        color: theme.colorScheme.onSurfaceVariant,
+                      ),
+                    ),
+                    const SizedBox(height: AppSpacing.xl),
+                    const RoutinesSection(),
+                    const SizedBox(height: AppSpacing.xxl),
+                    Semantics(
+                      header: true,
+                      child: Text(
+                        l10n.exploreTitle,
+                        style: theme.textTheme.titleMedium?.copyWith(
                           fontWeight: FontWeight.w800,
                         ),
                       ),

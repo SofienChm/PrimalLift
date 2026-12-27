@@ -11,6 +11,7 @@ import 'package:primallift/features/explore/presentation/widgets/program_action_
 import 'package:primallift/features/explore/presentation/widgets/program_day_card.dart';
 import 'package:primallift/features/explore/presentation/widgets/program_header.dart';
 import 'package:primallift/features/explore/presentation/widgets/program_week_strip.dart';
+import 'package:primallift/features/routines/domain/routine_draft.dart';
 import 'package:primallift/l10n/app_localizations.dart';
 
 /// Full page of one program: overview, weekly schedule and each session's
@@ -72,6 +73,17 @@ class ProgramDetailScreen extends ConsumerWidget {
                     day: day,
                     index: i + 1,
                     onExerciseTap: openLog,
+                    // Opens the editor prefilled: nothing is saved until
+                    // the user taps Save there.
+                    onSaveAsRoutine: () => unawaited(
+                      context.push(
+                        '/routine-edit',
+                        extra: RoutineDraft(
+                          name: day.kind.title(l10n),
+                          exercises: day.exercises,
+                        ),
+                      ),
+                    ),
                   ),
                 ],
               ],
