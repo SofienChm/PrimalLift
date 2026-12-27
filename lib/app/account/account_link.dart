@@ -3,11 +3,13 @@ import 'package:path_provider/path_provider.dart';
 import 'package:primallift/app/account/app_account_actions.dart';
 import 'package:primallift/app/account/data_export.dart';
 import 'package:primallift/app/account/local_data_wiper.dart';
+import 'package:primallift/app/goal_widget_host.dart';
 import 'package:primallift/app/sync.dart';
 import 'package:primallift/core/time/clock_provider.dart';
 import 'package:primallift/data/database/database_provider.dart';
 import 'package:primallift/features/auth/presentation/auth_providers.dart';
 import 'package:primallift/features/explore/presentation/program_providers.dart';
+import 'package:primallift/features/health_sync/presentation/health_sync_providers.dart';
 import 'package:primallift/features/notifications/presentation/reminder_providers.dart';
 import 'package:primallift/features/profile/presentation/account_providers.dart';
 import 'package:primallift/features/profile/presentation/profile_providers.dart';
@@ -58,11 +60,19 @@ final Override accountActionsLink = accountActionsProvider.overrideWith((ref) {
       await telemetry.setCrashReportsEnabled(enabled: false);
       // Their settings are erased with the preferences; so are they.
       await ref.read(reminderSchedulerProvider).cancelAll();
+      // The home-screen widget must not keep showing their week. Workouts
+      // already in the health app belong to the user there.
+      try {
+        await ref.read(goalWidgetGatewayProvider).clear();
+      } on Object {
+        // Best effort: the widget refreshes on the next sign-in anyway.
+      }
       ref
         ..invalidate(settingsProvider)
         ..invalidate(profileProvider)
         ..invalidate(activeProgramProvider)
-        ..invalidate(reminderSettingsProvider);
+        ..invalidate(reminderSettingsProvider)
+        ..invalidate(healthSyncProvider);
     },
   );
 });

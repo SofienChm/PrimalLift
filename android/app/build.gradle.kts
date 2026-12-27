@@ -7,7 +7,9 @@
 
 android {
     namespace = "com.primallift.app"
-    compileSdk = flutter.compileSdkVersion
+    // 37: Health Connect's client library (health plugin) needs it;
+    // Flutter's default is 36. targetSdk stays Flutter's.
+    compileSdk = 37
     ndkVersion = flutter.ndkVersion
 
     compileOptions {

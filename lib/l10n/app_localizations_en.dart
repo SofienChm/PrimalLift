@@ -1177,4 +1177,84 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get reminderNotificationBody => 'Your workout is waiting for you.';
+
+  @override
+  String get badgesTitle => 'Badges';
+
+  @override
+  String badgesSummary(int earned, int total) {
+    return '$earned of $total earned';
+  }
+
+  @override
+  String get badgesIntro =>
+      'Earn a badge each time you reach a number of training days. A training day is any day with at least one logged set.';
+
+  @override
+  String badgeWorkoutTitle(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count workouts',
+      one: 'First workout',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String badgeEarnedOn(String date) {
+    return 'Earned on $date';
+  }
+
+  @override
+  String badgeProgress(int done, int total) {
+    return '$done / $total training days';
+  }
+
+  @override
+  String get healthAppleHealth => 'Apple Health';
+
+  @override
+  String get healthHealthConnect => 'Health Connect';
+
+  @override
+  String healthIntro(String app) {
+    return 'Save each day you train as a strength workout in $app. PrimalLift only adds workouts: it never reads your health data.';
+  }
+
+  @override
+  String get healthSwitch => 'Save my workouts';
+
+  @override
+  String get healthTimesNote =>
+      'PrimalLift does not time your sessions: a workout runs from your first to your last saved exercise of the day. Only today\'s training is saved, not past days.';
+
+  @override
+  String get healthOn => 'On';
+
+  @override
+  String get healthOff => 'Off';
+
+  @override
+  String healthDenied(String app) {
+    return '$app did not allow PrimalLift to save workouts. You can change this in $app.';
+  }
+
+  @override
+  String get healthNeedsInstall =>
+      'Install or update Health Connect to save your workouts.';
+
+  @override
+  String get healthInstall => 'Get Health Connect';
+
+  @override
+  String get healthUnsupported => 'Not available on this phone.';
+
+  @override
+  String get healthWorkoutTitle => 'PrimalLift workout';
+
+  @override
+  String widgetProgress(int days, int goal) {
+    return '$days / $goal days this week';
+  }
 }

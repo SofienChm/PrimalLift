@@ -2080,6 +2080,120 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Your workout is waiting for you.'**
   String get reminderNotificationBody;
+
+  /// No description provided for @badgesTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Badges'**
+  String get badgesTitle;
+
+  /// No description provided for @badgesSummary.
+  ///
+  /// In en, this message translates to:
+  /// **'{earned} of {total} earned'**
+  String badgesSummary(int earned, int total);
+
+  /// No description provided for @badgesIntro.
+  ///
+  /// In en, this message translates to:
+  /// **'Earn a badge each time you reach a number of training days. A training day is any day with at least one logged set.'**
+  String get badgesIntro;
+
+  /// No description provided for @badgeWorkoutTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{First workout} other{{count} workouts}}'**
+  String badgeWorkoutTitle(int count);
+
+  /// No description provided for @badgeEarnedOn.
+  ///
+  /// In en, this message translates to:
+  /// **'Earned on {date}'**
+  String badgeEarnedOn(String date);
+
+  /// No description provided for @badgeProgress.
+  ///
+  /// In en, this message translates to:
+  /// **'{done} / {total} training days'**
+  String badgeProgress(int done, int total);
+
+  /// No description provided for @healthAppleHealth.
+  ///
+  /// In en, this message translates to:
+  /// **'Apple Health'**
+  String get healthAppleHealth;
+
+  /// No description provided for @healthHealthConnect.
+  ///
+  /// In en, this message translates to:
+  /// **'Health Connect'**
+  String get healthHealthConnect;
+
+  /// No description provided for @healthIntro.
+  ///
+  /// In en, this message translates to:
+  /// **'Save each day you train as a strength workout in {app}. PrimalLift only adds workouts: it never reads your health data.'**
+  String healthIntro(String app);
+
+  /// No description provided for @healthSwitch.
+  ///
+  /// In en, this message translates to:
+  /// **'Save my workouts'**
+  String get healthSwitch;
+
+  /// No description provided for @healthTimesNote.
+  ///
+  /// In en, this message translates to:
+  /// **'PrimalLift does not time your sessions: a workout runs from your first to your last saved exercise of the day. Only today\'s training is saved, not past days.'**
+  String get healthTimesNote;
+
+  /// No description provided for @healthOn.
+  ///
+  /// In en, this message translates to:
+  /// **'On'**
+  String get healthOn;
+
+  /// No description provided for @healthOff.
+  ///
+  /// In en, this message translates to:
+  /// **'Off'**
+  String get healthOff;
+
+  /// No description provided for @healthDenied.
+  ///
+  /// In en, this message translates to:
+  /// **'{app} did not allow PrimalLift to save workouts. You can change this in {app}.'**
+  String healthDenied(String app);
+
+  /// No description provided for @healthNeedsInstall.
+  ///
+  /// In en, this message translates to:
+  /// **'Install or update Health Connect to save your workouts.'**
+  String get healthNeedsInstall;
+
+  /// No description provided for @healthInstall.
+  ///
+  /// In en, this message translates to:
+  /// **'Get Health Connect'**
+  String get healthInstall;
+
+  /// No description provided for @healthUnsupported.
+  ///
+  /// In en, this message translates to:
+  /// **'Not available on this phone.'**
+  String get healthUnsupported;
+
+  /// No description provided for @healthWorkoutTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'PrimalLift workout'**
+  String get healthWorkoutTitle;
+
+  /// No description provided for @widgetProgress.
+  ///
+  /// In en, this message translates to:
+  /// **'{days} / {goal} days this week'**
+  String widgetProgress(int days, int goal);
 }
 
 class _AppLocalizationsDelegate
