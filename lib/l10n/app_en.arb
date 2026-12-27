@@ -536,5 +536,89 @@
   "exerciseSteps": "How to do it",
   "exerciseTips": "Tips",
   "exerciseNoGuide": "Instructions for this exercise are coming soon.",
-  "exerciseLogThis": "Log this exercise"
+  "exerciseLogThis": "Log this exercise",
+  "exploreIntro": "Your own routines and ready-made programs.",
+  "routinesTitle": "My routines",
+  "routinesNew": "New",
+  "routinesEmptyTitle": "Build your own workout",
+  "routinesEmptyBody": "Pick your exercises, set the sets and reps, and use it whenever you train.",
+  "routinesCreate": "Create a routine",
+  "routineNotFound": "This routine doesn't exist anymore.",
+  "routineTapToLog": "Tap an exercise to log today's sets.",
+  "routineEdit": "Edit",
+  "routineMore": "More options",
+  "routineDelete": "Delete routine",
+  "routineDeleteTitle": "Delete this routine?",
+  "routineDeleteBody": "Only the routine is deleted. Your logged workouts are kept.",
+  "routineDeleteConfirm": "Delete",
+  "routineNewTitle": "New routine",
+  "routineEditTitle": "Edit routine",
+  "routineNameLabel": "Routine name",
+  "routineNameHint": "e.g. Chest and back",
+  "routineExercisesTitle": "Exercises",
+  "routineAddExercises": "Add exercises",
+  "routineNoExercises": "No exercises yet. Add some to build your routine.",
+  "routineEditHint": "Tap an exercise to change its target. Drag the handle to reorder.",
+  "routineSave": "Save",
+  "routineSaved": "Routine saved.",
+  "routineSaveError": "Couldn't save the routine. Try again.",
+  "routineRemoveExercise": "Remove {name}",
+  "@routineRemoveExercise": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "routineReorder": "Drag to reorder {name}",
+  "@routineReorder": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "routineFull": "A routine holds up to {count} exercises.",
+  "@routineFull": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "routineDiscardBody": "Your changes to this routine are not saved yet.",
+  "routineSaveAsRoutine": "Save as my routine",
+  "pickerSearchHint": "Search exercises",
+  "pickerAdd": "{count, plural, =0{Add} =1{Add 1 exercise} other{Add {count} exercises}}",
+  "@pickerAdd": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pickerAlreadyAdded": "Already in the routine",
+  "targetSets": "Sets",
+  "targetReps": "Reps",
+  "targetSeconds": "Seconds",
+  "targetMinReps": "Min reps",
+  "targetMaxReps": "Max reps",
+  "targetHold": "Hold (seconds)",
+  "targetDone": "Done",
+  "targetDecrease": "Decrease {label}",
+  "@targetDecrease": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
+  "targetIncrease": "Increase {label}",
+  "@targetIncrease": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  }
 }

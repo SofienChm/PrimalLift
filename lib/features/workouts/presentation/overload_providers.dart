@@ -9,3 +9,11 @@ import 'package:primallift/features/explore/domain/program.dart';
 /// with the active program. See `programTargetOverride`.
 final ProviderFamily<ProgramExercise?, String> programTargetProvider =
     Provider.family<ProgramExercise?, String>((ref, exerciseId) => null);
+
+/// Target of an exercise in one of the user's routines; null when unknown.
+/// Overridden by the app layer like [programTargetProvider].
+final ProviderFamily<ProgramExercise?, ({String routineId, String exerciseId})>
+routineTargetProvider =
+    Provider.family<ProgramExercise?, ({String routineId, String exerciseId})>(
+      (ref, key) => null,
+    );

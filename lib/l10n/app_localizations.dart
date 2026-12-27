@@ -1726,6 +1726,258 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Log this exercise'**
   String get exerciseLogThis;
+
+  /// No description provided for @exploreIntro.
+  ///
+  /// In en, this message translates to:
+  /// **'Your own routines and ready-made programs.'**
+  String get exploreIntro;
+
+  /// No description provided for @routinesTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'My routines'**
+  String get routinesTitle;
+
+  /// No description provided for @routinesNew.
+  ///
+  /// In en, this message translates to:
+  /// **'New'**
+  String get routinesNew;
+
+  /// No description provided for @routinesEmptyTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Build your own workout'**
+  String get routinesEmptyTitle;
+
+  /// No description provided for @routinesEmptyBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Pick your exercises, set the sets and reps, and use it whenever you train.'**
+  String get routinesEmptyBody;
+
+  /// No description provided for @routinesCreate.
+  ///
+  /// In en, this message translates to:
+  /// **'Create a routine'**
+  String get routinesCreate;
+
+  /// No description provided for @routineNotFound.
+  ///
+  /// In en, this message translates to:
+  /// **'This routine doesn\'t exist anymore.'**
+  String get routineNotFound;
+
+  /// No description provided for @routineTapToLog.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap an exercise to log today\'s sets.'**
+  String get routineTapToLog;
+
+  /// No description provided for @routineEdit.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit'**
+  String get routineEdit;
+
+  /// No description provided for @routineMore.
+  ///
+  /// In en, this message translates to:
+  /// **'More options'**
+  String get routineMore;
+
+  /// No description provided for @routineDelete.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete routine'**
+  String get routineDelete;
+
+  /// No description provided for @routineDeleteTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete this routine?'**
+  String get routineDeleteTitle;
+
+  /// No description provided for @routineDeleteBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Only the routine is deleted. Your logged workouts are kept.'**
+  String get routineDeleteBody;
+
+  /// No description provided for @routineDeleteConfirm.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete'**
+  String get routineDeleteConfirm;
+
+  /// No description provided for @routineNewTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'New routine'**
+  String get routineNewTitle;
+
+  /// No description provided for @routineEditTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit routine'**
+  String get routineEditTitle;
+
+  /// No description provided for @routineNameLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Routine name'**
+  String get routineNameLabel;
+
+  /// No description provided for @routineNameHint.
+  ///
+  /// In en, this message translates to:
+  /// **'e.g. Chest and back'**
+  String get routineNameHint;
+
+  /// No description provided for @routineExercisesTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Exercises'**
+  String get routineExercisesTitle;
+
+  /// No description provided for @routineAddExercises.
+  ///
+  /// In en, this message translates to:
+  /// **'Add exercises'**
+  String get routineAddExercises;
+
+  /// No description provided for @routineNoExercises.
+  ///
+  /// In en, this message translates to:
+  /// **'No exercises yet. Add some to build your routine.'**
+  String get routineNoExercises;
+
+  /// No description provided for @routineEditHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap an exercise to change its target. Drag the handle to reorder.'**
+  String get routineEditHint;
+
+  /// No description provided for @routineSave.
+  ///
+  /// In en, this message translates to:
+  /// **'Save'**
+  String get routineSave;
+
+  /// No description provided for @routineSaved.
+  ///
+  /// In en, this message translates to:
+  /// **'Routine saved.'**
+  String get routineSaved;
+
+  /// No description provided for @routineSaveError.
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn\'t save the routine. Try again.'**
+  String get routineSaveError;
+
+  /// No description provided for @routineRemoveExercise.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove {name}'**
+  String routineRemoveExercise(String name);
+
+  /// No description provided for @routineReorder.
+  ///
+  /// In en, this message translates to:
+  /// **'Drag to reorder {name}'**
+  String routineReorder(String name);
+
+  /// No description provided for @routineFull.
+  ///
+  /// In en, this message translates to:
+  /// **'A routine holds up to {count} exercises.'**
+  String routineFull(int count);
+
+  /// No description provided for @routineDiscardBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Your changes to this routine are not saved yet.'**
+  String get routineDiscardBody;
+
+  /// No description provided for @routineSaveAsRoutine.
+  ///
+  /// In en, this message translates to:
+  /// **'Save as my routine'**
+  String get routineSaveAsRoutine;
+
+  /// No description provided for @pickerSearchHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Search exercises'**
+  String get pickerSearchHint;
+
+  /// No description provided for @pickerAdd.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =0{Add} =1{Add 1 exercise} other{Add {count} exercises}}'**
+  String pickerAdd(int count);
+
+  /// No description provided for @pickerAlreadyAdded.
+  ///
+  /// In en, this message translates to:
+  /// **'Already in the routine'**
+  String get pickerAlreadyAdded;
+
+  /// No description provided for @targetSets.
+  ///
+  /// In en, this message translates to:
+  /// **'Sets'**
+  String get targetSets;
+
+  /// No description provided for @targetReps.
+  ///
+  /// In en, this message translates to:
+  /// **'Reps'**
+  String get targetReps;
+
+  /// No description provided for @targetSeconds.
+  ///
+  /// In en, this message translates to:
+  /// **'Seconds'**
+  String get targetSeconds;
+
+  /// No description provided for @targetMinReps.
+  ///
+  /// In en, this message translates to:
+  /// **'Min reps'**
+  String get targetMinReps;
+
+  /// No description provided for @targetMaxReps.
+  ///
+  /// In en, this message translates to:
+  /// **'Max reps'**
+  String get targetMaxReps;
+
+  /// No description provided for @targetHold.
+  ///
+  /// In en, this message translates to:
+  /// **'Hold (seconds)'**
+  String get targetHold;
+
+  /// No description provided for @targetDone.
+  ///
+  /// In en, this message translates to:
+  /// **'Done'**
+  String get targetDone;
+
+  /// No description provided for @targetDecrease.
+  ///
+  /// In en, this message translates to:
+  /// **'Decrease {label}'**
+  String targetDecrease(String label);
+
+  /// No description provided for @targetIncrease.
+  ///
+  /// In en, this message translates to:
+  /// **'Increase {label}'**
+  String targetIncrease(String label);
 }
 
 class _AppLocalizationsDelegate

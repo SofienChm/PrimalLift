@@ -27,19 +27,22 @@ WorkoutSet _set(
 );
 
 void main() {
-  Map<String, Object?> build({List<WorkoutSet> sets = const []}) =>
-      buildDataExport(
-        exportedAt: DateTime.utc(2026, 12, 26, 9),
-        userId: 'u1',
-        email: 'a@b.c',
-        profile: const UserProfile(displayName: 'Sam', photoFile: 'x.jpg'),
-        settings: const AppSettings(weightUnit: WeightUnit.lb),
-        activeProgram: ActiveProgram(
-          programId: 'fullBody',
-          startedOn: DateTime(2026, 12, 7),
-        ),
-        sets: sets,
-      );
+  Map<String, Object?> build({
+    List<WorkoutSet> sets = const [],
+    List<RoutineRow> routines = const [],
+  }) => buildDataExport(
+    exportedAt: DateTime.utc(2026, 12, 26, 9),
+    userId: 'u1',
+    email: 'a@b.c',
+    profile: const UserProfile(displayName: 'Sam', photoFile: 'x.jpg'),
+    settings: const AppSettings(weightUnit: WeightUnit.lb),
+    activeProgram: ActiveProgram(
+      programId: 'fullBody',
+      startedOn: DateTime(2026, 12, 7),
+    ),
+    sets: sets,
+    routines: routines,
+  );
 
   test('includes account, profile, settings and program', () {
     final data = build();
@@ -79,5 +82,38 @@ void main() {
       'updatedAt': '2026-12-21T00:00:00.000Z',
     });
     expect(data['units'], {'weight': 'kg', 'length': 'cm'});
+  });
+
+  test('lists live routines, oldest first, with real JSON exercises', () {
+    RoutineRow routine(String id, int day, {DateTime? deletedAt}) => RoutineRow(
+      id: id,
+      userId: 'u1',
+      name: 'Routine $id',
+      exercises:
+          '[{"exerciseId":"squat","sets":3,"min":8,"max":12,"unit":"reps"}]',
+      createdAt: DateTime.utc(2026, 12, day),
+      updatedAt: DateTime.utc(2026, 12, day),
+      deletedAt: deletedAt,
+      pendingSync: false,
+    );
+    final data = build(
+      routines: [
+        routine('b', 22),
+        routine('gone', 20, deletedAt: DateTime.utc(2026, 12, 23)),
+        routine('a', 21),
+      ],
+    );
+
+    final routines = (data['routines']! as List).cast<Map<String, Object?>>();
+    expect(routines.map((r) => r['id']), ['a', 'b']);
+    expect(routines.first, {
+      'id': 'a',
+      'name': 'Routine a',
+      'exercises': [
+        {'exerciseId': 'squat', 'sets': 3, 'min': 8, 'max': 12, 'unit': 'reps'},
+      ],
+      'createdAt': '2026-12-21T00:00:00.000Z',
+      'updatedAt': '2026-12-21T00:00:00.000Z',
+    });
   });
 }

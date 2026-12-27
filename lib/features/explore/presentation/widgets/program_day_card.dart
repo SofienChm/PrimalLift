@@ -15,6 +15,7 @@ class ProgramDayCard extends StatelessWidget {
     required this.day,
     required this.index,
     required this.onExerciseTap,
+    this.onSaveAsRoutine,
     super.key,
   });
 
@@ -23,6 +24,9 @@ class ProgramDayCard extends StatelessWidget {
   /// Position of the day in the program, from 1.
   final int index;
   final ValueChanged<String> onExerciseTap;
+
+  /// Copies this day into a new routine of the user; hidden when null.
+  final VoidCallback? onSaveAsRoutine;
 
   @override
   Widget build(BuildContext context) {
@@ -81,6 +85,12 @@ class ProgramDayCard extends StatelessWidget {
                     color: scheme.onSurfaceVariant,
                   ),
                 ),
+                if (onSaveAsRoutine case final onSave?)
+                  IconButton(
+                    tooltip: l10n.routineSaveAsRoutine,
+                    icon: const Icon(Icons.bookmark_add_outlined),
+                    onPressed: onSave,
+                  ),
               ],
             ),
           ),

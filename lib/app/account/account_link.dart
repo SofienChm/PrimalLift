@@ -31,6 +31,9 @@ final Override accountActionsLink = accountActionsProvider.overrideWith((ref) {
       final sets = await (db.select(
         db.workoutSets,
       )..where((s) => s.userId.equals(user.uid))).get();
+      final routines = await (db.select(
+        db.routines,
+      )..where((r) => r.userId.equals(user.uid))).get();
       return buildDataExport(
         exportedAt: ref.read(clockProvider)(),
         userId: user.uid,
@@ -39,6 +42,7 @@ final Override accountActionsLink = accountActionsProvider.overrideWith((ref) {
         settings: ref.read(settingsProvider),
         activeProgram: ref.read(activeProgramProvider),
         sets: sets,
+        routines: routines,
       );
     },
     writer: (name, contents) async =>

@@ -6,6 +6,7 @@ import 'package:go_router/go_router.dart';
 import 'package:primallift/core/theme/app_spacing.dart';
 import 'package:primallift/features/exercises/domain/exercise.dart';
 import 'package:primallift/features/exercises/presentation/exercise_providers.dart';
+import 'package:primallift/features/explore/domain/program.dart';
 import 'package:primallift/features/workouts/domain/overload_advisor.dart';
 import 'package:primallift/features/workouts/domain/pr_detector.dart';
 import 'package:primallift/features/workouts/presentation/exercise_log_controller.dart';
@@ -24,11 +25,16 @@ class ExerciseLogScreen extends ConsumerWidget {
   const ExerciseLogScreen({
     required this.exerciseId,
     required this.day,
+    this.routineId,
     super.key,
   });
 
   final String exerciseId;
   final DateTime day;
+
+  /// The routine the logger was opened from; its target then replaces the
+  /// active program's one.
+  final String? routineId;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -112,7 +118,7 @@ class ExerciseLogScreen extends ConsumerWidget {
             prSets: prSets,
             advice: adviseOverload(
               last: value.previous,
-              target: ref.watch(programTargetProvider(exerciseId)),
+              target: _target(ref),
               unit: value.unit,
             ),
           ),
@@ -143,6 +149,15 @@ class ExerciseLogScreen extends ConsumerWidget {
         ),
       ),
     );
+  }
+
+  ProgramExercise? _target(WidgetRef ref) {
+    final routine = routineId;
+    return routine == null
+        ? ref.watch(programTargetProvider(exerciseId))
+        : ref.watch(
+            routineTargetProvider((routineId: routine, exerciseId: exerciseId)),
+          );
   }
 
   static Future<bool> _confirmDiscard(

@@ -14,6 +14,9 @@ import 'package:primallift/features/onboarding/presentation/loading_screen.dart'
 import 'package:primallift/features/onboarding/presentation/welcome_screen.dart';
 import 'package:primallift/features/profile/presentation/edit_profile_screen.dart';
 import 'package:primallift/features/profile/presentation/you_screen.dart';
+import 'package:primallift/features/routines/domain/routine_draft.dart';
+import 'package:primallift/features/routines/presentation/routine_detail_screen.dart';
+import 'package:primallift/features/routines/presentation/routine_editor_screen.dart';
 import 'package:primallift/features/shell/presentation/main_shell.dart';
 import 'package:primallift/features/workouts/domain/workout_set.dart';
 import 'package:primallift/features/workouts/presentation/day_summary_screen.dart';
@@ -33,7 +36,8 @@ abstract final class AppRoutes {
   static const String you = '/you';
   static const String editProfile = '/profile/edit';
 
-  /// `/exercise-log/{exerciseId}?day=yyyy-MM-dd`; day defaults to today.
+  /// `/exercise-log/{exerciseId}?day=yyyy-MM-dd&routine={routineId}`; day
+  /// defaults to today; `routine` makes the logger use that routine's target.
   static const String exerciseLog = '/exercise-log/:exerciseId';
 
   /// `/exercise/{exerciseId}?from=log`: an exercise's page (how to do it);
@@ -48,6 +52,16 @@ abstract final class AppRoutes {
 
   /// `/program/{programId}`: one program of the Explore tab.
   static const String program = '/program/:programId';
+
+  /// `/routine/{routineId}`: one of the user's routines.
+  static const String routine = '/routine/:routineId';
+
+  /// `/routine/{routineId}/edit`: edits a routine.
+  static const String routineEdit = '/routine/:routineId/edit';
+
+  /// `/routine-edit`: creates a routine, prefilled with a `RoutineDraft`
+  /// passed as `extra` when there is one (e.g. a copied program day).
+  static const String routineNew = '/routine-edit';
 
   /// `/home-workout`: exercises doable with the equipment owned at home.
   static const String homeWorkout = '/home-workout';
@@ -136,6 +150,7 @@ final routerProvider = Provider<GoRouter>((ref) {
           return ExerciseLogScreen(
             exerciseId: state.pathParameters['exerciseId']!,
             day: day,
+            routineId: state.uri.queryParameters['routine'],
           );
         },
       ),
@@ -166,6 +181,26 @@ final routerProvider = Provider<GoRouter>((ref) {
         path: AppRoutes.program,
         builder: (context, state) => ProgramDetailScreen(
           programId: state.pathParameters['programId']!,
+        ),
+      ),
+      GoRoute(
+        path: AppRoutes.routine,
+        builder: (context, state) => RoutineDetailScreen(
+          routineId: state.pathParameters['routineId']!,
+        ),
+      ),
+      GoRoute(
+        path: AppRoutes.routineEdit,
+        builder: (context, state) => RoutineEditorScreen(
+          routineId: state.pathParameters['routineId'],
+        ),
+      ),
+      GoRoute(
+        path: AppRoutes.routineNew,
+        builder: (context, state) => RoutineEditorScreen(
+          initial: state.extra is RoutineDraft
+              ? state.extra! as RoutineDraft
+              : null,
         ),
       ),
       GoRoute(

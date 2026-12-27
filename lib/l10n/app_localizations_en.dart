@@ -948,4 +948,154 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get exerciseLogThis => 'Log this exercise';
+
+  @override
+  String get exploreIntro => 'Your own routines and ready-made programs.';
+
+  @override
+  String get routinesTitle => 'My routines';
+
+  @override
+  String get routinesNew => 'New';
+
+  @override
+  String get routinesEmptyTitle => 'Build your own workout';
+
+  @override
+  String get routinesEmptyBody =>
+      'Pick your exercises, set the sets and reps, and use it whenever you train.';
+
+  @override
+  String get routinesCreate => 'Create a routine';
+
+  @override
+  String get routineNotFound => 'This routine doesn\'t exist anymore.';
+
+  @override
+  String get routineTapToLog => 'Tap an exercise to log today\'s sets.';
+
+  @override
+  String get routineEdit => 'Edit';
+
+  @override
+  String get routineMore => 'More options';
+
+  @override
+  String get routineDelete => 'Delete routine';
+
+  @override
+  String get routineDeleteTitle => 'Delete this routine?';
+
+  @override
+  String get routineDeleteBody =>
+      'Only the routine is deleted. Your logged workouts are kept.';
+
+  @override
+  String get routineDeleteConfirm => 'Delete';
+
+  @override
+  String get routineNewTitle => 'New routine';
+
+  @override
+  String get routineEditTitle => 'Edit routine';
+
+  @override
+  String get routineNameLabel => 'Routine name';
+
+  @override
+  String get routineNameHint => 'e.g. Chest and back';
+
+  @override
+  String get routineExercisesTitle => 'Exercises';
+
+  @override
+  String get routineAddExercises => 'Add exercises';
+
+  @override
+  String get routineNoExercises =>
+      'No exercises yet. Add some to build your routine.';
+
+  @override
+  String get routineEditHint =>
+      'Tap an exercise to change its target. Drag the handle to reorder.';
+
+  @override
+  String get routineSave => 'Save';
+
+  @override
+  String get routineSaved => 'Routine saved.';
+
+  @override
+  String get routineSaveError => 'Couldn\'t save the routine. Try again.';
+
+  @override
+  String routineRemoveExercise(String name) {
+    return 'Remove $name';
+  }
+
+  @override
+  String routineReorder(String name) {
+    return 'Drag to reorder $name';
+  }
+
+  @override
+  String routineFull(int count) {
+    return 'A routine holds up to $count exercises.';
+  }
+
+  @override
+  String get routineDiscardBody =>
+      'Your changes to this routine are not saved yet.';
+
+  @override
+  String get routineSaveAsRoutine => 'Save as my routine';
+
+  @override
+  String get pickerSearchHint => 'Search exercises';
+
+  @override
+  String pickerAdd(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Add $count exercises',
+      one: 'Add 1 exercise',
+      zero: 'Add',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get pickerAlreadyAdded => 'Already in the routine';
+
+  @override
+  String get targetSets => 'Sets';
+
+  @override
+  String get targetReps => 'Reps';
+
+  @override
+  String get targetSeconds => 'Seconds';
+
+  @override
+  String get targetMinReps => 'Min reps';
+
+  @override
+  String get targetMaxReps => 'Max reps';
+
+  @override
+  String get targetHold => 'Hold (seconds)';
+
+  @override
+  String get targetDone => 'Done';
+
+  @override
+  String targetDecrease(String label) {
+    return 'Decrease $label';
+  }
+
+  @override
+  String targetIncrease(String label) {
+    return 'Increase $label';
+  }
 }
