@@ -1,11 +1,15 @@
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
+import 'package:primallift/app/goal_widget_host.dart';
+import 'package:primallift/features/achievements/presentation/badges_screen.dart';
 import 'package:primallift/features/auth/presentation/auth_providers.dart';
 import 'package:primallift/features/auth/presentation/auth_screen.dart';
 import 'package:primallift/features/exercises/presentation/exercise_detail_screen.dart';
 import 'package:primallift/features/explore/presentation/explore_screen.dart';
 import 'package:primallift/features/explore/presentation/program_detail_screen.dart';
+import 'package:primallift/features/health_sync/presentation/health_sync_host.dart';
+import 'package:primallift/features/health_sync/presentation/health_sync_screen.dart';
 import 'package:primallift/features/home/presentation/home_screen.dart';
 import 'package:primallift/features/home_workout/presentation/home_equipment_screen.dart';
 import 'package:primallift/features/home_workout/presentation/home_workout_screen.dart';
@@ -67,6 +71,12 @@ abstract final class AppRoutes {
 
   /// `/reminders`: workout reminder days and time.
   static const String reminders = '/reminders';
+
+  /// `/badges`: workout-count badges.
+  static const String badges = '/badges';
+
+  /// `/health`: saving workouts to Apple Health or Health Connect.
+  static const String health = '/health';
 
   /// `/home-workout`: exercises doable with the equipment owned at home.
   static const String homeWorkout = '/home-workout';
@@ -213,6 +223,14 @@ final routerProvider = Provider<GoRouter>((ref) {
         builder: (context, state) => const RemindersScreen(),
       ),
       GoRoute(
+        path: AppRoutes.badges,
+        builder: (context, state) => const BadgesScreen(),
+      ),
+      GoRoute(
+        path: AppRoutes.health,
+        builder: (context, state) => const HealthSyncScreen(),
+      ),
+      GoRoute(
         path: AppRoutes.homeWorkout,
         builder: (context, state) => const HomeWorkoutScreen(),
       ),
@@ -221,9 +239,13 @@ final routerProvider = Provider<GoRouter>((ref) {
         builder: (context, state) => const HomeEquipmentScreen(),
       ),
       StatefulShellRoute.indexedStack(
-        // Reminders are kept scheduled while the app is in use.
-        builder: (context, state, shell) =>
-            ReminderHost(child: MainShell(navigationShell: shell)),
+        // While the app is in use: reminders stay scheduled, the home-screen
+        // widget and the health app stay up to date.
+        builder: (context, state, shell) => ReminderHost(
+          child: GoalWidgetHost(
+            child: HealthSyncHost(child: MainShell(navigationShell: shell)),
+          ),
+        ),
         branches: [
           _branch(AppRoutes.home, (_) => const HomeScreen()),
           _branch(AppRoutes.explore, (_) => const ExploreScreen()),

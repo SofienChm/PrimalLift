@@ -668,5 +668,82 @@
   "remindersNoDays": "Pick at least one day.",
   "remindersPermissionDenied": "Notifications are blocked for PrimalLift. Allow them in your phone settings to get reminders.",
   "reminderNotificationTitle": "Time to train",
-  "reminderNotificationBody": "Your workout is waiting for you."
+  "reminderNotificationBody": "Your workout is waiting for you.",
+  "badgesTitle": "Badges",
+  "badgesSummary": "{earned} of {total} earned",
+  "@badgesSummary": {
+    "placeholders": {
+      "earned": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "badgesIntro": "Earn a badge each time you reach a number of training days. A training day is any day with at least one logged set.",
+  "badgeWorkoutTitle": "{count, plural, =1{First workout} other{{count} workouts}}",
+  "@badgeWorkoutTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "badgeEarnedOn": "Earned on {date}",
+  "@badgeEarnedOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "badgeProgress": "{done} / {total} training days",
+  "@badgeProgress": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "healthAppleHealth": "Apple Health",
+  "healthHealthConnect": "Health Connect",
+  "healthIntro": "Save each day you train as a strength workout in {app}. PrimalLift only adds workouts: it never reads your health data.",
+  "@healthIntro": {
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "healthSwitch": "Save my workouts",
+  "healthTimesNote": "PrimalLift does not time your sessions: a workout runs from your first to your last saved exercise of the day. Only today's training is saved, not past days.",
+  "healthOn": "On",
+  "healthOff": "Off",
+  "healthDenied": "{app} did not allow PrimalLift to save workouts. You can change this in {app}.",
+  "@healthDenied": {
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "healthNeedsInstall": "Install or update Health Connect to save your workouts.",
+  "healthInstall": "Get Health Connect",
+  "healthUnsupported": "Not available on this phone.",
+  "healthWorkoutTitle": "PrimalLift workout",
+  "widgetProgress": "{days} / {goal} days this week",
+  "@widgetProgress": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      },
+      "goal": {
+        "type": "int"
+      }
+    }
+  }
 }

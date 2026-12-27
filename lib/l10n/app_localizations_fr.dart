@@ -1189,4 +1189,84 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get reminderNotificationBody => 'Votre séance vous attend.';
+
+  @override
+  String get badgesTitle => 'Badges';
+
+  @override
+  String badgesSummary(int earned, int total) {
+    return '$earned sur $total obtenus';
+  }
+
+  @override
+  String get badgesIntro =>
+      'Gagnez un badge chaque fois que vous atteignez un nombre de jours d\'entraînement. Un jour d\'entraînement est un jour avec au moins une série enregistrée.';
+
+  @override
+  String badgeWorkoutTitle(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count séances',
+      one: 'Première séance',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String badgeEarnedOn(String date) {
+    return 'Obtenu le $date';
+  }
+
+  @override
+  String badgeProgress(int done, int total) {
+    return '$done / $total jours d\'entraînement';
+  }
+
+  @override
+  String get healthAppleHealth => 'Apple Santé';
+
+  @override
+  String get healthHealthConnect => 'Santé Connect';
+
+  @override
+  String healthIntro(String app) {
+    return 'Enregistrez chaque jour d\'entraînement comme une séance de musculation dans $app. PrimalLift ajoute seulement des séances : il ne lit jamais vos données de santé.';
+  }
+
+  @override
+  String get healthSwitch => 'Enregistrer mes séances';
+
+  @override
+  String get healthTimesNote =>
+      'PrimalLift ne chronomètre pas vos séances : une séance va de votre premier à votre dernier exercice enregistré de la journée. Seul l\'entraînement du jour est enregistré, pas les jours passés.';
+
+  @override
+  String get healthOn => 'Activé';
+
+  @override
+  String get healthOff => 'Désactivé';
+
+  @override
+  String healthDenied(String app) {
+    return '$app n\'a pas autorisé PrimalLift à enregistrer des séances. Vous pouvez le modifier dans $app.';
+  }
+
+  @override
+  String get healthNeedsInstall =>
+      'Installez ou mettez à jour Santé Connect pour enregistrer vos séances.';
+
+  @override
+  String get healthInstall => 'Obtenir Santé Connect';
+
+  @override
+  String get healthUnsupported => 'Non disponible sur ce téléphone.';
+
+  @override
+  String get healthWorkoutTitle => 'Séance PrimalLift';
+
+  @override
+  String widgetProgress(int days, int goal) {
+    return '$days / $goal jours cette semaine';
+  }
 }

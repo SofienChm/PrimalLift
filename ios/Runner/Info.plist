@@ -38,6 +38,10 @@
 		<false/>
 		<key>NSCameraUsageDescription</key>
 		<string>PrimalLift uses the camera so you can take your profile photo.</string>
+		<key>NSHealthShareUsageDescription</key>
+		<string>PrimalLift does not read your health data. It only saves your completed workouts to Apple Health when you turn this on.</string>
+		<key>NSHealthUpdateUsageDescription</key>
+		<string>PrimalLift saves each day you train as a strength workout in Apple Health when you turn this on.</string>
 		<key>NSPhotoLibraryUsageDescription</key>
 		<string>PrimalLift opens your photos so you can choose your profile photo.</string>
 		<key>UIApplicationSupportsIndirectInputEvents</key>

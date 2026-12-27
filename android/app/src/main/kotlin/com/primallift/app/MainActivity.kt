@@ -1,5 +1,7 @@
-﻿package com.primallift.app
+package com.primallift.app
 
-import io.flutter.embedding.android.FlutterActivity
+import io.flutter.embedding.android.FlutterFragmentActivity
 
-class MainActivity : FlutterActivity()
+// FlutterFragmentActivity: the health plugin asks Health Connect for
+// permissions with registerForActivityResult, which needs it.
+class MainActivity : FlutterFragmentActivity()

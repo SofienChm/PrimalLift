@@ -7,10 +7,12 @@ import 'package:primallift/features/auth/presentation/auth_providers.dart';
 import 'package:primallift/features/profile/domain/user_profile.dart';
 import 'package:primallift/features/profile/presentation/profile_providers.dart';
 import 'package:primallift/features/settings/presentation/settings_providers.dart';
+import 'package:primallift/features/workouts/presentation/workout_log_providers.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../../helpers/fake_telemetry_gateway.dart';
 import '../auth/fake_auth_repository.dart';
+import '../workouts/fake_workout_repository.dart';
 import 'fake_profile_photo_store.dart';
 
 Future<ProviderContainer> _pumpYouTab(
@@ -28,6 +30,8 @@ Future<ProviderContainer> _pumpYouTab(
     overrides: [
       sharedPreferencesProvider.overrideWithValue(prefs),
       telemetryGatewayProvider.overrideWithValue(FakeTelemetryGateway()),
+      // Badges read the training days: no database in widget tests.
+      workoutRepositoryProvider.overrideWithValue(FakeWorkoutRepository()),
       authRepositoryProvider.overrideWithValue(
         FakeAuthRepository(initial: user),
       ),
@@ -101,8 +105,18 @@ void main() {
         .save(const UserProfile(weightKg: 100));
     await tester.pumpAndSettle();
 
+    // Below the Training card: bring it on screen, then back to the stats.
+    await tester.ensureVisible(find.text('lb'));
+    await tester.pumpAndSettle();
     await tester.tap(find.text('lb'));
     await tester.pumpAndSettle();
+    await tester.scrollUntilVisible(
+      find.text('220.5'),
+      -300,
+      scrollable: find
+          .ancestor(of: find.text('lb'), matching: find.byType(Scrollable))
+          .first,
+    );
 
     expect(find.text('220.5'), findsOneWidget);
   });

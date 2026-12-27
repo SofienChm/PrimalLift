@@ -4,13 +4,16 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:primallift/core/widgets/option_sheet.dart';
+import 'package:primallift/features/achievements/presentation/badge_providers.dart';
+import 'package:primallift/features/health_sync/domain/health_workout.dart';
+import 'package:primallift/features/health_sync/presentation/health_sync_providers.dart';
 import 'package:primallift/features/notifications/presentation/reminder_providers.dart';
 import 'package:primallift/features/profile/presentation/widgets/settings_card.dart';
 import 'package:primallift/features/settings/presentation/settings_providers.dart';
 import 'package:primallift/features/workouts/domain/weekly_goal.dart';
 import 'package:primallift/l10n/app_localizations.dart';
 
-/// You tab: weekly goal and workout reminders.
+/// You tab: weekly goal, reminders, badges and the health app.
 class TrainingCard extends ConsumerWidget {
   const TrainingCard({super.key});
 
@@ -19,6 +22,10 @@ class TrainingCard extends ConsumerWidget {
     final l10n = AppLocalizations.of(context);
     final goal = ref.watch(settingsProvider.select((s) => s.weeklyGoal));
     final reminders = ref.watch(reminderSettingsProvider);
+    final badges = ref.watch(workoutBadgesProvider);
+    final health = ref.watch(healthAvailabilityProvider).value;
+    final showHealth =
+        health != null && health != HealthAvailability.unsupported;
 
     Future<void> pickGoal() async {
       final picked = await showOptionSheet<int>(
@@ -50,6 +57,24 @@ class TrainingCard extends ConsumerWidget {
           subtitle: reminderSummary(context, reminders),
           onTap: () => unawaited(context.push('/reminders')),
         ),
+        SettingsTile(
+          icon: Icons.military_tech_rounded,
+          title: l10n.badgesTitle,
+          subtitle: l10n.badgesSummary(
+            badges.where((b) => b.earned).length,
+            badges.length,
+          ),
+          onTap: () => unawaited(context.push('/badges')),
+        ),
+        if (showHealth)
+          SettingsTile(
+            icon: Icons.favorite_rounded,
+            title: healthAppName(context),
+            subtitle: ref.watch(healthSyncProvider)
+                ? l10n.healthOn
+                : l10n.healthOff,
+            onTap: () => unawaited(context.push('/health')),
+          ),
       ],
     );
   }

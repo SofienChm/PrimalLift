@@ -27,13 +27,6 @@ final weekSetsProvider = StreamProvider<List<WorkoutSet>>((ref) {
       .watchRange(uid, week.first, week.last);
 });
 
-/// Every day the user trained, live-updated.
-final trainingDaysProvider = StreamProvider<Set<DateTime>>((ref) {
-  final uid = ref.watch(currentUserIdProvider);
-  if (uid == null) return Stream.value(const {});
-  return ref.watch(workoutRepositoryProvider).watchTrainingDays(uid);
-});
-
 /// The weekly goal and streak. Until the first query answers, it counts no
 /// training day rather than waiting: the local database answers at once.
 final goalProgressProvider = Provider<GoalProgress>(

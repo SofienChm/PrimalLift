@@ -1,0 +1,44 @@
+# iOS: Apple Health and the home-screen widget
+
+Status: **code written, not enabled on iOS yet.** Both need Apple capabilities that the current App Store provisioning profile does not have; turning them on in the project before the profile is renewed makes the TestFlight build fail at signing. Android needs none of this and works now.
+
+Needs a Mac with Xcode, and the Apple Developer account. Never revoke or replace the shared Apple Distribution certificate (other apps use it): only the PrimalLift App IDs and profiles change.
+
+## 1. Apple Developer portal
+
+1. **Identifiers > App Groups**: register `group.com.primallift.app`.
+2. **Identifiers > `com.primallift.app`**: enable **HealthKit** and **App Groups** (select `group.com.primallift.app`).
+3. **Identifiers > new App ID** `com.primallift.app.GoalWidget` (the widget extension): enable **App Groups** (same group).
+4. **Profiles**:
+   - Edit the PrimalLift App Store profile (`com.primallift.app`) and re-generate it, so it includes the new capabilities. Download it.
+   - Create an App Store profile for `com.primallift.app.GoalWidget`, with the same distribution certificate. Download it.
+
+## 2. Xcode (open `ios/Runner.xcworkspace`)
+
+1. **Runner target > Signing & Capabilities**: add **HealthKit** and **App Groups** (`group.com.primallift.app`). Xcode creates `Runner/Runner.entitlements`; it must match `ios/Runner/Runner.entitlements.pending` (delete the `.pending` file afterwards).
+2. **File > New > Target > Widget Extension**, product name `PrimalLiftWidget`, bundle id `com.primallift.app.GoalWidget`, no Live Activity, no configuration intent. Minimum deployment: iOS 15.
+3. Replace the generated Swift file(s) with `ios/PrimalLiftWidget/PrimalLiftGoalWidget.swift`; use `ios/PrimalLiftWidget/PrimalLiftWidget.entitlements` as the extension's entitlements (App Groups capability).
+4. Keep the extension iPhone-only (`TARGETED_DEVICE_FAMILY = 1`), like the app.
+5. Build and run on an iPhone: add the widget, open the app, log a set, check the widget.
+
+## 3. Dart
+
+In `lib/features/health_sync/data/health_package_gateway.dart`, set `healthKitEnabled = true`. Until then Apple Health is hidden in You > Training on iOS.
+
+## 4. CI (`.github/workflows/ios-testflight.yml`)
+
+The workflow installs one provisioning profile (`BUILD_PROVISION_PROFILE_BASE64`). With the extension it needs two:
+
+1. Update secret `BUILD_PROVISION_PROFILE_BASE64` with the re-generated app profile.
+2. Add secret `WIDGET_PROVISION_PROFILE_BASE64` (the extension's profile, base64).
+3. Install the second profile like the first, and list both in `ExportOptions.plist` under `provisioningProfiles` (`com.primallift.app` and `com.primallift.app.GoalWidget`). The step that forces `PROVISIONING_PROFILE_SPECIFIER` on every target must set the extension's own profile on the extension target.
+
+## 5. App Store Connect
+
+- App privacy: declare **Fitness** data written to HealthKit (not collected by us: it stays on the device).
+- Review notes: explain that PrimalLift only writes workouts to Apple Health, after the user turns it on in You > Training.
+
+## Android (already enabled, for reference)
+
+- Play Console > App content > **Health apps** declaration: PrimalLift writes exercise sessions (`WRITE_EXERCISE`) to Health Connect, nothing else.
+- Health Connect links to the privacy policy through `HealthPrivacyActivity`; its URL is `privacy_policy_url` in `android/app/src/main/res/values/strings.xml`, a placeholder like `LegalLinks.privacyPolicy`: replace both before release.

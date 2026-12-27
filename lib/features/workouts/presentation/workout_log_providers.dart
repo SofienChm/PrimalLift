@@ -24,6 +24,13 @@ final currentUserIdProvider = Provider<String?>(
 );
 
 /// Exercises logged on the day selected in the calendar, live-updated.
+/// Every day (local midnight) the user trained, live-updated.
+final trainingDaysProvider = StreamProvider<Set<DateTime>>((ref) {
+  final uid = ref.watch(currentUserIdProvider);
+  if (uid == null) return Stream.value(const {});
+  return ref.watch(workoutRepositoryProvider).watchTrainingDays(uid);
+});
+
 final daySessionsProvider = StreamProvider<List<ExerciseSession>>((ref) {
   final uid = ref.watch(currentUserIdProvider);
   if (uid == null) return Stream.value(const []);
