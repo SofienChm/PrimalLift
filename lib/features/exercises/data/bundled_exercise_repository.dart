@@ -30,7 +30,7 @@ class BundledExerciseRepository implements ExerciseRepository {
   Future<List<Exercise>> getAll() async {
     final cached = _cache;
     if (cached != null) return cached;
-    final raw = await _bundle.loadString(assetPath);
+    final raw = await _loadText(assetPath);
     final json = jsonDecode(raw) as Map<String, dynamic>;
     final items = (json['exercises'] as List<dynamic>)
         .map((e) => Exercise.fromJson(e as Map<String, dynamic>))
@@ -42,7 +42,7 @@ class BundledExerciseRepository implements ExerciseRepository {
   Future<Map<String, ExerciseGuide>> getGuides() async {
     final cached = _guides;
     if (cached != null) return cached;
-    final raw = await _bundle.loadString(guidesPath);
+    final raw = await _loadText(guidesPath);
     final json = jsonDecode(raw) as Map<String, dynamic>;
     final guides = (json['guides'] as Map<String, dynamic>).map(
       (id, g) =>
@@ -50,4 +50,10 @@ class BundledExerciseRepository implements ExerciseRepository {
     );
     return _guides = guides;
   }
+
+  /// Decodes on this isolate: `loadString` moves files over 50 KB to a
+  /// background isolate, which costs more than decoding them here and never
+  /// completes in widget tests. Results are cached by the repository.
+  Future<String> _loadText(String path) async =>
+      utf8.decode((await _bundle.load(path)).buffer.asUint8List());
 }

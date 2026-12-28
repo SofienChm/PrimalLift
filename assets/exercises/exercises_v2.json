@@ -1742,6 +1742,3348 @@
       "equipment": [
         "gym"
       ]
+    },
+    {
+      "id": "back-squat-rear-view",
+      "name": {
+        "en": "Barbell Back Squat (Rear View)",
+        "fr": "Squat barre (vue de dos)"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "back-squat",
+      "name": {
+        "en": "Barbell Back Squat",
+        "fr": "Squat barre"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "low-bar-squat",
+      "name": {
+        "en": "Low-Bar Barbell Squat",
+        "fr": "Squat barre basse"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "barbell-lunge",
+      "name": {
+        "en": "Barbell Lunge",
+        "fr": "Fentes barre"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "barbell-full-squat",
+      "name": {
+        "en": "Barbell Full Squat",
+        "fr": "Squat complet barre"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "barbell-sumo-squat",
+      "name": {
+        "en": "Barbell Sumo Squat",
+        "fr": "Squat sumo barre"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "dumbbell-sumo-squat-handle",
+      "name": {
+        "en": "Dumbbell Sumo Squat (Handle Grip)",
+        "fr": "Squat sumo haltère (prise poignée)"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": [
+        "dumbbells"
+      ]
+    },
+    {
+      "id": "dumbbell-bench-squat",
+      "name": {
+        "en": "Dumbbell Bench Squat",
+        "fr": "Squat sur banc haltères"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ]
+    },
+    {
+      "id": "dumbbell-bulgarian-split-squat",
+      "name": {
+        "en": "Dumbbell Bulgarian Split Squat",
+        "fr": "Squat bulgare haltères"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ]
+    },
+    {
+      "id": "forward-lunge",
+      "name": {
+        "en": "Dumbbell Forward Lunge",
+        "fr": "Fentes avant haltères"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": [
+        "dumbbells"
+      ]
+    },
+    {
+      "id": "dumbbell-plyo-squat",
+      "name": {
+        "en": "Dumbbell Plyo Squat",
+        "fr": "Squat sauté haltère"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": [
+        "dumbbells"
+      ]
+    },
+    {
+      "id": "dumbbell-reverse-lunge",
+      "name": {
+        "en": "Dumbbell Reverse Lunge",
+        "fr": "Fentes arrière haltères"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": [
+        "dumbbells"
+      ]
+    },
+    {
+      "id": "rear-foot-elevated-split-squat",
+      "name": {
+        "en": "Rear-Foot-Elevated Split Squat",
+        "fr": "Fente pied arrière surélevé"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ]
+    },
+    {
+      "id": "split-squat",
+      "name": {
+        "en": "Dumbbell Split Squat",
+        "fr": "Fente statique haltères"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": [
+        "dumbbells"
+      ]
+    },
+    {
+      "id": "dumbbell-squat",
+      "name": {
+        "en": "Dumbbell Squat",
+        "fr": "Squat haltères"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": [
+        "dumbbells"
+      ]
+    },
+    {
+      "id": "dumbbell-sumo-squat",
+      "name": {
+        "en": "Dumbbell Sumo Squat",
+        "fr": "Squat sumo haltère"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": [
+        "dumbbells"
+      ]
+    },
+    {
+      "id": "walking-lunge",
+      "name": {
+        "en": "Dumbbell Walking Lunge",
+        "fr": "Fentes marchées haltères"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": [
+        "dumbbells"
+      ]
+    },
+    {
+      "id": "jump-squat",
+      "name": {
+        "en": "Jump Squat",
+        "fr": "Squat sauté"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": []
+    },
+    {
+      "id": "kettlebell-goblet-squat",
+      "name": {
+        "en": "Kettlebell Goblet Squat",
+        "fr": "Squat gobelet kettlebell"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": [
+        "kettlebell"
+      ]
+    },
+    {
+      "id": "plate-loaded-leg-extension",
+      "name": {
+        "en": "Plate-Loaded Leg Extension",
+        "fr": "Leg extension machine à disques"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "single-leg-press",
+      "name": {
+        "en": "Single-Leg Press",
+        "fr": "Presse à cuisses unilatérale"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "leg-extension-2",
+      "name": {
+        "en": "Leg Extension (Variation 2)",
+        "fr": "Leg extension (variante 2)"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "single-leg-extension",
+      "name": {
+        "en": "Single-Leg Extension",
+        "fr": "Leg extension unilatéral"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "leg-extension-3",
+      "name": {
+        "en": "Leg Extension (Variation 3)",
+        "fr": "Leg extension (variante 3)"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "seated-leg-press-2",
+      "name": {
+        "en": "Seated Leg Press (Variation 2)",
+        "fr": "Presse assise (variante 2)"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "seated-leg-press",
+      "name": {
+        "en": "Seated Leg Press",
+        "fr": "Presse assise"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "plate-loaded-single-leg-extension",
+      "name": {
+        "en": "Plate-Loaded Single-Leg Extension",
+        "fr": "Leg extension unilatéral machine à disques"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "pistol-squat",
+      "name": {
+        "en": "Pistol Squat",
+        "fr": "Pistol squat"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": []
+    },
+    {
+      "id": "sissy-squat",
+      "name": {
+        "en": "Sissy Squat",
+        "fr": "Sissy squat"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": []
+    },
+    {
+      "id": "leg-press-2",
+      "name": {
+        "en": "Leg Press (Variation 2)",
+        "fr": "Presse à cuisses (variante 2)"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "narrow-stance-leg-press",
+      "name": {
+        "en": "Narrow-Stance Leg Press",
+        "fr": "Presse à cuisses pieds serrés"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "wide-stance-leg-press",
+      "name": {
+        "en": "Wide-Stance Leg Press",
+        "fr": "Presse à cuisses pieds écartés"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "wide-stance-leg-press-2",
+      "name": {
+        "en": "Wide-Stance Leg Press (Variation 2)",
+        "fr": "Presse à cuisses pieds écartés (variante 2)"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "hack-squat",
+      "name": {
+        "en": "Hack Squat",
+        "fr": "Hack squat"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "wide-hack-squat",
+      "name": {
+        "en": "Wide-Stance Hack Squat",
+        "fr": "Hack squat pieds écartés"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "smith-chair-squat",
+      "name": {
+        "en": "Smith Machine Chair Squat",
+        "fr": "Squat chaise à la Smith"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "smith-squat",
+      "name": {
+        "en": "Smith Machine Squat",
+        "fr": "Squat à la Smith"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "smith-low-bar-squat",
+      "name": {
+        "en": "Smith Machine Low-Bar Squat",
+        "fr": "Squat barre basse à la Smith"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "smith-bulgarian-split-squat",
+      "name": {
+        "en": "Smith Machine Bulgarian Split Squat",
+        "fr": "Squat bulgare à la Smith"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "smith-split-squat",
+      "name": {
+        "en": "Smith Machine Split Squat",
+        "fr": "Fente à la Smith"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "standing-balance-quad-stretch",
+      "name": {
+        "en": "Standing Quad Stretch (Balance)",
+        "fr": "Étirement quadriceps debout (équilibre)"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": []
+    },
+    {
+      "id": "standing-quad-stretch",
+      "name": {
+        "en": "Standing Quad Stretch (Wall)",
+        "fr": "Étirement quadriceps debout (au mur)"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": []
+    },
+    {
+      "id": "bodyweight-sumo-squat",
+      "name": {
+        "en": "Bodyweight Sumo Squat",
+        "fr": "Squat sumo au poids du corps"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": []
+    },
+    {
+      "id": "trap-bar-deadlift",
+      "name": {
+        "en": "Trap Bar Deadlift",
+        "fr": "Soulevé de terre trap bar"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "bodyweight-walking-lunge",
+      "name": {
+        "en": "Walking Lunge",
+        "fr": "Fentes marchées"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": []
+    },
+    {
+      "id": "weighted-lunge-stretch",
+      "name": {
+        "en": "Weighted Lunge Stretch",
+        "fr": "Étirement en fente lestée"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "assisted-triceps-dip",
+      "name": {
+        "en": "Assisted Triceps Dip (Machine)",
+        "fr": "Dips triceps assistés à la machine"
+      },
+      "primaryMuscle": "triceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "close-grip-bench-press",
+      "name": {
+        "en": "Close-Grip Bench Press",
+        "fr": "Développé couché prise serrée"
+      },
+      "primaryMuscle": "triceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "incline-skull-crusher",
+      "name": {
+        "en": "Incline Skull Crusher",
+        "fr": "Barre au front inclinée"
+      },
+      "primaryMuscle": "triceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "jm-press",
+      "name": {
+        "en": "JM Press",
+        "fr": "JM press"
+      },
+      "primaryMuscle": "triceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "skull-crusher",
+      "name": {
+        "en": "Barbell Skull Crusher",
+        "fr": "Barre au front"
+      },
+      "primaryMuscle": "triceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "bench-dip-straight-legs",
+      "name": {
+        "en": "Bench Dip (Legs Straight)",
+        "fr": "Dips sur banc (jambes tendues)"
+      },
+      "primaryMuscle": "triceps",
+      "equipment": [
+        "bench"
+      ]
+    },
+    {
+      "id": "alternate-overhead-cable-extension",
+      "name": {
+        "en": "Alternating Overhead Cable Extension",
+        "fr": "Extension triceps alternée à la poulie"
+      },
+      "primaryMuscle": "triceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "overhead-cable-extension",
+      "name": {
+        "en": "Overhead Cable Extension",
+        "fr": "Extension triceps au-dessus de la tête à la poulie"
+      },
+      "primaryMuscle": "triceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "cable-triceps-kickback",
+      "name": {
+        "en": "Cable Triceps Kickback",
+        "fr": "Kickback triceps à la poulie"
+      },
+      "primaryMuscle": "triceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "single-arm-side-pushdown",
+      "name": {
+        "en": "One-Arm Side Pushdown",
+        "fr": "Extension triceps unilatérale de côté"
+      },
+      "primaryMuscle": "triceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "single-arm-pushdown",
+      "name": {
+        "en": "Single-Arm Pushdown",
+        "fr": "Extension triceps unilatérale à la poulie"
+      },
+      "primaryMuscle": "triceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "bar-overhead-cable-extension",
+      "name": {
+        "en": "Overhead Cable Extension (Bar)",
+        "fr": "Extension triceps poulie au-dessus de la tête (barre)"
+      },
+      "primaryMuscle": "triceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "rope-overhead-extension-low-pulley",
+      "name": {
+        "en": "Overhead Rope Extension (Low Pulley)",
+        "fr": "Extension triceps à la corde (poulie basse)"
+      },
+      "primaryMuscle": "triceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "rope-pushdown",
+      "name": {
+        "en": "Rope Pushdown",
+        "fr": "Extension triceps à la corde"
+      },
+      "primaryMuscle": "triceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "cable-rear-drive",
+      "name": {
+        "en": "Cable Rear Drive",
+        "fr": "Rear drive à la poulie"
+      },
+      "primaryMuscle": "triceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "reverse-grip-pushdown",
+      "name": {
+        "en": "Reverse-Grip Pushdown",
+        "fr": "Extension triceps prise inversée"
+      },
+      "primaryMuscle": "triceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "rope-overhead-cable-extension",
+      "name": {
+        "en": "Rope Overhead Cable Extension",
+        "fr": "Extension triceps à la corde au-dessus de la tête"
+      },
+      "primaryMuscle": "triceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "single-arm-rope-pushdown",
+      "name": {
+        "en": "One-Arm Rope Pushdown",
+        "fr": "Extension triceps unilatérale à la corde"
+      },
+      "primaryMuscle": "triceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "cross-body-cable-extension",
+      "name": {
+        "en": "Cross-Body Cable Extension",
+        "fr": "Extension triceps croisée à la poulie"
+      },
+      "primaryMuscle": "triceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "single-arm-overhand-pushdown",
+      "name": {
+        "en": "One-Arm Overhand Pushdown",
+        "fr": "Extension triceps unilatérale prise pronation"
+      },
+      "primaryMuscle": "triceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "single-arm-cable-extension",
+      "name": {
+        "en": "One-Arm Cable Extension",
+        "fr": "Extension triceps unilatérale debout à la poulie"
+      },
+      "primaryMuscle": "triceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "ez-bar-pushdown",
+      "name": {
+        "en": "Pushdown (EZ Bar)",
+        "fr": "Extension triceps à la poulie (barre EZ)"
+      },
+      "primaryMuscle": "triceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "v-bar-pushdown",
+      "name": {
+        "en": "Pushdown (V-Bar)",
+        "fr": "Extension triceps à la poulie (poignée en V)"
+      },
+      "primaryMuscle": "triceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "close-grip-push-up",
+      "name": {
+        "en": "Close-Grip Push-up",
+        "fr": "Pompes mains serrées"
+      },
+      "primaryMuscle": "triceps",
+      "equipment": []
+    },
+    {
+      "id": "diamond-push-up",
+      "name": {
+        "en": "Diamond Push-up",
+        "fr": "Pompes diamant"
+      },
+      "primaryMuscle": "triceps",
+      "equipment": []
+    },
+    {
+      "id": "chair-dip",
+      "name": {
+        "en": "Chair Dip",
+        "fr": "Dips sur chaise"
+      },
+      "primaryMuscle": "triceps",
+      "equipment": [
+        "bench"
+      ]
+    },
+    {
+      "id": "dumbbell-close-grip-press",
+      "name": {
+        "en": "Dumbbell Close-Grip Press",
+        "fr": "Développé serré haltères"
+      },
+      "primaryMuscle": "triceps",
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ]
+    },
+    {
+      "id": "dumbbell-kickback",
+      "name": {
+        "en": "Dumbbell Kickback",
+        "fr": "Kickback triceps haltère"
+      },
+      "primaryMuscle": "triceps",
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ]
+    },
+    {
+      "id": "floor-skull-crusher",
+      "name": {
+        "en": "Dumbbell Floor Skull Crusher",
+        "fr": "Extension triceps au sol haltères"
+      },
+      "primaryMuscle": "triceps",
+      "equipment": [
+        "dumbbells"
+      ]
+    },
+    {
+      "id": "single-arm-lying-extension",
+      "name": {
+        "en": "One-Arm Lying Dumbbell Extension",
+        "fr": "Extension triceps couché unilatérale"
+      },
+      "primaryMuscle": "triceps",
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ]
+    },
+    {
+      "id": "dumbbell-skull-crusher",
+      "name": {
+        "en": "Dumbbell Skull Crusher",
+        "fr": "Extension triceps couché haltères"
+      },
+      "primaryMuscle": "triceps",
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ]
+    },
+    {
+      "id": "single-arm-overhead-extension",
+      "name": {
+        "en": "One-Arm Overhead Dumbbell Extension",
+        "fr": "Extension triceps unilatérale haltère"
+      },
+      "primaryMuscle": "triceps",
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ]
+    },
+    {
+      "id": "seated-overhead-dumbbell-extension",
+      "name": {
+        "en": "Seated Overhead Dumbbell Extension",
+        "fr": "Extension triceps haltère assis"
+      },
+      "primaryMuscle": "triceps",
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ]
+    },
+    {
+      "id": "supported-overhead-dumbbell-extension",
+      "name": {
+        "en": "Seated Overhead Extension (Back Support)",
+        "fr": "Extension triceps haltère assis (dossier)"
+      },
+      "primaryMuscle": "triceps",
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ]
+    },
+    {
+      "id": "standing-dumbbell-kickback",
+      "name": {
+        "en": "Standing Dumbbell Kickback",
+        "fr": "Kickback triceps haltères debout"
+      },
+      "primaryMuscle": "triceps",
+      "equipment": [
+        "dumbbells"
+      ]
+    },
+    {
+      "id": "standing-single-arm-overhead-extension",
+      "name": {
+        "en": "Standing One-Arm Overhead Extension",
+        "fr": "Extension triceps unilatérale debout"
+      },
+      "primaryMuscle": "triceps",
+      "equipment": [
+        "dumbbells"
+      ]
+    },
+    {
+      "id": "overhead-dumbbell-extension",
+      "name": {
+        "en": "Overhead Dumbbell Extension",
+        "fr": "Extension triceps haltère au-dessus de la tête"
+      },
+      "primaryMuscle": "triceps",
+      "equipment": [
+        "dumbbells"
+      ]
+    },
+    {
+      "id": "ez-bar-skull-crusher",
+      "name": {
+        "en": "EZ-Bar Skull Crusher",
+        "fr": "Barre au front (EZ)"
+      },
+      "primaryMuscle": "triceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "machine-dip",
+      "name": {
+        "en": "Seated Dip Machine",
+        "fr": "Dips à la machine"
+      },
+      "primaryMuscle": "triceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "plate-loaded-dip",
+      "name": {
+        "en": "Plate-Loaded Dip Machine",
+        "fr": "Dips machine à disques"
+      },
+      "primaryMuscle": "triceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "machine-triceps-extension",
+      "name": {
+        "en": "Machine Triceps Extension",
+        "fr": "Extension triceps à la machine"
+      },
+      "primaryMuscle": "triceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "machine-triceps-extension-handles",
+      "name": {
+        "en": "Machine Triceps Extension (Handles)",
+        "fr": "Extension triceps à la machine (poignées)"
+      },
+      "primaryMuscle": "triceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "seated-triceps-extension-machine",
+      "name": {
+        "en": "Seated Triceps Extension Machine",
+        "fr": "Extension triceps assis à la machine"
+      },
+      "primaryMuscle": "triceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "smith-close-grip-press",
+      "name": {
+        "en": "Smith Machine Close-Grip Press",
+        "fr": "Développé prise serrée à la Smith"
+      },
+      "primaryMuscle": "triceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "triceps-dip",
+      "name": {
+        "en": "Parallel Bar Dip",
+        "fr": "Dips barres parallèles"
+      },
+      "primaryMuscle": "triceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "weighted-dip",
+      "name": {
+        "en": "Weighted Dip",
+        "fr": "Dips lestés"
+      },
+      "primaryMuscle": "triceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "behind-back-finger-curl",
+      "name": {
+        "en": "Behind-the-Back Barbell Finger Curl",
+        "fr": "Curl des doigts barre derrière le dos"
+      },
+      "primaryMuscle": "forearms",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "over-bench-barbell-reverse-wrist-curl",
+      "name": {
+        "en": "Barbell Reverse Wrist Curl (Over Bench)",
+        "fr": "Curl poignets inversé barre (sur banc)"
+      },
+      "primaryMuscle": "forearms",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "over-bench-barbell-wrist-curl",
+      "name": {
+        "en": "Barbell Wrist Curl (Over Bench)",
+        "fr": "Curl poignets barre (sur banc)"
+      },
+      "primaryMuscle": "forearms",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "barbell-reverse-wrist-curl",
+      "name": {
+        "en": "Seated Barbell Reverse Wrist Curl",
+        "fr": "Curl poignets inversé barre assis"
+      },
+      "primaryMuscle": "forearms",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "reverse-curl",
+      "name": {
+        "en": "Reverse Barbell Curl",
+        "fr": "Curl inversé barre"
+      },
+      "primaryMuscle": "forearms",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "behind-back-wrist-curl",
+      "name": {
+        "en": "Behind-the-Back Barbell Wrist Curl",
+        "fr": "Curl poignets barre derrière le dos"
+      },
+      "primaryMuscle": "forearms",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "barbell-wrist-curl",
+      "name": {
+        "en": "Seated Barbell Wrist Curl",
+        "fr": "Curl poignets barre assis"
+      },
+      "primaryMuscle": "forearms",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "rope-hammer-curl",
+      "name": {
+        "en": "Rope Hammer Curl",
+        "fr": "Curl marteau à la corde"
+      },
+      "primaryMuscle": "forearms",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "cable-reverse-wrist-curl",
+      "name": {
+        "en": "Cable Reverse Wrist Curl",
+        "fr": "Curl poignets inversé à la poulie"
+      },
+      "primaryMuscle": "forearms",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "standing-rope-pulldown",
+      "name": {
+        "en": "Standing Rope Pulldown",
+        "fr": "Tirage à la corde debout"
+      },
+      "primaryMuscle": "forearms",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "cable-wrist-curl",
+      "name": {
+        "en": "Cable Wrist Curl",
+        "fr": "Curl poignets à la poulie"
+      },
+      "primaryMuscle": "forearms",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "dumbbell-behind-back-finger-curl",
+      "name": {
+        "en": "Behind-the-Back Dumbbell Finger Curl",
+        "fr": "Curl des doigts haltères derrière le dos"
+      },
+      "primaryMuscle": "forearms",
+      "equipment": [
+        "dumbbells"
+      ]
+    },
+    {
+      "id": "dumbbell-finger-curl",
+      "name": {
+        "en": "Seated Dumbbell Finger Curl",
+        "fr": "Curl des doigts haltères assis"
+      },
+      "primaryMuscle": "forearms",
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ]
+    },
+    {
+      "id": "single-arm-reverse-wrist-curl",
+      "name": {
+        "en": "One-Arm Reverse Wrist Curl",
+        "fr": "Curl poignet inversé unilatéral"
+      },
+      "primaryMuscle": "forearms",
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ]
+    },
+    {
+      "id": "over-bench-reverse-wrist-curl",
+      "name": {
+        "en": "Dumbbell Reverse Wrist Curl (Over Bench)",
+        "fr": "Curl poignets inversé haltères (sur banc)"
+      },
+      "primaryMuscle": "forearms",
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ]
+    },
+    {
+      "id": "over-bench-wrist-curl",
+      "name": {
+        "en": "Dumbbell Wrist Curl (Over Bench)",
+        "fr": "Curl poignets haltères (sur banc)"
+      },
+      "primaryMuscle": "forearms",
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ]
+    },
+    {
+      "id": "reverse-wrist-curl",
+      "name": {
+        "en": "Seated Dumbbell Reverse Wrist Curl",
+        "fr": "Curl poignets inversé haltères assis"
+      },
+      "primaryMuscle": "forearms",
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ]
+    },
+    {
+      "id": "forearm-pronation",
+      "name": {
+        "en": "Forearm Pronation",
+        "fr": "Pronation de l’avant-bras"
+      },
+      "primaryMuscle": "forearms",
+      "equipment": []
+    },
+    {
+      "id": "hand-gripper",
+      "name": {
+        "en": "Hand Gripper",
+        "fr": "Pince de préhension"
+      },
+      "primaryMuscle": "forearms",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "wrist-circles",
+      "name": {
+        "en": "Wrist Circles",
+        "fr": "Cercles de poignets"
+      },
+      "primaryMuscle": "forearms",
+      "equipment": []
+    },
+    {
+      "id": "wrist-roller",
+      "name": {
+        "en": "Wrist Roller",
+        "fr": "Rouleau de poignet"
+      },
+      "primaryMuscle": "forearms",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "partner-nordic-curl",
+      "name": {
+        "en": "Partner-Assisted Nordic Curl",
+        "fr": "Nordic curl avec partenaire"
+      },
+      "primaryMuscle": "hamstrings",
+      "equipment": []
+    },
+    {
+      "id": "partner-hamstring-stretch",
+      "name": {
+        "en": "Partner Hamstring Stretch",
+        "fr": "Étirement ischio-jambiers avec partenaire"
+      },
+      "primaryMuscle": "hamstrings",
+      "equipment": []
+    },
+    {
+      "id": "band-lying-leg-curl",
+      "name": {
+        "en": "Band Lying Leg Curl",
+        "fr": "Leg curl allongé avec élastique"
+      },
+      "primaryMuscle": "hamstrings",
+      "equipment": [
+        "resistanceBands"
+      ]
+    },
+    {
+      "id": "band-standing-leg-curl",
+      "name": {
+        "en": "Band Standing Leg Curl",
+        "fr": "Leg curl debout avec élastique"
+      },
+      "primaryMuscle": "hamstrings",
+      "equipment": [
+        "resistanceBands"
+      ]
+    },
+    {
+      "id": "good-morning",
+      "name": {
+        "en": "Good Morning",
+        "fr": "Good morning"
+      },
+      "primaryMuscle": "hamstrings",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "stiff-leg-deadlift",
+      "name": {
+        "en": "Stiff-Leg Deadlift",
+        "fr": "Soulevé de terre jambes tendues"
+      },
+      "primaryMuscle": "hamstrings",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "straight-leg-deadlift",
+      "name": {
+        "en": "Straight-Leg Deadlift (Bar Close to Legs)",
+        "fr": "Soulevé de terre jambes droites (barre près des jambes)"
+      },
+      "primaryMuscle": "hamstrings",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "cable-assisted-nordic-curl",
+      "name": {
+        "en": "Cable-Assisted Nordic Curl",
+        "fr": "Nordic curl assisté à la poulie"
+      },
+      "primaryMuscle": "hamstrings",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "dumbbell-leg-curl",
+      "name": {
+        "en": "Lying Dumbbell Leg Curl (Bench)",
+        "fr": "Leg curl allongé haltère (sur banc)"
+      },
+      "primaryMuscle": "hamstrings",
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ]
+    },
+    {
+      "id": "floor-dumbbell-leg-curl",
+      "name": {
+        "en": "Lying Dumbbell Leg Curl (Floor)",
+        "fr": "Leg curl allongé haltère (au sol)"
+      },
+      "primaryMuscle": "hamstrings",
+      "equipment": [
+        "dumbbells"
+      ]
+    },
+    {
+      "id": "dumbbell-swing",
+      "name": {
+        "en": "Dumbbell Swing",
+        "fr": "Swing haltère"
+      },
+      "primaryMuscle": "hamstrings",
+      "equipment": [
+        "dumbbells"
+      ]
+    },
+    {
+      "id": "glute-ham-raise",
+      "name": {
+        "en": "Glute-Ham Raise",
+        "fr": "Glute-ham raise"
+      },
+      "primaryMuscle": "hamstrings",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "lying-hamstring-stretch",
+      "name": {
+        "en": "Lying Hamstring Stretch (Hands)",
+        "fr": "Étirement ischio-jambiers allongé (mains)"
+      },
+      "primaryMuscle": "hamstrings",
+      "equipment": []
+    },
+    {
+      "id": "lying-hamstring-stretch-straight",
+      "name": {
+        "en": "Lying Hamstring Stretch (Leg Straight)",
+        "fr": "Étirement ischio-jambiers allongé (jambe tendue)"
+      },
+      "primaryMuscle": "hamstrings",
+      "equipment": []
+    },
+    {
+      "id": "machine-nordic-curl",
+      "name": {
+        "en": "Nordic Curl (Cable Station)",
+        "fr": "Nordic curl (station à poulie)"
+      },
+      "primaryMuscle": "hamstrings",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "kneeling-single-leg-curl",
+      "name": {
+        "en": "Kneeling Single-Leg Curl",
+        "fr": "Leg curl unilatéral à genoux"
+      },
+      "primaryMuscle": "hamstrings",
+      "equipment": []
+    },
+    {
+      "id": "kneeling-hamstring-stretch",
+      "name": {
+        "en": "Kneeling Hamstring Stretch (Toe Up)",
+        "fr": "Étirement ischio-jambiers à genou (pointe levée)"
+      },
+      "primaryMuscle": "hamstrings",
+      "equipment": []
+    },
+    {
+      "id": "stability-ball-leg-curl",
+      "name": {
+        "en": "Stability Ball Leg Curl",
+        "fr": "Leg curl sur ballon"
+      },
+      "primaryMuscle": "hamstrings",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "kneeling-leg-curl-machine",
+      "name": {
+        "en": "Kneeling Leg Curl Machine",
+        "fr": "Leg curl à genou à la machine"
+      },
+      "primaryMuscle": "hamstrings",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "single-leg-lying-leg-curl",
+      "name": {
+        "en": "Single-Leg Lying Leg Curl",
+        "fr": "Leg curl allongé unilatéral"
+      },
+      "primaryMuscle": "hamstrings",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "seated-leg-curl",
+      "name": {
+        "en": "Seated Leg Curl",
+        "fr": "Leg curl assis"
+      },
+      "primaryMuscle": "hamstrings",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "single-leg-seated-leg-curl",
+      "name": {
+        "en": "Single-Leg Seated Leg Curl",
+        "fr": "Leg curl assis unilatéral"
+      },
+      "primaryMuscle": "hamstrings",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "nordic-curl",
+      "name": {
+        "en": "Nordic Curl",
+        "fr": "Nordic curl"
+      },
+      "primaryMuscle": "hamstrings",
+      "equipment": []
+    },
+    {
+      "id": "sled-push",
+      "name": {
+        "en": "Sled Push",
+        "fr": "Poussée de traîneau"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "band-assisted-nordic-curl",
+      "name": {
+        "en": "Band-Assisted Nordic Curl",
+        "fr": "Nordic curl assisté avec élastique"
+      },
+      "primaryMuscle": "hamstrings",
+      "equipment": [
+        "resistanceBands"
+      ]
+    },
+    {
+      "id": "mini-band-leg-curl",
+      "name": {
+        "en": "Mini-Band Standing Leg Curl",
+        "fr": "Leg curl debout avec mini-bande"
+      },
+      "primaryMuscle": "hamstrings",
+      "equipment": [
+        "resistanceBands"
+      ]
+    },
+    {
+      "id": "hamstring-foam-roll",
+      "name": {
+        "en": "Hamstring Foam Roll",
+        "fr": "Rouleau de massage ischio-jambiers"
+      },
+      "primaryMuscle": "hamstrings",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "seated-hamstring-stretch",
+      "name": {
+        "en": "Seated Single-Leg Hamstring Stretch",
+        "fr": "Étirement ischio-jambiers assis unilatéral"
+      },
+      "primaryMuscle": "hamstrings",
+      "equipment": []
+    },
+    {
+      "id": "self-assisted-nordic-curl",
+      "name": {
+        "en": "Self-Assisted Nordic Curl",
+        "fr": "Nordic curl auto-assisté"
+      },
+      "primaryMuscle": "hamstrings",
+      "equipment": []
+    },
+    {
+      "id": "stability-ball-single-leg-bridge",
+      "name": {
+        "en": "Single-Leg Stability Ball Bridge",
+        "fr": "Pont unilatéral sur ballon"
+      },
+      "primaryMuscle": "hamstrings",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "single-leg-slider-curl",
+      "name": {
+        "en": "Single-Leg Slider Leg Curl",
+        "fr": "Leg curl unilatéral glissé (serviette)"
+      },
+      "primaryMuscle": "hamstrings",
+      "equipment": []
+    },
+    {
+      "id": "slider-leg-curl",
+      "name": {
+        "en": "Slider Leg Curl",
+        "fr": "Leg curl glissé (serviette)"
+      },
+      "primaryMuscle": "hamstrings",
+      "equipment": []
+    },
+    {
+      "id": "strap-hamstring-calf-stretch",
+      "name": {
+        "en": "Standing Hamstring and Calf Stretch (Strap)",
+        "fr": "Étirement ischio-jambiers et mollets debout (sangle)"
+      },
+      "primaryMuscle": "hamstrings",
+      "equipment": [
+        "resistanceBands"
+      ]
+    },
+    {
+      "id": "standing-hamstring-stretch",
+      "name": {
+        "en": "Standing Hamstring Stretch",
+        "fr": "Étirement ischio-jambiers debout"
+      },
+      "primaryMuscle": "hamstrings",
+      "equipment": []
+    },
+    {
+      "id": "crossed-leg-forward-fold",
+      "name": {
+        "en": "Crossed-Leg Forward Fold",
+        "fr": "Flexion avant jambes croisées"
+      },
+      "primaryMuscle": "hamstrings",
+      "equipment": []
+    },
+    {
+      "id": "standing-bodyweight-leg-curl",
+      "name": {
+        "en": "Standing Single-Leg Curl (Wall)",
+        "fr": "Leg curl debout unilatéral (au mur)"
+      },
+      "primaryMuscle": "hamstrings",
+      "equipment": []
+    },
+    {
+      "id": "standing-toe-down-hamstring-stretch",
+      "name": {
+        "en": "Standing Hamstring Stretch (Heel Forward)",
+        "fr": "Étirement ischio-jambiers debout (talon devant)"
+      },
+      "primaryMuscle": "hamstrings",
+      "equipment": []
+    },
+    {
+      "id": "suspension-hamstring-runner",
+      "name": {
+        "en": "Suspension Hamstring Runner",
+        "fr": "Course ischio-jambiers en suspension"
+      },
+      "primaryMuscle": "hamstrings",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "suspension-leg-curl",
+      "name": {
+        "en": "Suspension Leg Curl",
+        "fr": "Leg curl en suspension"
+      },
+      "primaryMuscle": "hamstrings",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "suspension-straight-hip-leg-curl",
+      "name": {
+        "en": "Suspension Leg Curl (Hips Up)",
+        "fr": "Leg curl en suspension (bassin levé)"
+      },
+      "primaryMuscle": "hamstrings",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "standing-knee-raise",
+      "name": {
+        "en": "Standing Knee Raise (Arms Overhead)",
+        "fr": "Montée de genou debout (bras levés)"
+      },
+      "primaryMuscle": "abs",
+      "equipment": []
+    },
+    {
+      "id": "band-face-pull",
+      "name": {
+        "en": "Band Face Pull",
+        "fr": "Face pull avec élastique"
+      },
+      "primaryMuscle": "shoulders",
+      "equipment": [
+        "resistanceBands"
+      ]
+    },
+    {
+      "id": "barbell-front-raise",
+      "name": {
+        "en": "Barbell Front Raise",
+        "fr": "Élévations frontales barre"
+      },
+      "primaryMuscle": "shoulders",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "seated-military-press",
+      "name": {
+        "en": "Seated Military Press (Rack)",
+        "fr": "Développé militaire assis (en cage)"
+      },
+      "primaryMuscle": "shoulders",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "seated-barbell-overhead-press",
+      "name": {
+        "en": "Seated Barbell Overhead Press",
+        "fr": "Développé épaules barre assis"
+      },
+      "primaryMuscle": "shoulders",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "cable-front-raise",
+      "name": {
+        "en": "Cable Front Raise",
+        "fr": "Élévations frontales à la poulie"
+      },
+      "primaryMuscle": "shoulders",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "cable-lateral-raise",
+      "name": {
+        "en": "Cable Lateral Raise",
+        "fr": "Élévations latérales à la poulie"
+      },
+      "primaryMuscle": "shoulders",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "single-arm-cable-front-raise",
+      "name": {
+        "en": "One-Arm Cable Front Raise",
+        "fr": "Élévation frontale unilatérale à la poulie"
+      },
+      "primaryMuscle": "shoulders",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "seated-cable-rear-delt-fly",
+      "name": {
+        "en": "Seated Cable Rear Delt Fly",
+        "fr": "Oiseau à la poulie assis"
+      },
+      "primaryMuscle": "shoulders",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "cable-rear-delt-fly",
+      "name": {
+        "en": "Cable Rear Delt Fly",
+        "fr": "Oiseau à la poulie vis-à-vis"
+      },
+      "primaryMuscle": "shoulders",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "face-pull",
+      "name": {
+        "en": "Face Pull",
+        "fr": "Face pull"
+      },
+      "primaryMuscle": "shoulders",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "underhand-face-pull",
+      "name": {
+        "en": "Underhand Face Pull",
+        "fr": "Face pull prise supination"
+      },
+      "primaryMuscle": "shoulders",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "cable-upright-row",
+      "name": {
+        "en": "Cable Upright Row",
+        "fr": "Tirage menton à la poulie"
+      },
+      "primaryMuscle": "shoulders",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "arnold-press-flat-bench",
+      "name": {
+        "en": "Arnold Press (No Back Support)",
+        "fr": "Développé Arnold (sans dossier)"
+      },
+      "primaryMuscle": "shoulders",
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ]
+    },
+    {
+      "id": "arnold-press",
+      "name": {
+        "en": "Arnold Press",
+        "fr": "Développé Arnold"
+      },
+      "primaryMuscle": "shoulders",
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ]
+    },
+    {
+      "id": "chest-supported-lateral-raise",
+      "name": {
+        "en": "Chest-Supported Lateral Raise",
+        "fr": "Élévations latérales buste en appui"
+      },
+      "primaryMuscle": "shoulders",
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ]
+    },
+    {
+      "id": "front-raise",
+      "name": {
+        "en": "Dumbbell Front Raise",
+        "fr": "Élévations frontales haltères"
+      },
+      "primaryMuscle": "shoulders",
+      "equipment": [
+        "dumbbells"
+      ]
+    },
+    {
+      "id": "incline-single-arm-lateral-raise",
+      "name": {
+        "en": "Incline One-Arm Lateral Raise",
+        "fr": "Élévation latérale unilatérale sur banc incliné"
+      },
+      "primaryMuscle": "shoulders",
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ]
+    },
+    {
+      "id": "incline-rear-delt-raise",
+      "name": {
+        "en": "Incline Rear Delt Raise",
+        "fr": "Oiseau sur banc incliné"
+      },
+      "primaryMuscle": "shoulders",
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ]
+    },
+    {
+      "id": "seated-rear-delt-fly",
+      "name": {
+        "en": "Seated Bent-Over Rear Delt Fly",
+        "fr": "Oiseau haltères assis buste penché"
+      },
+      "primaryMuscle": "shoulders",
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ]
+    },
+    {
+      "id": "rear-delt-fly",
+      "name": {
+        "en": "Bent-Over Rear Delt Fly",
+        "fr": "Oiseau haltères buste penché"
+      },
+      "primaryMuscle": "shoulders",
+      "equipment": [
+        "dumbbells"
+      ]
+    },
+    {
+      "id": "chest-supported-reverse-fly",
+      "name": {
+        "en": "Chest-Supported Reverse Fly",
+        "fr": "Oiseau buste en appui"
+      },
+      "primaryMuscle": "shoulders",
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ]
+    },
+    {
+      "id": "seated-bent-arm-lateral-raise",
+      "name": {
+        "en": "Seated Bent-Arm Lateral Raise",
+        "fr": "Élévations latérales bras fléchis assis"
+      },
+      "primaryMuscle": "shoulders",
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ]
+    },
+    {
+      "id": "seated-rear-delt-row",
+      "name": {
+        "en": "Seated Bent-Over Rear Delt Row",
+        "fr": "Rowing deltoïdes postérieurs assis buste penché"
+      },
+      "primaryMuscle": "shoulders",
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ]
+    },
+    {
+      "id": "neutral-grip-shoulder-press",
+      "name": {
+        "en": "Neutral-Grip Dumbbell Shoulder Press",
+        "fr": "Développé épaules haltères prise neutre"
+      },
+      "primaryMuscle": "shoulders",
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ]
+    },
+    {
+      "id": "alternating-front-raise",
+      "name": {
+        "en": "Alternating Front Raise",
+        "fr": "Élévations frontales alternées"
+      },
+      "primaryMuscle": "shoulders",
+      "equipment": [
+        "dumbbells"
+      ]
+    },
+    {
+      "id": "standing-dumbbell-press",
+      "name": {
+        "en": "Standing Dumbbell Shoulder Press",
+        "fr": "Développé épaules haltères debout"
+      },
+      "primaryMuscle": "shoulders",
+      "equipment": [
+        "dumbbells"
+      ]
+    },
+    {
+      "id": "dumbbell-upright-row",
+      "name": {
+        "en": "Dumbbell Upright Row",
+        "fr": "Tirage menton haltères"
+      },
+      "primaryMuscle": "shoulders",
+      "equipment": [
+        "dumbbells"
+      ]
+    },
+    {
+      "id": "machine-lateral-raise",
+      "name": {
+        "en": "Machine Lateral Raise",
+        "fr": "Élévations latérales à la machine"
+      },
+      "primaryMuscle": "shoulders",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "plate-loaded-military-press",
+      "name": {
+        "en": "Plate-Loaded Military Press",
+        "fr": "Développé militaire machine à disques"
+      },
+      "primaryMuscle": "shoulders",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "machine-neutral-grip-shoulder-press",
+      "name": {
+        "en": "Machine Shoulder Press (Neutral Grip)",
+        "fr": "Développé épaules à la machine (prise neutre)"
+      },
+      "primaryMuscle": "shoulders",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "machine-shoulder-press",
+      "name": {
+        "en": "Machine Shoulder Press",
+        "fr": "Développé épaules à la machine"
+      },
+      "primaryMuscle": "shoulders",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "plate-loaded-shoulder-press",
+      "name": {
+        "en": "Plate-Loaded Shoulder Press",
+        "fr": "Développé épaules machine à disques"
+      },
+      "primaryMuscle": "shoulders",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "plate-loaded-shoulder-press-2",
+      "name": {
+        "en": "Plate-Loaded Shoulder Press (Variation 2)",
+        "fr": "Développé épaules machine à disques (variante 2)"
+      },
+      "primaryMuscle": "shoulders",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "plate-front-raise",
+      "name": {
+        "en": "Plate Front Raise",
+        "fr": "Élévations frontales avec disque"
+      },
+      "primaryMuscle": "shoulders",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "glute-hyperextension",
+      "name": {
+        "en": "45° Hyperextension (Arms Crossed)",
+        "fr": "Hyperextension à 45° (bras croisés)"
+      },
+      "primaryMuscle": "glutes",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "front-squat",
+      "name": {
+        "en": "Barbell Front Squat",
+        "fr": "Squat avant barre"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "rack-pull",
+      "name": {
+        "en": "Rack Pull",
+        "fr": "Rack pull"
+      },
+      "primaryMuscle": "glutes",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "sumo-deadlift",
+      "name": {
+        "en": "Sumo Deadlift",
+        "fr": "Soulevé de terre sumo"
+      },
+      "primaryMuscle": "glutes",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "cable-glute-kickback",
+      "name": {
+        "en": "Cable Glute Kickback",
+        "fr": "Kickback fessier à la poulie"
+      },
+      "primaryMuscle": "glutes",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "cable-hip-abduction",
+      "name": {
+        "en": "Cable Hip Abduction",
+        "fr": "Abduction à la poulie"
+      },
+      "primaryMuscle": "glutes",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "dumbbell-deadlift",
+      "name": {
+        "en": "Dumbbell Deadlift",
+        "fr": "Soulevé de terre haltères"
+      },
+      "primaryMuscle": "glutes",
+      "equipment": [
+        "dumbbells"
+      ]
+    },
+    {
+      "id": "dumbbell-glute-bridge",
+      "name": {
+        "en": "Dumbbell Glute Bridge",
+        "fr": "Pont fessier haltère"
+      },
+      "primaryMuscle": "glutes",
+      "equipment": [
+        "dumbbells"
+      ]
+    },
+    {
+      "id": "single-leg-rdl",
+      "name": {
+        "en": "Single-Leg Romanian Deadlift",
+        "fr": "Soulevé de terre roumain unilatéral"
+      },
+      "primaryMuscle": "glutes",
+      "equipment": [
+        "dumbbells"
+      ]
+    },
+    {
+      "id": "dumbbell-step-up",
+      "name": {
+        "en": "Dumbbell Step-Up",
+        "fr": "Montée sur banc haltères"
+      },
+      "primaryMuscle": "glutes",
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ]
+    },
+    {
+      "id": "dumbbell-stiff-leg-deadlift",
+      "name": {
+        "en": "Dumbbell Stiff-Leg Deadlift",
+        "fr": "Soulevé de terre jambes tendues haltères"
+      },
+      "primaryMuscle": "glutes",
+      "equipment": [
+        "dumbbells"
+      ]
+    },
+    {
+      "id": "glute-bulgarian-split-squat",
+      "name": {
+        "en": "Glute-Focused Bulgarian Split Squat",
+        "fr": "Squat bulgare orienté fessiers"
+      },
+      "primaryMuscle": "glutes",
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ]
+    },
+    {
+      "id": "hip-90-90-switch",
+      "name": {
+        "en": "90/90 Hip Switch",
+        "fr": "Rotation de hanches 90/90"
+      },
+      "primaryMuscle": "glutes",
+      "equipment": []
+    },
+    {
+      "id": "flutter-kicks",
+      "name": {
+        "en": "Flutter Kicks",
+        "fr": "Battements de jambes"
+      },
+      "primaryMuscle": "abs",
+      "equipment": []
+    },
+    {
+      "id": "hanging-leg-raise",
+      "name": {
+        "en": "Hanging Leg Raise",
+        "fr": "Relevé de jambes suspendu"
+      },
+      "primaryMuscle": "abs",
+      "equipment": [
+        "pullUpBar"
+      ]
+    },
+    {
+      "id": "bodyweight-hip-thrust",
+      "name": {
+        "en": "Bodyweight Hip Thrust",
+        "fr": "Hip thrust au poids du corps"
+      },
+      "primaryMuscle": "glutes",
+      "equipment": [
+        "bench"
+      ]
+    },
+    {
+      "id": "horizontal-back-extension",
+      "name": {
+        "en": "Horizontal Back Extension",
+        "fr": "Extension lombaire horizontale"
+      },
+      "primaryMuscle": "back",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "kneeling-hip-flexor-stretch",
+      "name": {
+        "en": "Kneeling Hip Flexor Stretch",
+        "fr": "Étirement des fléchisseurs de hanche à genou"
+      },
+      "primaryMuscle": "glutes",
+      "equipment": []
+    },
+    {
+      "id": "reverse-hack-squat",
+      "name": {
+        "en": "Reverse Hack Squat",
+        "fr": "Hack squat inversé"
+      },
+      "primaryMuscle": "glutes",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "machine-hip-thrust",
+      "name": {
+        "en": "Machine Hip Thrust",
+        "fr": "Hip thrust à la machine"
+      },
+      "primaryMuscle": "glutes",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "hip-abduction-machine",
+      "name": {
+        "en": "Hip Abduction Machine",
+        "fr": "Abduction à la machine"
+      },
+      "primaryMuscle": "glutes",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "hip-adduction-machine",
+      "name": {
+        "en": "Hip Adduction Machine (Inner Thigh)",
+        "fr": "Adduction à la machine (intérieur des cuisses)"
+      },
+      "primaryMuscle": "glutes",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "machine-glute-kickback",
+      "name": {
+        "en": "Standing Glute Kickback Machine",
+        "fr": "Kickback fessier debout à la machine"
+      },
+      "primaryMuscle": "glutes",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "lunge",
+      "name": {
+        "en": "Lunge",
+        "fr": "Fente"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": []
+    },
+    {
+      "id": "rounded-back-extension",
+      "name": {
+        "en": "Rounded-Back Extension",
+        "fr": "Extension dos rond"
+      },
+      "primaryMuscle": "glutes",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "scissor-kicks",
+      "name": {
+        "en": "Scissor Kicks",
+        "fr": "Ciseaux"
+      },
+      "primaryMuscle": "abs",
+      "equipment": []
+    },
+    {
+      "id": "bodyweight-single-leg-deadlift",
+      "name": {
+        "en": "Bodyweight Single-Leg Deadlift",
+        "fr": "Soulevé de terre unilatéral au poids du corps"
+      },
+      "primaryMuscle": "glutes",
+      "equipment": []
+    },
+    {
+      "id": "single-leg-45-leg-press",
+      "name": {
+        "en": "Single-Leg 45° Leg Press",
+        "fr": "Presse à cuisses 45° unilatérale"
+      },
+      "primaryMuscle": "quadriceps",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "smith-deadlift",
+      "name": {
+        "en": "Smith Machine Deadlift",
+        "fr": "Soulevé de terre à la Smith"
+      },
+      "primaryMuscle": "glutes",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "smith-hip-thrust",
+      "name": {
+        "en": "Smith Machine Hip Thrust",
+        "fr": "Hip thrust à la Smith"
+      },
+      "primaryMuscle": "glutes",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "smith-stiff-leg-deadlift",
+      "name": {
+        "en": "Smith Machine Stiff-Leg Deadlift",
+        "fr": "Soulevé de terre jambes tendues à la Smith"
+      },
+      "primaryMuscle": "glutes",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "superman-towel-row",
+      "name": {
+        "en": "Superman Row (Towel)",
+        "fr": "Rowing superman (serviette)"
+      },
+      "primaryMuscle": "back",
+      "equipment": []
+    },
+    {
+      "id": "three-quarter-sit-up",
+      "name": {
+        "en": "3/4 Sit-Up",
+        "fr": "Sit-up 3/4"
+      },
+      "primaryMuscle": "abs",
+      "equipment": []
+    },
+    {
+      "id": "bicycle-crunch",
+      "name": {
+        "en": "Bicycle Crunch",
+        "fr": "Crunch vélo"
+      },
+      "primaryMuscle": "abs",
+      "equipment": []
+    },
+    {
+      "id": "air-twisting-crunch",
+      "name": {
+        "en": "Legs-Up Twisting Crunch",
+        "fr": "Crunch en torsion jambes levées"
+      },
+      "primaryMuscle": "abs",
+      "equipment": []
+    },
+    {
+      "id": "heel-touches",
+      "name": {
+        "en": "Heel Touches",
+        "fr": "Touchers de talons"
+      },
+      "primaryMuscle": "abs",
+      "equipment": []
+    },
+    {
+      "id": "bottoms-up",
+      "name": {
+        "en": "Bottoms-Up (Hip Raise)",
+        "fr": "Relevé de bassin jambes levées"
+      },
+      "primaryMuscle": "abs",
+      "equipment": []
+    },
+    {
+      "id": "cross-body-mountain-climber",
+      "name": {
+        "en": "Cross-Body Mountain Climber",
+        "fr": "Mountain climber croisé"
+      },
+      "primaryMuscle": "abs",
+      "equipment": []
+    },
+    {
+      "id": "twisting-crunch-legs-raised",
+      "name": {
+        "en": "Twisting Crunch (Legs Extended)",
+        "fr": "Crunch en torsion jambes tendues"
+      },
+      "primaryMuscle": "abs",
+      "equipment": []
+    },
+    {
+      "id": "cable-crunch",
+      "name": {
+        "en": "Cable Crunch",
+        "fr": "Crunch à la poulie"
+      },
+      "primaryMuscle": "abs",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "cable-seated-crunch",
+      "name": {
+        "en": "Seated Cable Crunch",
+        "fr": "Crunch assis à la poulie"
+      },
+      "primaryMuscle": "abs",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "cable-side-bend",
+      "name": {
+        "en": "Cable Side Bend",
+        "fr": "Flexion latérale à la poulie"
+      },
+      "primaryMuscle": "abs",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "cable-standing-crunch",
+      "name": {
+        "en": "Standing Cable Crunch",
+        "fr": "Crunch debout à la poulie"
+      },
+      "primaryMuscle": "abs",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "cable-woodchopper",
+      "name": {
+        "en": "Cable Woodchopper",
+        "fr": "Bûcheron à la poulie"
+      },
+      "primaryMuscle": "abs",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "cable-twist",
+      "name": {
+        "en": "Cable Standing Twist",
+        "fr": "Rotation du buste à la poulie"
+      },
+      "primaryMuscle": "abs",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "captains-chair-leg-raise",
+      "name": {
+        "en": "Captain’s Chair Leg Raise",
+        "fr": "Relevé de jambes à la chaise romaine"
+      },
+      "primaryMuscle": "abs",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "cat-cow-stretch",
+      "name": {
+        "en": "Cat-Cow Stretch",
+        "fr": "Étirement chat-vache"
+      },
+      "primaryMuscle": "abs",
+      "equipment": []
+    },
+    {
+      "id": "cobra-stretch",
+      "name": {
+        "en": "Cobra Stretch",
+        "fr": "Étirement du cobra"
+      },
+      "primaryMuscle": "abs",
+      "equipment": []
+    },
+    {
+      "id": "crunch-arms-straight",
+      "name": {
+        "en": "Crunch (Arms Straight)",
+        "fr": "Crunch bras tendus"
+      },
+      "primaryMuscle": "abs",
+      "equipment": []
+    },
+    {
+      "id": "bench-crunch",
+      "name": {
+        "en": "Bench Crunch (Feet Hooked)",
+        "fr": "Crunch sur banc (pieds calés)"
+      },
+      "primaryMuscle": "abs",
+      "equipment": [
+        "bench"
+      ]
+    },
+    {
+      "id": "dead-bug",
+      "name": {
+        "en": "Dead Bug",
+        "fr": "Dead bug"
+      },
+      "primaryMuscle": "abs",
+      "equipment": []
+    },
+    {
+      "id": "decline-crunch",
+      "name": {
+        "en": "Decline Crunch",
+        "fr": "Crunch décliné"
+      },
+      "primaryMuscle": "abs",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "dumbbell-russian-twist",
+      "name": {
+        "en": "Dumbbell Russian Twist",
+        "fr": "Rotation russe haltère"
+      },
+      "primaryMuscle": "abs",
+      "equipment": [
+        "dumbbells"
+      ]
+    },
+    {
+      "id": "dumbbell-side-bend",
+      "name": {
+        "en": "Dumbbell Side Bend",
+        "fr": "Flexion latérale haltère"
+      },
+      "primaryMuscle": "abs",
+      "equipment": [
+        "dumbbells"
+      ]
+    },
+    {
+      "id": "elbow-to-knee-crunch",
+      "name": {
+        "en": "Elbow-to-Knee Crunch",
+        "fr": "Crunch coude-genou"
+      },
+      "primaryMuscle": "abs",
+      "equipment": []
+    },
+    {
+      "id": "plank-toe-tap",
+      "name": {
+        "en": "Plank Toe Tap",
+        "fr": "Gainage touche-pieds"
+      },
+      "primaryMuscle": "abs",
+      "equipment": []
+    },
+    {
+      "id": "hanging-leg-hip-raise",
+      "name": {
+        "en": "Hanging Leg and Hip Raise",
+        "fr": "Relevé de jambes et bassin suspendu"
+      },
+      "primaryMuscle": "abs",
+      "equipment": [
+        "pullUpBar"
+      ]
+    },
+    {
+      "id": "hanging-oblique-knee-raise",
+      "name": {
+        "en": "Hanging Oblique Knee Raise",
+        "fr": "Relevé de genoux oblique suspendu"
+      },
+      "primaryMuscle": "abs",
+      "equipment": [
+        "pullUpBar"
+      ]
+    },
+    {
+      "id": "hanging-straight-leg-hip-raise",
+      "name": {
+        "en": "Hanging Straight-Leg Hip Raise",
+        "fr": "Relevé de jambes tendues et bassin suspendu"
+      },
+      "primaryMuscle": "abs",
+      "equipment": [
+        "pullUpBar"
+      ]
+    },
+    {
+      "id": "toes-to-bar",
+      "name": {
+        "en": "Toes to Bar",
+        "fr": "Pieds à la barre"
+      },
+      "primaryMuscle": "abs",
+      "equipment": [
+        "pullUpBar"
+      ]
+    },
+    {
+      "id": "hollow-hold",
+      "name": {
+        "en": "Hollow Hold",
+        "fr": "Hollow hold"
+      },
+      "primaryMuscle": "abs",
+      "equipment": []
+    },
+    {
+      "id": "decline-leg-raise",
+      "name": {
+        "en": "Decline Bench Leg Raise",
+        "fr": "Relevé de jambes sur banc décliné"
+      },
+      "primaryMuscle": "abs",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "decline-twisting-sit-up",
+      "name": {
+        "en": "Decline Twisting Sit-Up",
+        "fr": "Sit-up en torsion sur banc décliné"
+      },
+      "primaryMuscle": "abs",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "kettlebell-russian-twist",
+      "name": {
+        "en": "Kettlebell Russian Twist",
+        "fr": "Rotation russe kettlebell"
+      },
+      "primaryMuscle": "abs",
+      "equipment": [
+        "kettlebell"
+      ]
+    },
+    {
+      "id": "l-sit",
+      "name": {
+        "en": "L-Sit",
+        "fr": "L-sit"
+      },
+      "primaryMuscle": "abs",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "landmine-180",
+      "name": {
+        "en": "Landmine 180",
+        "fr": "Landmine 180"
+      },
+      "primaryMuscle": "abs",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "leg-raise-hip-lift",
+      "name": {
+        "en": "Leg Raise with Hip Lift",
+        "fr": "Relevé de jambes avec levée du bassin"
+      },
+      "primaryMuscle": "abs",
+      "equipment": []
+    },
+    {
+      "id": "seated-back-extension-machine",
+      "name": {
+        "en": "Seated Back Extension Machine",
+        "fr": "Extension lombaire assise à la machine"
+      },
+      "primaryMuscle": "back",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "machine-kneeling-twist",
+      "name": {
+        "en": "Kneeling Twist Machine",
+        "fr": "Rotation du buste à genou à la machine"
+      },
+      "primaryMuscle": "abs",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "machine-lying-crunch",
+      "name": {
+        "en": "Lying Crunch Machine",
+        "fr": "Crunch allongé à la machine"
+      },
+      "primaryMuscle": "abs",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "machine-crunch-chest-pad",
+      "name": {
+        "en": "Machine Crunch (Chest Pad)",
+        "fr": "Crunch à la machine (appui poitrine)"
+      },
+      "primaryMuscle": "abs",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "machine-crunch",
+      "name": {
+        "en": "Machine Crunch",
+        "fr": "Crunch à la machine"
+      },
+      "primaryMuscle": "abs",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "plate-loaded-crunch",
+      "name": {
+        "en": "Plate-Loaded Leg Raise Crunch",
+        "fr": "Crunch relevé de jambes machine à disques"
+      },
+      "primaryMuscle": "abs",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "machine-seated-twist",
+      "name": {
+        "en": "Seated Twist Machine",
+        "fr": "Rotation du buste assis à la machine"
+      },
+      "primaryMuscle": "abs",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "machine-total-crunch",
+      "name": {
+        "en": "Total Ab Crunch Machine",
+        "fr": "Crunch complet à la machine"
+      },
+      "primaryMuscle": "abs",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "lying-leg-raise",
+      "name": {
+        "en": "Lying Leg Raise",
+        "fr": "Relevé de jambes allongé"
+      },
+      "primaryMuscle": "abs",
+      "equipment": []
+    },
+    {
+      "id": "oblique-crunch",
+      "name": {
+        "en": "Oblique Crunch",
+        "fr": "Crunch oblique"
+      },
+      "primaryMuscle": "abs",
+      "equipment": []
+    },
+    {
+      "id": "reverse-crunch",
+      "name": {
+        "en": "Reverse Crunch",
+        "fr": "Crunch inversé"
+      },
+      "primaryMuscle": "abs",
+      "equipment": []
+    },
+    {
+      "id": "medicine-ball-russian-twist",
+      "name": {
+        "en": "Medicine Ball Russian Twist",
+        "fr": "Rotation russe avec médecine-ball"
+      },
+      "primaryMuscle": "abs",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "russian-twist",
+      "name": {
+        "en": "Russian Twist",
+        "fr": "Rotation russe"
+      },
+      "primaryMuscle": "abs",
+      "equipment": []
+    },
+    {
+      "id": "seated-leg-raise",
+      "name": {
+        "en": "Seated Leg Raise (Bench)",
+        "fr": "Relevé de jambes assis (banc)"
+      },
+      "primaryMuscle": "abs",
+      "equipment": [
+        "bench"
+      ]
+    },
+    {
+      "id": "seated-side-to-side-leg-raise",
+      "name": {
+        "en": "Seated Side-to-Side Leg Raise",
+        "fr": "Relevé de jambes assis d’un côté à l’autre"
+      },
+      "primaryMuscle": "abs",
+      "equipment": [
+        "dumbbells"
+      ]
+    },
+    {
+      "id": "plank-shoulder-tap",
+      "name": {
+        "en": "Plank Shoulder Tap",
+        "fr": "Gainage touche-épaules"
+      },
+      "primaryMuscle": "abs",
+      "equipment": []
+    },
+    {
+      "id": "tuck-crunch",
+      "name": {
+        "en": "Tuck Crunch",
+        "fr": "Crunch genoux repliés"
+      },
+      "primaryMuscle": "abs",
+      "equipment": []
+    },
+    {
+      "id": "twisting-crunch-arms-straight",
+      "name": {
+        "en": "Twisting Crunch (Arms Straight)",
+        "fr": "Crunch en torsion bras tendus"
+      },
+      "primaryMuscle": "abs",
+      "equipment": []
+    },
+    {
+      "id": "v-up",
+      "name": {
+        "en": "V-Up",
+        "fr": "V-up"
+      },
+      "primaryMuscle": "abs",
+      "equipment": []
+    },
+    {
+      "id": "parallel-bar-leg-raise",
+      "name": {
+        "en": "Parallel Bar Leg Raise",
+        "fr": "Relevé de jambes aux barres parallèles"
+      },
+      "primaryMuscle": "abs",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "weighted-captains-chair-leg-raise",
+      "name": {
+        "en": "Weighted Captain’s Chair Leg Raise",
+        "fr": "Relevé de jambes lesté à la chaise romaine"
+      },
+      "primaryMuscle": "abs",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "weighted-crunch",
+      "name": {
+        "en": "Weighted Crunch",
+        "fr": "Crunch lesté"
+      },
+      "primaryMuscle": "abs",
+      "equipment": [
+        "dumbbells"
+      ]
+    },
+    {
+      "id": "weighted-decline-crunch",
+      "name": {
+        "en": "Weighted Decline Crunch",
+        "fr": "Crunch décliné lesté"
+      },
+      "primaryMuscle": "abs",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "weighted-decline-sit-up",
+      "name": {
+        "en": "Weighted Decline Sit-Up",
+        "fr": "Sit-up décliné lesté"
+      },
+      "primaryMuscle": "abs",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "weighted-russian-twist",
+      "name": {
+        "en": "Weighted Russian Twist (Legs Up)",
+        "fr": "Rotation russe lestée (jambes levées)"
+      },
+      "primaryMuscle": "abs",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "ab-wheel-rollout",
+      "name": {
+        "en": "Ab Wheel Rollout",
+        "fr": "Roue abdominale"
+      },
+      "primaryMuscle": "abs",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "assisted-chin-tuck",
+      "name": {
+        "en": "Hand-Assisted Chin Tuck (Wall)",
+        "fr": "Rentrée du menton assistée (au mur)"
+      },
+      "primaryMuscle": "neck",
+      "equipment": []
+    },
+    {
+      "id": "neck-turn-stretch",
+      "name": {
+        "en": "Neck Turn Stretch (Up and Down)",
+        "fr": "Étirement de la nuque en rotation (haut et bas)"
+      },
+      "primaryMuscle": "neck",
+      "equipment": []
+    },
+    {
+      "id": "backward-neck-stretch",
+      "name": {
+        "en": "Backward Neck Stretch",
+        "fr": "Étirement de la nuque vers l’arrière"
+      },
+      "primaryMuscle": "neck",
+      "equipment": []
+    },
+    {
+      "id": "cable-neck-extension",
+      "name": {
+        "en": "Cable Neck Extension (Head Harness)",
+        "fr": "Extension de la nuque à la poulie (harnais)"
+      },
+      "primaryMuscle": "neck",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "cable-neck-flexion",
+      "name": {
+        "en": "Cable Neck Flexion (Head Harness)",
+        "fr": "Flexion de la nuque à la poulie (harnais)"
+      },
+      "primaryMuscle": "neck",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "chin-tuck",
+      "name": {
+        "en": "Chin Tuck",
+        "fr": "Rentrée du menton"
+      },
+      "primaryMuscle": "neck",
+      "equipment": []
+    },
+    {
+      "id": "wall-chin-tuck",
+      "name": {
+        "en": "Wall Chin Tuck",
+        "fr": "Rentrée du menton au mur"
+      },
+      "primaryMuscle": "neck",
+      "equipment": []
+    },
+    {
+      "id": "neck-extension-tilt-stretch",
+      "name": {
+        "en": "Neck Extension and Tilt Stretch",
+        "fr": "Étirement de la nuque en extension et inclinaison"
+      },
+      "primaryMuscle": "neck",
+      "equipment": []
+    },
+    {
+      "id": "forward-neck-stretch",
+      "name": {
+        "en": "Forward Neck Stretch",
+        "fr": "Étirement de la nuque vers l’avant"
+      },
+      "primaryMuscle": "neck",
+      "equipment": []
+    },
+    {
+      "id": "front-back-neck-stretch",
+      "name": {
+        "en": "Front and Back Neck Stretch",
+        "fr": "Étirement de la nuque avant-arrière"
+      },
+      "primaryMuscle": "neck",
+      "equipment": []
+    },
+    {
+      "id": "lying-chin-tuck",
+      "name": {
+        "en": "Lying Chin Tuck",
+        "fr": "Rentrée du menton allongé"
+      },
+      "primaryMuscle": "neck",
+      "equipment": []
+    },
+    {
+      "id": "neck-circles",
+      "name": {
+        "en": "Neck Circles",
+        "fr": "Cercles de la nuque"
+      },
+      "primaryMuscle": "neck",
+      "equipment": []
+    },
+    {
+      "id": "neck-extensor-rotation-stretch",
+      "name": {
+        "en": "Neck Extensor and Rotation Stretch",
+        "fr": "Étirement des extenseurs de la nuque en rotation"
+      },
+      "primaryMuscle": "neck",
+      "equipment": []
+    },
+    {
+      "id": "neck-flexor-rotation-stretch",
+      "name": {
+        "en": "Neck Flexor and Rotation Stretch",
+        "fr": "Étirement des fléchisseurs de la nuque en rotation"
+      },
+      "primaryMuscle": "neck",
+      "equipment": []
+    },
+    {
+      "id": "neck-side-stretch",
+      "name": {
+        "en": "Neck Side Stretch (Hand Behind Back)",
+        "fr": "Étirement latéral de la nuque (main dans le dos)"
+      },
+      "primaryMuscle": "neck",
+      "equipment": []
+    },
+    {
+      "id": "hand-assisted-neck-stretch",
+      "name": {
+        "en": "Hand-Assisted Neck Stretch",
+        "fr": "Étirement de la nuque assisté par la main"
+      },
+      "primaryMuscle": "neck",
+      "equipment": []
+    },
+    {
+      "id": "neck-isometric-hold",
+      "name": {
+        "en": "Neck Isometric Hold (Hands)",
+        "fr": "Isométrie de la nuque (mains)"
+      },
+      "primaryMuscle": "neck",
+      "equipment": []
+    },
+    {
+      "id": "prone-neck-extension-hold",
+      "name": {
+        "en": "Prone Neck Extension Hold",
+        "fr": "Maintien de la nuque en extension allongé sur le ventre"
+      },
+      "primaryMuscle": "neck",
+      "equipment": []
+    },
+    {
+      "id": "neck-foam-roll-decompression",
+      "name": {
+        "en": "Neck Decompression (Foam Roller)",
+        "fr": "Décompression de la nuque (rouleau)"
+      },
+      "primaryMuscle": "neck",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "neck-foam-roll-rotation",
+      "name": {
+        "en": "Neck Rotation (Foam Roller)",
+        "fr": "Rotation de la nuque (rouleau)"
+      },
+      "primaryMuscle": "neck",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "neck-rotation-stretch",
+      "name": {
+        "en": "Neck Rotation Stretch",
+        "fr": "Étirement de la nuque en rotation"
+      },
+      "primaryMuscle": "neck",
+      "equipment": []
+    },
+    {
+      "id": "seated-chin-tuck",
+      "name": {
+        "en": "Seated Chin Tuck",
+        "fr": "Rentrée du menton assis"
+      },
+      "primaryMuscle": "neck",
+      "equipment": []
+    },
+    {
+      "id": "seated-neck-flexion-extension",
+      "name": {
+        "en": "Seated Neck Flexion and Extension",
+        "fr": "Flexion et extension de la nuque assis"
+      },
+      "primaryMuscle": "neck",
+      "equipment": []
+    },
+    {
+      "id": "seated-neck-stretch",
+      "name": {
+        "en": "Seated Neck Stretch",
+        "fr": "Étirement de la nuque assis"
+      },
+      "primaryMuscle": "neck",
+      "equipment": []
+    },
+    {
+      "id": "side-neck-tilt",
+      "name": {
+        "en": "Side Neck Tilt (Hands on Hips)",
+        "fr": "Inclinaison latérale de la nuque (mains sur les hanches)"
+      },
+      "primaryMuscle": "neck",
+      "equipment": []
+    },
+    {
+      "id": "hand-side-neck-stretch",
+      "name": {
+        "en": "Side Neck Stretch (Hand Pull)",
+        "fr": "Étirement latéral de la nuque (main sur la tête)"
+      },
+      "primaryMuscle": "neck",
+      "equipment": []
+    },
+    {
+      "id": "standing-side-neck-stretch",
+      "name": {
+        "en": "Standing Side Neck Stretch",
+        "fr": "Étirement latéral de la nuque debout"
+      },
+      "primaryMuscle": "neck",
+      "equipment": []
+    },
+    {
+      "id": "superman-floor-touch",
+      "name": {
+        "en": "Prone Neck Lift (Superman)",
+        "fr": "Relevé de la tête allongé sur le ventre (superman)"
+      },
+      "primaryMuscle": "neck",
+      "equipment": []
+    },
+    {
+      "id": "harness-lying-neck-extension",
+      "name": {
+        "en": "Lying Neck Extension (Head Harness)",
+        "fr": "Extension de la nuque allongé (harnais)"
+      },
+      "primaryMuscle": "neck",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "plate-neck-extension",
+      "name": {
+        "en": "Plate Neck Extension",
+        "fr": "Extension de la nuque avec disque"
+      },
+      "primaryMuscle": "neck",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "harness-lying-neck-flexion",
+      "name": {
+        "en": "Lying Neck Flexion (Head Harness)",
+        "fr": "Flexion de la nuque allongé (harnais)"
+      },
+      "primaryMuscle": "neck",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "plate-neck-flexion",
+      "name": {
+        "en": "Plate Neck Flexion",
+        "fr": "Flexion de la nuque avec disque"
+      },
+      "primaryMuscle": "neck",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "harness-lateral-neck-raise",
+      "name": {
+        "en": "Lateral Neck Raise (Head Harness)",
+        "fr": "Relevé latéral de la tête (harnais)"
+      },
+      "primaryMuscle": "neck",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "neck-harness-extension",
+      "name": {
+        "en": "Seated Neck Extension (Head Harness)",
+        "fr": "Extension de la nuque assis (harnais)"
+      },
+      "primaryMuscle": "neck",
+      "equipment": [
+        "gym"
+      ]
+    },
+    {
+      "id": "standing-neck-harness-extension",
+      "name": {
+        "en": "Standing Neck Extension (Head Harness)",
+        "fr": "Extension de la nuque debout (harnais)"
+      },
+      "primaryMuscle": "neck",
+      "equipment": [
+        "gym"
+      ]
     }
   ]
 }

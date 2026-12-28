@@ -91,9 +91,24 @@ flutter:
     - assets/exercises/images/back/
     - assets/exercises/images/biceps/
     - assets/exercises/images/chest/
+    - assets/exercises/images/forearms/
+    - assets/exercises/images/hamstrings/
+    - assets/exercises/images/hips/
+    - assets/exercises/images/neck/
+    - assets/exercises/images/quadriceps/
+    - assets/exercises/images/shoulders/
+    - assets/exercises/images/triceps/
+    - assets/exercises/images/waist/
     - assets/exercises/videos/back/
     - assets/exercises/videos/biceps/
     - assets/exercises/videos/chest/
+    - assets/exercises/videos/forearms/
+    - assets/exercises/videos/hamstrings/
+    - assets/exercises/videos/hips/
+    - assets/exercises/videos/quadriceps/
+    - assets/exercises/videos/shoulders/
+    - assets/exercises/videos/triceps/
+    - assets/exercises/videos/waist/
     - assets/filter-exercice/
     - assets/filter-exercice/back/
     - assets/filter-exercice/biceps/
