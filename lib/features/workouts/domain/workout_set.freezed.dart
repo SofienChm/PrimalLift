@@ -17,7 +17,9 @@ mixin _$WorkoutSet {
 
  String get id; String get exerciseId;/// Training day at local midnight.
  DateTime get day;/// Position in the session, from 1.
- int get setIndex; double get weightKg; int get reps;
+ int get setIndex; double get weightKg; int get reps;/// When the set was last saved; null when unknown. The app does
+/// not time workouts: this is the closest thing to when it was done.
+ DateTime? get savedAt;
 /// Create a copy of WorkoutSet
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -29,20 +31,20 @@ $WorkoutSetCopyWith<WorkoutSet> get copyWith => _$WorkoutSetCopyWithImpl<Workout
 @override
 bool operator ==(Object other) {
   final _this = this as WorkoutSet;
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is WorkoutSet&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.exerciseId, _this.exerciseId) || other.exerciseId == _this.exerciseId)&&(identical(other.day, _this.day) || other.day == _this.day)&&(identical(other.setIndex, _this.setIndex) || other.setIndex == _this.setIndex)&&(identical(other.weightKg, _this.weightKg) || other.weightKg == _this.weightKg)&&(identical(other.reps, _this.reps) || other.reps == _this.reps));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is WorkoutSet&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.exerciseId, _this.exerciseId) || other.exerciseId == _this.exerciseId)&&(identical(other.day, _this.day) || other.day == _this.day)&&(identical(other.setIndex, _this.setIndex) || other.setIndex == _this.setIndex)&&(identical(other.weightKg, _this.weightKg) || other.weightKg == _this.weightKg)&&(identical(other.reps, _this.reps) || other.reps == _this.reps)&&(identical(other.savedAt, _this.savedAt) || other.savedAt == _this.savedAt));
 }
 
 
 @override
 int get hashCode {
   final _this = this as WorkoutSet;
-  return Object.hash(runtimeType,_this.id,_this.exerciseId,_this.day,_this.setIndex,_this.weightKg,_this.reps);
+  return Object.hash(runtimeType,_this.id,_this.exerciseId,_this.day,_this.setIndex,_this.weightKg,_this.reps,_this.savedAt);
 }
 
 @override
 String toString() {
   final _this = this as WorkoutSet;
-  return 'WorkoutSet(id: ${_this.id}, exerciseId: ${_this.exerciseId}, day: ${_this.day}, setIndex: ${_this.setIndex}, weightKg: ${_this.weightKg}, reps: ${_this.reps})';
+  return 'WorkoutSet(id: ${_this.id}, exerciseId: ${_this.exerciseId}, day: ${_this.day}, setIndex: ${_this.setIndex}, weightKg: ${_this.weightKg}, reps: ${_this.reps}, savedAt: ${_this.savedAt})';
 }
 
 
@@ -53,7 +55,7 @@ abstract mixin class $WorkoutSetCopyWith<$Res>  {
   factory $WorkoutSetCopyWith(WorkoutSet value, $Res Function(WorkoutSet) _then) = _$WorkoutSetCopyWithImpl;
 @useResult
 $Res call({
- String id, String exerciseId, DateTime day, int setIndex, double weightKg, int reps
+ String id, String exerciseId, DateTime day, int setIndex, double weightKg, int reps, DateTime? savedAt
 });
 
 
@@ -70,7 +72,7 @@ class _$WorkoutSetCopyWithImpl<$Res>
 
 /// Create a copy of WorkoutSet
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? exerciseId = null,Object? day = null,Object? setIndex = null,Object? weightKg = null,Object? reps = null,}) {
+@pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? exerciseId = null,Object? day = null,Object? setIndex = null,Object? weightKg = null,Object? reps = null,Object? savedAt = freezed,}) {
   return _then(WorkoutSet(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,exerciseId: null == exerciseId ? _self.exerciseId : exerciseId // ignore: cast_nullable_to_non_nullable
@@ -78,7 +80,8 @@ as String,day: null == day ? _self.day : day // ignore: cast_nullable_to_non_nul
 as DateTime,setIndex: null == setIndex ? _self.setIndex : setIndex // ignore: cast_nullable_to_non_nullable
 as int,weightKg: null == weightKg ? _self.weightKg : weightKg // ignore: cast_nullable_to_non_nullable
 as double,reps: null == reps ? _self.reps : reps // ignore: cast_nullable_to_non_nullable
-as int,
+as int,savedAt: freezed == savedAt ? _self.savedAt : savedAt // ignore: cast_nullable_to_non_nullable
+as DateTime?,
   ));
 }
 
@@ -163,10 +166,10 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String id,  String exerciseId,  DateTime day,  int setIndex,  double weightKg,  int reps)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String id,  String exerciseId,  DateTime day,  int setIndex,  double weightKg,  int reps,  DateTime? savedAt)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _WorkoutSet() when $default != null:
-return $default(_that.id,_that.exerciseId,_that.day,_that.setIndex,_that.weightKg,_that.reps);case _:
+return $default(_that.id,_that.exerciseId,_that.day,_that.setIndex,_that.weightKg,_that.reps,_that.savedAt);case _:
   return orElse();
 
 }
@@ -184,10 +187,10 @@ return $default(_that.id,_that.exerciseId,_that.day,_that.setIndex,_that.weightK
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String id,  String exerciseId,  DateTime day,  int setIndex,  double weightKg,  int reps)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String id,  String exerciseId,  DateTime day,  int setIndex,  double weightKg,  int reps,  DateTime? savedAt)  $default,) {final _that = this;
 switch (_that) {
 case _WorkoutSet():
-return $default(_that.id,_that.exerciseId,_that.day,_that.setIndex,_that.weightKg,_that.reps);case _:
+return $default(_that.id,_that.exerciseId,_that.day,_that.setIndex,_that.weightKg,_that.reps,_that.savedAt);case _:
   throw StateError('Unexpected subclass');
 
 }
@@ -204,10 +207,10 @@ return $default(_that.id,_that.exerciseId,_that.day,_that.setIndex,_that.weightK
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String id,  String exerciseId,  DateTime day,  int setIndex,  double weightKg,  int reps)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String id,  String exerciseId,  DateTime day,  int setIndex,  double weightKg,  int reps,  DateTime? savedAt)?  $default,) {final _that = this;
 switch (_that) {
 case _WorkoutSet() when $default != null:
-return $default(_that.id,_that.exerciseId,_that.day,_that.setIndex,_that.weightKg,_that.reps);case _:
+return $default(_that.id,_that.exerciseId,_that.day,_that.setIndex,_that.weightKg,_that.reps,_that.savedAt);case _:
   return null;
 
 }
@@ -219,7 +222,7 @@ return $default(_that.id,_that.exerciseId,_that.day,_that.setIndex,_that.weightK
 
 
 class _WorkoutSet implements WorkoutSet {
-  const _WorkoutSet({required this.id, required this.exerciseId, required this.day, required this.setIndex, required this.weightKg, required this.reps});
+  const _WorkoutSet({required this.id, required this.exerciseId, required this.day, required this.setIndex, required this.weightKg, required this.reps, this.savedAt});
   
 
 @override final  String id;
@@ -230,6 +233,9 @@ class _WorkoutSet implements WorkoutSet {
 @override final  int setIndex;
 @override final  double weightKg;
 @override final  int reps;
+/// When the set was last saved; null when unknown. The app does
+/// not time workouts: this is the closest thing to when it was done.
+@override final  DateTime? savedAt;
 
 /// Create a copy of WorkoutSet
 /// with the given fields replaced by the non-null parameter values.
@@ -241,18 +247,18 @@ _$WorkoutSetCopyWith<_WorkoutSet> get copyWith => __$WorkoutSetCopyWithImpl<_Wor
 
 @override
 bool operator ==(Object other) {
-    return identical(this, other) || (other.runtimeType == runtimeType&&other is _WorkoutSet&&(identical(other.id, id) || other.id == id)&&(identical(other.exerciseId, exerciseId) || other.exerciseId == exerciseId)&&(identical(other.day, day) || other.day == day)&&(identical(other.setIndex, setIndex) || other.setIndex == setIndex)&&(identical(other.weightKg, weightKg) || other.weightKg == weightKg)&&(identical(other.reps, reps) || other.reps == reps));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _WorkoutSet&&(identical(other.id, id) || other.id == id)&&(identical(other.exerciseId, exerciseId) || other.exerciseId == exerciseId)&&(identical(other.day, day) || other.day == day)&&(identical(other.setIndex, setIndex) || other.setIndex == setIndex)&&(identical(other.weightKg, weightKg) || other.weightKg == weightKg)&&(identical(other.reps, reps) || other.reps == reps)&&(identical(other.savedAt, savedAt) || other.savedAt == savedAt));
 }
 
 
 @override
 int get hashCode {
-    return Object.hash(runtimeType,id,exerciseId,day,setIndex,weightKg,reps);
+    return Object.hash(runtimeType,id,exerciseId,day,setIndex,weightKg,reps,savedAt);
 }
 
 @override
 String toString() {
-    return 'WorkoutSet(id: $id, exerciseId: $exerciseId, day: $day, setIndex: $setIndex, weightKg: $weightKg, reps: $reps)';
+    return 'WorkoutSet(id: $id, exerciseId: $exerciseId, day: $day, setIndex: $setIndex, weightKg: $weightKg, reps: $reps, savedAt: $savedAt)';
 }
 
 
@@ -263,7 +269,7 @@ abstract mixin class _$WorkoutSetCopyWith<$Res> implements $WorkoutSetCopyWith<$
   factory _$WorkoutSetCopyWith(_WorkoutSet value, $Res Function(_WorkoutSet) _then) = __$WorkoutSetCopyWithImpl;
 @override @useResult
 $Res call({
- String id, String exerciseId, DateTime day, int setIndex, double weightKg, int reps
+ String id, String exerciseId, DateTime day, int setIndex, double weightKg, int reps, DateTime? savedAt
 });
 
 
@@ -280,7 +286,7 @@ class __$WorkoutSetCopyWithImpl<$Res>
 
 /// Create a copy of WorkoutSet
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? id = null,Object? exerciseId = null,Object? day = null,Object? setIndex = null,Object? weightKg = null,Object? reps = null,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? id = null,Object? exerciseId = null,Object? day = null,Object? setIndex = null,Object? weightKg = null,Object? reps = null,Object? savedAt = freezed,}) {
   return _then(_WorkoutSet(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,exerciseId: null == exerciseId ? _self.exerciseId : exerciseId // ignore: cast_nullable_to_non_nullable
@@ -288,7 +294,8 @@ as String,day: null == day ? _self.day : day // ignore: cast_nullable_to_non_nul
 as DateTime,setIndex: null == setIndex ? _self.setIndex : setIndex // ignore: cast_nullable_to_non_nullable
 as int,weightKg: null == weightKg ? _self.weightKg : weightKg // ignore: cast_nullable_to_non_nullable
 as double,reps: null == reps ? _self.reps : reps // ignore: cast_nullable_to_non_nullable
-as int,
+as int,savedAt: freezed == savedAt ? _self.savedAt : savedAt // ignore: cast_nullable_to_non_nullable
+as DateTime?,
   ));
 }
 

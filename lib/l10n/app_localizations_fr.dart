@@ -1231,7 +1231,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String healthIntro(String app) {
-    return 'Enregistrez chaque jour d\'entraînement comme une séance de musculation dans $app. PrimalLift ajoute seulement des séances : il ne lit jamais vos données de santé.';
+    return 'Enregistrez chaque jour d\'entraînement comme une séance de musculation dans $app.';
   }
 
   @override
@@ -1269,4 +1269,63 @@ class AppLocalizationsFr extends AppLocalizations {
   String widgetProgress(int days, int goal) {
     return '$days / $goal jours cette semaine';
   }
+
+  @override
+  String caloriesValue(String kcal) {
+    return '≈ $kcal kcal';
+  }
+
+  @override
+  String get homeCaloriesTitle => 'Calories aujourd\'hui';
+
+  @override
+  String get homeCaloriesEmpty =>
+      'Enregistrez une séance pour voir les calories dépensées.';
+
+  @override
+  String get homeCaloriesFromWatch => 'Depuis votre montre';
+
+  @override
+  String get homeCaloriesFromPhone =>
+      'Activité du téléphone + estimation de la séance';
+
+  @override
+  String get homeCaloriesEstimate => 'Estimation de la séance';
+
+  @override
+  String get homeCaloriesNeedWeight =>
+      'Ajoutez votre poids pour estimer les calories de vos séances.';
+
+  @override
+  String get homeCaloriesAddWeight => 'Ajouter mon poids';
+
+  @override
+  String homeCaloriesConnect(String app) {
+    return 'Comptez toute votre journée avec $app.';
+  }
+
+  @override
+  String get homeCaloriesConnectAction => 'Connecter';
+
+  @override
+  String get healthWorkoutsTitle => 'Séances';
+
+  @override
+  String get healthCaloriesTitle => 'Calories';
+
+  @override
+  String get healthCaloriesSwitch => 'Afficher mes calories sur l\'accueil';
+
+  @override
+  String healthCaloriesNote(String app) {
+    return 'PrimalLift lit les calories actives et les pas du jour dans $app. Si une montre les a enregistrés, son total est utilisé. Sinon, l\'activité de votre téléphone est ajoutée à une estimation de votre séance. Rien n\'est conservé ni envoyé.';
+  }
+
+  @override
+  String healthCaloriesDenied(String app) {
+    return '$app n\'a pas autorisé PrimalLift à lire vos calories. Vous pouvez le modifier dans $app.';
+  }
+
+  @override
+  String get summaryCalories => 'Calories (estimation)';
 }

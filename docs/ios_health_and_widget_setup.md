@@ -23,7 +23,7 @@ Needs a Mac with Xcode, and the Apple Developer account. Never revoke or replace
 
 ## 3. Dart
 
-In `lib/features/health_sync/data/health_package_gateway.dart`, set `healthKitEnabled = true`. Until then Apple Health is hidden in You > Training on iOS.
+In `lib/features/health_sync/data/health_package_gateway.dart`, set `healthKitEnabled = true`. Until then Apple Health is hidden in You > Training on iOS, and the calories card on Home shows the workout estimate only. Nothing else changes in Dart: reading calories already works on iOS (`ACTIVE_ENERGY_BURNED`, `STEPS`, `NSHealthShareUsageDescription` is set). Test it on an iPhone paired with an Apple Watch (the card should say "From your watch") and on one without (steps + estimate).
 
 ## 4. CI (`.github/workflows/ios-testflight.yml`)
 
@@ -35,10 +35,10 @@ The workflow installs one provisioning profile (`BUILD_PROVISION_PROFILE_BASE64`
 
 ## 5. App Store Connect
 
-- App privacy: declare **Fitness** data written to HealthKit (not collected by us: it stays on the device).
-- Review notes: explain that PrimalLift only writes workouts to Apple Health, after the user turns it on in You > Training.
+- App privacy: declare **Fitness** data written to HealthKit, and active calories and steps read from it (not collected by us: read on the device for the calories card, never stored or sent).
+- Review notes: explain that PrimalLift writes workouts to Apple Health and reads today's active calories and steps, each only after the user turns it on in You > Training > Apple Health.
 
 ## Android (already enabled, for reference)
 
-- Play Console > App content > **Health apps** declaration: PrimalLift writes exercise sessions (`WRITE_EXERCISE`) to Health Connect, nothing else.
+- Play Console > App content > **Health apps** declaration: PrimalLift writes exercise sessions (`WRITE_EXERCISE`) and reads active calories (`READ_ACTIVE_CALORIES_BURNED`) and steps (`READ_STEPS`) of the current day, for the calories card on Home. Nothing is stored or sent.
 - Health Connect links to the privacy policy through `HealthPrivacyActivity`; its URL is `privacy_policy_url` in `android/app/src/main/res/values/strings.xml`, a placeholder like `LegalLinks.privacyPolicy`: replace both before release.

@@ -1,3 +1,4 @@
+import 'package:primallift/features/health_sync/domain/day_calories.dart';
 import 'package:primallift/features/workouts/domain/workout_set.dart';
 
 /// A training day as written to Apple Health or Health Connect: one
@@ -152,6 +153,14 @@ abstract interface class HealthGateway {
 
   /// Removes this app's workouts of [day].
   Future<bool> deleteWorkouts(DateTime day);
+
+  /// Asks to read active calories and steps. True when allowed (on iOS,
+  /// when HealthKit handled the request: it never tells whether reading
+  /// was allowed, and then reads return nothing).
+  Future<bool> requestReadPermission();
+
+  /// Active calories and steps recorded from [start] to [end].
+  Future<HealthDayData> readActivity(DateTime start, DateTime end);
 }
 
 /// Device-only state of health sync.
@@ -161,4 +170,8 @@ abstract interface class HealthSyncRepository {
 
   TrackedHealthDay? get tracked;
   Future<void> setTracked(TrackedHealthDay? day);
+
+  /// Whether today's calories are read from the health app.
+  bool get caloriesEnabled;
+  Future<void> setCaloriesEnabled({required bool enabled});
 }

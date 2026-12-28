@@ -1219,7 +1219,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String healthIntro(String app) {
-    return 'Save each day you train as a strength workout in $app. PrimalLift only adds workouts: it never reads your health data.';
+    return 'Save each day you train as a strength workout in $app.';
   }
 
   @override
@@ -1257,4 +1257,61 @@ class AppLocalizationsEn extends AppLocalizations {
   String widgetProgress(int days, int goal) {
     return '$days / $goal days this week';
   }
+
+  @override
+  String caloriesValue(String kcal) {
+    return '≈ $kcal kcal';
+  }
+
+  @override
+  String get homeCaloriesTitle => 'Calories today';
+
+  @override
+  String get homeCaloriesEmpty => 'Log a workout to see the calories you burn.';
+
+  @override
+  String get homeCaloriesFromWatch => 'From your watch';
+
+  @override
+  String get homeCaloriesFromPhone => 'Phone activity + workout estimate';
+
+  @override
+  String get homeCaloriesEstimate => 'Workout estimate';
+
+  @override
+  String get homeCaloriesNeedWeight =>
+      'Add your weight to estimate the calories of your workouts.';
+
+  @override
+  String get homeCaloriesAddWeight => 'Add my weight';
+
+  @override
+  String homeCaloriesConnect(String app) {
+    return 'Count your whole day with $app.';
+  }
+
+  @override
+  String get homeCaloriesConnectAction => 'Connect';
+
+  @override
+  String get healthWorkoutsTitle => 'Workouts';
+
+  @override
+  String get healthCaloriesTitle => 'Calories';
+
+  @override
+  String get healthCaloriesSwitch => 'Show my calories on Home';
+
+  @override
+  String healthCaloriesNote(String app) {
+    return 'PrimalLift reads today\'s active calories and steps from $app. If a watch recorded them, its count is used. Otherwise your phone\'s activity is added to an estimate of your workout. Nothing is stored or sent.';
+  }
+
+  @override
+  String healthCaloriesDenied(String app) {
+    return '$app did not allow PrimalLift to read your calories. You can change this in $app.';
+  }
+
+  @override
+  String get summaryCalories => 'Calories (estimate)';
 }
