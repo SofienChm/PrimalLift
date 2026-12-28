@@ -62,12 +62,24 @@ Future<void> _pump(
   await tester.pumpAndSettle();
 }
 
+/// The week card is the last one on Home: scroll down to it.
+Future<void> _scrollToWeek(WidgetTester tester) async {
+  await tester.drag(find.byType(ListView), const Offset(0, -1000));
+  await tester.pumpAndSettle();
+}
+
 void main() {
   testWidgets('greets the user with the date', (tester) async {
     await _pump(tester);
 
     expect(find.text('Wednesday, December 9'), findsOneWidget);
     expect(find.text('Hi, Athlete'), findsOneWidget);
+  });
+
+  testWidgets('shows the calories card', (tester) async {
+    await _pump(tester);
+
+    expect(find.text('Calories today'), findsOneWidget);
   });
 
   testWidgets('offers Home workout', (tester) async {
@@ -86,6 +98,7 @@ void main() {
     expect(find.text('Follow a program'), findsOneWidget);
     expect(find.text('Browse programs'), findsOneWidget);
     expect(find.text('Free workout'), findsOneWidget);
+    await _scrollToWeek(tester);
     expect(find.text('This week'), findsOneWidget);
     expect(find.text('0 kg'), findsOneWidget);
   });
@@ -132,6 +145,7 @@ void main() {
       (weightKg: 60, reps: 8),
     ]);
     await _pump(tester, workouts: workouts);
+    await _scrollToWeek(tester);
 
     expect(find.text('480 kg'), findsOneWidget);
     expect(find.bySemanticsLabel('Mon: done'), findsOneWidget);
@@ -140,6 +154,7 @@ void main() {
 
   testWidgets('shows what is left of the weekly goal', (tester) async {
     await _pump(tester);
+    await _scrollToWeek(tester);
 
     expect(find.text('3 more days to reach your goal'), findsOneWidget);
     expect(find.textContaining('streak'), findsNothing);
@@ -164,6 +179,7 @@ void main() {
       workouts: workouts,
       prefsValues: const {'app_settings': '{"weeklyGoal":1}'},
     );
+    await _scrollToWeek(tester);
 
     expect(find.text('Weekly goal reached!'), findsOneWidget);
     expect(find.text('3-week streak'), findsOneWidget);

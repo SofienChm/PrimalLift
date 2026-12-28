@@ -2132,7 +2132,7 @@ abstract class AppLocalizations {
   /// No description provided for @healthIntro.
   ///
   /// In en, this message translates to:
-  /// **'Save each day you train as a strength workout in {app}. PrimalLift only adds workouts: it never reads your health data.'**
+  /// **'Save each day you train as a strength workout in {app}.'**
   String healthIntro(String app);
 
   /// No description provided for @healthSwitch.
@@ -2194,6 +2194,102 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'{days} / {goal} days this week'**
   String widgetProgress(int days, int goal);
+
+  /// No description provided for @caloriesValue.
+  ///
+  /// In en, this message translates to:
+  /// **'≈ {kcal} kcal'**
+  String caloriesValue(String kcal);
+
+  /// No description provided for @homeCaloriesTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Calories today'**
+  String get homeCaloriesTitle;
+
+  /// No description provided for @homeCaloriesEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'Log a workout to see the calories you burn.'**
+  String get homeCaloriesEmpty;
+
+  /// No description provided for @homeCaloriesFromWatch.
+  ///
+  /// In en, this message translates to:
+  /// **'From your watch'**
+  String get homeCaloriesFromWatch;
+
+  /// No description provided for @homeCaloriesFromPhone.
+  ///
+  /// In en, this message translates to:
+  /// **'Phone activity + workout estimate'**
+  String get homeCaloriesFromPhone;
+
+  /// No description provided for @homeCaloriesEstimate.
+  ///
+  /// In en, this message translates to:
+  /// **'Workout estimate'**
+  String get homeCaloriesEstimate;
+
+  /// No description provided for @homeCaloriesNeedWeight.
+  ///
+  /// In en, this message translates to:
+  /// **'Add your weight to estimate the calories of your workouts.'**
+  String get homeCaloriesNeedWeight;
+
+  /// No description provided for @homeCaloriesAddWeight.
+  ///
+  /// In en, this message translates to:
+  /// **'Add my weight'**
+  String get homeCaloriesAddWeight;
+
+  /// No description provided for @homeCaloriesConnect.
+  ///
+  /// In en, this message translates to:
+  /// **'Count your whole day with {app}.'**
+  String homeCaloriesConnect(String app);
+
+  /// No description provided for @homeCaloriesConnectAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Connect'**
+  String get homeCaloriesConnectAction;
+
+  /// No description provided for @healthWorkoutsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Workouts'**
+  String get healthWorkoutsTitle;
+
+  /// No description provided for @healthCaloriesTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Calories'**
+  String get healthCaloriesTitle;
+
+  /// No description provided for @healthCaloriesSwitch.
+  ///
+  /// In en, this message translates to:
+  /// **'Show my calories on Home'**
+  String get healthCaloriesSwitch;
+
+  /// No description provided for @healthCaloriesNote.
+  ///
+  /// In en, this message translates to:
+  /// **'PrimalLift reads today\'s active calories and steps from {app}. If a watch recorded them, its count is used. Otherwise your phone\'s activity is added to an estimate of your workout. Nothing is stored or sent.'**
+  String healthCaloriesNote(String app);
+
+  /// No description provided for @healthCaloriesDenied.
+  ///
+  /// In en, this message translates to:
+  /// **'{app} did not allow PrimalLift to read your calories. You can change this in {app}.'**
+  String healthCaloriesDenied(String app);
+
+  /// No description provided for @summaryCalories.
+  ///
+  /// In en, this message translates to:
+  /// **'Calories (estimate)'**
+  String get summaryCalories;
 }
 
 class _AppLocalizationsDelegate

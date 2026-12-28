@@ -5,7 +5,8 @@ import 'package:primallift/features/health_sync/domain/health_workout.dart';
 import 'package:primallift/features/health_sync/presentation/health_sync_providers.dart';
 import 'package:primallift/l10n/app_localizations.dart';
 
-/// `/health`: save completed workouts to Apple Health or Health Connect.
+/// `/health`: save completed workouts to Apple Health or Health Connect,
+/// and read today's calories from it.
 class HealthSyncScreen extends ConsumerWidget {
   const HealthSyncScreen({super.key});
 
@@ -16,8 +17,12 @@ class HealthSyncScreen extends ConsumerWidget {
     final app = healthAppName(context);
     final availability = ref.watch(healthAvailabilityProvider);
     final enabled = ref.watch(healthSyncProvider);
+    final calories = ref.watch(healthCaloriesProvider);
     final muted = theme.textTheme.bodyMedium?.copyWith(
       color: theme.colorScheme.onSurfaceVariant,
+    );
+    final heading = theme.textTheme.titleMedium?.copyWith(
+      fontWeight: FontWeight.w700,
     );
 
     Future<void> toggle({required bool value}) async {
@@ -28,6 +33,18 @@ class HealthSyncScreen extends ConsumerWidget {
       if (!ok) {
         messenger.showSnackBar(
           SnackBar(content: Text(l10n.healthDenied(app))),
+        );
+      }
+    }
+
+    Future<void> toggleCalories({required bool value}) async {
+      final messenger = ScaffoldMessenger.of(context);
+      final ok = await ref
+          .read(healthCaloriesProvider.notifier)
+          .setEnabled(enabled: value);
+      if (!ok) {
+        messenger.showSnackBar(
+          SnackBar(content: Text(l10n.healthCaloriesDenied(app))),
         );
       }
     }
@@ -68,6 +85,8 @@ class HealthSyncScreen extends ConsumerWidget {
         HealthAvailability.available => ListView(
           padding: const EdgeInsets.symmetric(vertical: AppSpacing.md),
           children: [
+            padded(Text(l10n.healthWorkoutsTitle, style: heading)),
+            const SizedBox(height: AppSpacing.sm),
             padded(Text(l10n.healthIntro(app), style: muted)),
             const SizedBox(height: AppSpacing.md),
             SwitchListTile(
@@ -77,6 +96,16 @@ class HealthSyncScreen extends ConsumerWidget {
             ),
             const SizedBox(height: AppSpacing.md),
             padded(Text(l10n.healthTimesNote, style: muted)),
+            const SizedBox(height: AppSpacing.xl),
+            padded(Text(l10n.healthCaloriesTitle, style: heading)),
+            const SizedBox(height: AppSpacing.sm),
+            padded(Text(l10n.healthCaloriesNote(app), style: muted)),
+            const SizedBox(height: AppSpacing.md),
+            SwitchListTile(
+              title: Text(l10n.healthCaloriesSwitch),
+              value: calories,
+              onChanged: (value) => toggleCalories(value: value),
+            ),
           ],
         ),
       },

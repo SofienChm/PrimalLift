@@ -185,5 +185,6 @@ class DriftWorkoutRepository implements WorkoutRepository {
     setIndex: row.setIndex,
     weightKg: row.weightKg,
     reps: row.reps,
+    savedAt: row.updatedAt,
   );
 }
