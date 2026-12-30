@@ -1,5 +1,8 @@
+import 'dart:async';
+
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_riverpod/misc.dart' show AsyncNotifierProviderFamily;
+import 'package:primallift/core/analytics/analytics.dart';
 import 'package:primallift/core/units/weight_unit.dart';
 import 'package:primallift/features/settings/presentation/settings_providers.dart';
 import 'package:primallift/features/workouts/domain/pr_detector.dart';
@@ -211,9 +214,21 @@ class ExerciseLogController extends AsyncNotifier<ExerciseLogState> {
     state = AsyncData(
       current.copyWith(dirty: false, hadSession: sets.isNotEmpty),
     );
-    return await _hasPr(repo, uid)
-        ? SaveOutcome.savedWithPr
-        : SaveOutcome.saved;
+    final analytics = ref.read(analyticsProvider);
+    if (sets.isNotEmpty) {
+      unawaited(
+        analytics.log(
+          AnalyticsEvent.exerciseLogged(args.exerciseId, sets.length),
+        ),
+      );
+    }
+    if (await _hasPr(repo, uid)) {
+      unawaited(
+        analytics.log(AnalyticsEvent.personalRecord(args.exerciseId)),
+      );
+      return SaveOutcome.savedWithPr;
+    }
+    return SaveOutcome.saved;
   }
 
   Future<bool> _hasPr(WorkoutRepository repo, String uid) async {

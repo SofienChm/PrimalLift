@@ -1,6 +1,9 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:intl/intl.dart';
+import 'package:primallift/core/analytics/analytics.dart';
 import 'package:primallift/features/notifications/data/local_notification_reminder_scheduler.dart';
 import 'package:primallift/features/notifications/data/local_reminder_repository.dart';
 import 'package:primallift/features/notifications/domain/reminder_scheduler.dart';
@@ -29,6 +32,13 @@ class ReminderSettingsNotifier extends Notifier<ReminderSettings> {
       return false;
     }
     await _update(state.copyWith(enabled: enabled));
+    if (enabled) {
+      unawaited(
+        ref
+            .read(analyticsProvider)
+            .log(const AnalyticsEvent.remindersEnabled()),
+      );
+    }
     return true;
   }
 

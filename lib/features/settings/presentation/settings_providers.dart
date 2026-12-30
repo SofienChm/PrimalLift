@@ -1,5 +1,8 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:primallift/core/analytics/analytics.dart';
 import 'package:primallift/core/units/weight_unit.dart';
 import 'package:primallift/data/sync/doc_sync_marks.dart';
 import 'package:primallift/features/exercises/domain/equipment.dart';
@@ -58,8 +61,13 @@ class SettingsNotifier extends Notifier<AppSettings> {
       _update(state.copyWith(restSeconds: seconds));
 
   /// Clamped to 1–7 training days per week.
-  Future<void> setWeeklyGoal(int days) =>
-      _update(state.copyWith(weeklyGoal: days.clamp(1, 7)));
+  Future<void> setWeeklyGoal(int days) async {
+    final clamped = days.clamp(1, 7);
+    await _update(state.copyWith(weeklyGoal: clamped));
+    unawaited(
+      ref.read(analyticsProvider).log(AnalyticsEvent.weeklyGoalSet(clamped)),
+    );
+  }
 
   Future<void> markRestAlertsAsked() =>
       _update(state.copyWith(restAlertsAsked: true));

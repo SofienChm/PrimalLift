@@ -7,7 +7,9 @@ part 'app_settings.g.dart';
 
 enum AppThemeMode { system, dark, light }
 
-/// Device-level preferences. Telemetry is opt-in, so consent defaults to off.
+/// Device-level preferences. Usage analytics is on by default and can be
+/// turned off in You > Privacy (owner's decision, 2026-12-29); crash reports
+/// stay opt-in.
 @freezed
 abstract class AppSettings with _$AppSettings {
   const factory AppSettings({
@@ -16,7 +18,7 @@ abstract class AppSettings with _$AppSettings {
 
     /// Null follows the system language.
     String? languageCode,
-    @Default(false) bool analyticsConsent,
+    @Default(true) bool analyticsConsent,
     @Default(false) bool crashReportsConsent,
 
     /// Default rest between sets, in seconds (chosen by the product owner).

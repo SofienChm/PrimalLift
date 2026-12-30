@@ -2,7 +2,10 @@ import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:primallift/app/goal_widget_host.dart';
+import 'package:primallift/app/screen_tracking.dart';
+import 'package:primallift/core/analytics/analytics.dart';
 import 'package:primallift/features/achievements/presentation/badges_screen.dart';
+import 'package:primallift/features/app_update/presentation/update_host.dart';
 import 'package:primallift/features/auth/presentation/auth_providers.dart';
 import 'package:primallift/features/auth/presentation/auth_screen.dart';
 import 'package:primallift/features/exercises/presentation/exercise_detail_screen.dart';
@@ -240,10 +243,13 @@ final routerProvider = Provider<GoRouter>((ref) {
       ),
       StatefulShellRoute.indexedStack(
         // While the app is in use: reminders stay scheduled, the home-screen
-        // widget and the health app stay up to date.
+        // widget and the health app stay up to date, a new store release is
+        // announced.
         builder: (context, state, shell) => ReminderHost(
           child: GoalWidgetHost(
-            child: HealthSyncHost(child: MainShell(navigationShell: shell)),
+            child: HealthSyncHost(
+              child: UpdateHost(child: MainShell(navigationShell: shell)),
+            ),
           ),
         ),
         branches: [
@@ -256,6 +262,9 @@ final routerProvider = Provider<GoRouter>((ref) {
       ),
     ],
   );
-  ref.onDispose(router.dispose);
+  final stopTracking = trackScreens(router, ref.read(analyticsProvider));
+  ref
+    ..onDispose(stopTracking)
+    ..onDispose(router.dispose);
   return router;
 });

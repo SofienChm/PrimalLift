@@ -1,5 +1,8 @@
+import 'dart:async';
+
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_riverpod/misc.dart' show StreamProviderFamily;
+import 'package:primallift/core/analytics/analytics.dart';
 import 'package:primallift/core/time/clock_provider.dart';
 import 'package:primallift/data/database/database_provider.dart';
 import 'package:primallift/features/routines/data/drift_routine_repository.dart';
@@ -34,20 +37,32 @@ final routineActionsProvider = Provider<RoutineActions>(
   (ref) => RoutineActions(
     ref.watch(routineRepositoryProvider),
     () => ref.read(currentUserIdProvider),
+    ref.watch(analyticsProvider),
   ),
 );
 
 class RoutineActions {
-  RoutineActions(this._repository, this._userId);
+  RoutineActions(this._repository, this._userId, [this._analytics]);
 
   final RoutineRepository _repository;
   final String? Function() _userId;
+  final Analytics? _analytics;
 
   /// Saves [draft] and returns the routine's id.
-  Future<String> save(RoutineDraft draft) =>
-      _repository.save(_requireUser(), draft);
+  Future<String> save(RoutineDraft draft) async {
+    final id = await _repository.save(_requireUser(), draft);
+    if (draft.id == null) {
+      unawaited(
+        _analytics?.log(AnalyticsEvent.routineCreated(draft.exercises.length)),
+      );
+    }
+    return id;
+  }
 
-  Future<void> delete(String id) => _repository.delete(_requireUser(), id);
+  Future<void> delete(String id) async {
+    await _repository.delete(_requireUser(), id);
+    unawaited(_analytics?.log(const AnalyticsEvent.routineDeleted()));
+  }
 
   String _requireUser() => _userId() ?? (throw StateError('No signed-in user'));
 }
