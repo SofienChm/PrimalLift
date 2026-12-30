@@ -1,3 +1,4 @@
+import 'package:primallift/features/health_sync/domain/day_calories.dart';
 import 'package:primallift/features/health_sync/domain/health_workout.dart';
 
 /// Records what would reach the health app.
@@ -10,6 +11,11 @@ class FakeHealthGateway implements HealthGateway {
   HealthAvailability available;
   bool allow;
   int permissionRequests = 0;
+  int readPermissionRequests = 0;
+
+  /// What [readActivity] returns.
+  HealthDayData activity = const HealthDayData();
+  int reads = 0;
   int installs = 0;
   final List<HealthWorkout> written = [];
   final List<DateTime> deleted = [];
@@ -39,5 +45,17 @@ class FakeHealthGateway implements HealthGateway {
   Future<bool> deleteWorkouts(DateTime day) async {
     deleted.add(day);
     return true;
+  }
+
+  @override
+  Future<bool> requestReadPermission() async {
+    readPermissionRequests++;
+    return allow;
+  }
+
+  @override
+  Future<HealthDayData> readActivity(DateTime start, DateTime end) async {
+    reads++;
+    return activity;
   }
 }

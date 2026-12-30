@@ -16,6 +16,10 @@ abstract class WorkoutSet with _$WorkoutSet {
     required int setIndex,
     required double weightKg,
     required int reps,
+
+    /// When the set was last saved; null when unknown. The app does
+    /// not time workouts: this is the closest thing to when it was done.
+    DateTime? savedAt,
   }) = _WorkoutSet;
 }
 

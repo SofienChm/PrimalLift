@@ -6,6 +6,7 @@ import 'package:primallift/features/auth/domain/auth_user.dart';
 import 'package:primallift/features/auth/presentation/auth_providers.dart';
 import 'package:primallift/features/exercises/presentation/exercise_providers.dart';
 import 'package:primallift/features/settings/presentation/settings_providers.dart';
+import 'package:primallift/features/workouts/presentation/calorie_providers.dart';
 import 'package:primallift/features/workouts/presentation/day_summary_screen.dart';
 import 'package:primallift/features/workouts/presentation/workout_log_providers.dart';
 import 'package:primallift/l10n/app_localizations.dart';
@@ -26,6 +27,7 @@ Future<SharedPreferences> _pump(
   FakeWorkoutRepository workouts, {
   AuthUser user = _member,
   Map<String, Object> prefsValues = const {},
+  double? bodyWeightKg,
 }) async {
   tester.view.physicalSize = const Size(1170, 2532);
   tester.view.devicePixelRatio = 3;
@@ -43,6 +45,7 @@ Future<SharedPreferences> _pump(
         currentUserIdProvider.overrideWithValue('u1'),
         exerciseRepositoryProvider.overrideWithValue(FakeExerciseRepository()),
         workoutRepositoryProvider.overrideWithValue(workouts),
+        bodyWeightKgProvider.overrideWithValue(bodyWeightKg),
       ],
       child: MaterialApp(
         localizationsDelegates: const [
@@ -107,12 +110,23 @@ void main() {
     expect(find.text('+108% vs last time'), findsOneWidget);
     expect(find.text('1 set · 15 reps'), findsOneWidget);
     expect(find.text('First time'), findsOneWidget);
+    // No body weight in the profile: no calorie estimate.
+    expect(find.text('Calories (estimate)'), findsNothing);
     // Members are not asked to create an account.
     expect(find.text('Back up your progress'), findsNothing);
 
     await tester.tap(find.text('Done'));
     await tester.pumpAndSettle();
     expect(find.byType(DaySummaryScreen), findsNothing);
+  });
+
+  testWidgets('estimates calories once the body weight is known', (
+    tester,
+  ) async {
+    await _pump(tester, await _trainedTwice(), bodyWeightKg: 80);
+    // 3 sets × (45 s + 90 s) = 0.1125 h; 5 × 80 kg × 0.1125 h = 45 kcal.
+    expect(find.text('Calories (estimate)'), findsOneWidget);
+    expect(find.text('≈ 45 kcal'), findsOneWidget);
   });
 
   testWidgets('empty day', (tester) async {

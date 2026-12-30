@@ -108,7 +108,7 @@ void main() {
     expect(find.text('Off'), findsWidgets);
 
     await _openHealth(tester);
-    expect(find.textContaining('never reads your health data'), findsOne);
+    expect(find.textContaining('as a strength workout'), findsOne);
     await tester.tap(find.text('Save my workouts'));
     await tester.pumpAndSettle();
     expect(gateway.permissionRequests, 1);
@@ -168,8 +168,46 @@ void main() {
       findsOneWidget,
     );
     expect(prefs.getBool('health_sync_enabled'), isNot(isTrue));
-    final toggle = tester.widget<SwitchListTile>(find.byType(SwitchListTile));
+    final toggle = tester.widget<SwitchListTile>(
+      find.byType(SwitchListTile).first,
+    );
     expect(toggle.value, isFalse);
+  });
+
+  testWidgets('calories: asks to read, separately from workouts', (
+    tester,
+  ) async {
+    final gateway = FakeHealthGateway();
+    final prefs = await _pump(tester, gateway: gateway);
+    await _openHealth(tester);
+    await tester.tap(find.text('Show my calories on Home'));
+    await tester.pumpAndSettle();
+
+    expect(gateway.readPermissionRequests, 1);
+    expect(gateway.permissionRequests, 0);
+    expect(prefs.getBool('health_calories_enabled'), isTrue);
+    expect(prefs.getBool('health_sync_enabled'), isNot(isTrue));
+
+    await tester.tap(find.text('Show my calories on Home'));
+    await tester.pumpAndSettle();
+    expect(prefs.getBool('health_calories_enabled'), isFalse);
+  });
+
+  testWidgets('calories refused: stays off and explains', (tester) async {
+    final gateway = FakeHealthGateway(allow: false);
+    final prefs = await _pump(tester, gateway: gateway);
+    await _openHealth(tester);
+    await tester.tap(find.text('Show my calories on Home'));
+    await tester.pumpAndSettle();
+
+    expect(
+      find.text(
+        'Health Connect did not allow PrimalLift to read your calories. '
+        'You can change this in Health Connect.',
+      ),
+      findsOneWidget,
+    );
+    expect(prefs.getBool('health_calories_enabled'), isNot(isTrue));
   });
 
   testWidgets('Health Connect missing: offers to install it', (tester) async {

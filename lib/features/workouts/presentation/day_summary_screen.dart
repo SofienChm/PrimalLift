@@ -11,6 +11,7 @@ import 'package:primallift/features/exercises/domain/exercise.dart';
 import 'package:primallift/features/exercises/presentation/exercise_providers.dart';
 import 'package:primallift/features/settings/presentation/settings_providers.dart';
 import 'package:primallift/features/workouts/domain/day_summary.dart';
+import 'package:primallift/features/workouts/presentation/calorie_providers.dart';
 import 'package:primallift/features/workouts/presentation/day_summary_providers.dart';
 import 'package:primallift/features/workouts/presentation/widgets/summary_widgets.dart';
 import 'package:primallift/l10n/app_localizations.dart';
@@ -119,6 +120,7 @@ class _Body extends ConsumerWidget {
     final heading = theme.textTheme.titleMedium?.copyWith(
       fontWeight: FontWeight.w700,
     );
+    final estimate = ref.watch(dayWorkoutEstimateProvider(summary.day));
 
     return ListView(
       padding: const EdgeInsets.all(AppSpacing.lg),
@@ -145,6 +147,16 @@ class _Body extends ConsumerWidget {
             ),
           ],
         ),
+        // Shown only when the profile has a body weight.
+        if (estimate != null) ...[
+          const SizedBox(height: AppSpacing.sm),
+          SummaryStat(
+            label: l10n.summaryCalories,
+            value: l10n.caloriesValue(
+              NumberFormat.decimalPattern(locale).format(estimate.kcal.round()),
+            ),
+          ),
+        ],
         if (summary.prs.isNotEmpty) ...[
           const SizedBox(height: AppSpacing.xl),
           Text(l10n.summaryRecords, style: heading),

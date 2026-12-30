@@ -711,7 +711,7 @@
   },
   "healthAppleHealth": "Apple Health",
   "healthHealthConnect": "Health Connect",
-  "healthIntro": "Save each day you train as a strength workout in {app}. PrimalLift only adds workouts: it never reads your health data.",
+  "healthIntro": "Save each day you train as a strength workout in {app}.",
   "@healthIntro": {
     "placeholders": {
       "app": {
@@ -745,5 +745,61 @@
         "type": "int"
       }
     }
-  }
+  },
+  "caloriesValue": "≈ {kcal} kcal",
+  "@caloriesValue": {
+    "placeholders": {
+      "kcal": {
+        "type": "String"
+      }
+    }
+  },
+  "homeCaloriesTitle": "Calories today",
+  "homeCaloriesEmpty": "Log a workout to see the calories you burn.",
+  "homeCaloriesFromWatch": "From your watch",
+  "homeCaloriesFromPhone": "Phone activity + workout estimate",
+  "homeCaloriesEstimate": "Workout estimate",
+  "homeCaloriesNeedWeight": "Add your weight to estimate the calories of your workouts.",
+  "homeCaloriesAddWeight": "Add my weight",
+  "homeCaloriesConnect": "Count your whole day with {app}.",
+  "@homeCaloriesConnect": {
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "homeCaloriesConnectAction": "Connect",
+  "healthWorkoutsTitle": "Workouts",
+  "healthCaloriesTitle": "Calories",
+  "healthCaloriesSwitch": "Show my calories on Home",
+  "healthCaloriesNote": "PrimalLift reads today's active calories and steps from {app}. If a watch recorded them, its count is used. Otherwise your phone's activity is added to an estimate of your workout. Nothing is stored or sent.",
+  "@healthCaloriesNote": {
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "healthCaloriesDenied": "{app} did not allow PrimalLift to read your calories. You can change this in {app}.",
+  "@healthCaloriesDenied": {
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "summaryCalories": "Calories (estimate)",
+  "updateTitle": "A new version is available",
+  "updateVersion": "Version {version} is ready to install.",
+  "@updateVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "updateWhatsNew": "What's new",
+  "updateLater": "Later",
+  "updateNow": "Update"
 }

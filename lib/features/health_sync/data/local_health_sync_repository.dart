@@ -10,6 +10,7 @@ class LocalHealthSyncRepository implements HealthSyncRepository {
 
   static const _enabledKey = 'health_sync_enabled';
   static const _dayKey = 'health_sync_day';
+  static const _caloriesKey = 'health_calories_enabled';
 
   final SharedPreferences _prefs;
 
@@ -35,4 +36,11 @@ class LocalHealthSyncRepository implements HealthSyncRepository {
   Future<void> setTracked(TrackedHealthDay? day) => day == null
       ? _prefs.remove(_dayKey)
       : _prefs.setString(_dayKey, jsonEncode(day.toJson()));
+
+  @override
+  bool get caloriesEnabled => _prefs.getBool(_caloriesKey) ?? false;
+
+  @override
+  Future<void> setCaloriesEnabled({required bool enabled}) =>
+      _prefs.setBool(_caloriesKey, enabled);
 }

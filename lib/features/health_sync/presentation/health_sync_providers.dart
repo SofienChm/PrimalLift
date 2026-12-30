@@ -1,7 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:primallift/core/time/clock_provider.dart';
 import 'package:primallift/features/health_sync/data/health_package_gateway.dart';
 import 'package:primallift/features/health_sync/data/local_health_sync_repository.dart';
+import 'package:primallift/features/health_sync/domain/day_calories.dart';
 import 'package:primallift/features/health_sync/domain/health_workout.dart';
 import 'package:primallift/features/settings/presentation/settings_providers.dart';
 import 'package:primallift/l10n/app_localizations.dart';
@@ -57,6 +59,56 @@ class HealthSyncNotifier extends Notifier<bool> {
 final healthSyncProvider = NotifierProvider<HealthSyncNotifier, bool>(
   HealthSyncNotifier.new,
 );
+
+/// Whether today's calories are read from the health app (per device).
+class HealthCaloriesNotifier extends Notifier<bool> {
+  @override
+  bool build() => ref.watch(healthSyncRepositoryProvider).caloriesEnabled;
+
+  /// Turning it on asks the health app first. Returns false, and stays
+  /// off, when it refuses.
+  Future<bool> setEnabled({required bool enabled}) async {
+    if (enabled) {
+      bool allowed;
+      try {
+        allowed = await ref.read(healthGatewayProvider).requestReadPermission();
+      } on Object {
+        allowed = false;
+      }
+      if (!allowed) return false;
+    }
+    state = enabled;
+    await ref
+        .read(healthSyncRepositoryProvider)
+        .setCaloriesEnabled(enabled: enabled);
+    return true;
+  }
+}
+
+final healthCaloriesProvider = NotifierProvider<HealthCaloriesNotifier, bool>(
+  HealthCaloriesNotifier.new,
+);
+
+/// Today's active calories and steps from the health app, from midnight to
+/// now; null when reading is off or fails. Read again when invalidated
+/// (Home does so on app resume).
+final FutureProvider<HealthDayData?> healthTodayActivityProvider =
+    FutureProvider.autoDispose<HealthDayData?>((
+      ref,
+    ) async {
+      if (!ref.watch(healthCaloriesProvider)) return null;
+      final availability = await ref.watch(healthAvailabilityProvider.future);
+      if (availability != HealthAvailability.available) return null;
+      final now = ref.read(clockProvider)();
+      try {
+        return await ref
+            .read(healthGatewayProvider)
+            .readActivity(DateTime(now.year, now.month, now.day), now);
+      } on Object {
+        // Calories from the health app are optional: fall back to the estimate.
+        return null;
+      }
+    });
 
 /// "Apple Health" on iOS, "Health Connect" elsewhere.
 String healthAppName(BuildContext context) {
