@@ -40,6 +40,17 @@
                 <action android:name="android.intent.action.MAIN"/>
                 <category android:name="android.intent.category.LAUNCHER"/>
             </intent-filter>
+            <!-- Program links https://<hosting>/p/<code> open the app (App
+                 Links, verified with hosting/public/.well-known/assetlinks.json);
+                 Flutter hands the path to go_router. -->
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="https" />
+                <data android:host="${programLinkHost}" />
+                <data android:pathPrefix="/p/" />
+            </intent-filter>
         </activity>
         <!-- Health Connect links here to explain why PrimalLift asks for its
              permission (Android 13 and lower): opens the privacy policy. -->

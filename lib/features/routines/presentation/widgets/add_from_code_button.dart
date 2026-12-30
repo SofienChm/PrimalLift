@@ -16,7 +16,7 @@ class AddFromCodeButton extends StatelessWidget {
       builder: (_) => const _CodeDialog(),
     );
     if (code != null && context.mounted) {
-      unawaited(context.push('/shared-program/$code'));
+      unawaited(context.push('/library/shared-program/$code'));
     }
   }
 

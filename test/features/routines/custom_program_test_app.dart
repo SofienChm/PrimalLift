@@ -23,13 +23,15 @@ import 'fake_routine_repository.dart';
 import 'fake_shared_program_repository.dart';
 
 /// Pumps the Library with the custom program and shared program pages, on
-/// fakes only. [shared] collects the texts sent to the share sheet.
+/// fakes only. [shared] collects the texts sent to the share sheet;
+/// [linkHost] puts a program link in them.
 Future<void> pumpCustomProgramApp(
   WidgetTester tester, {
   required FakeCustomProgramRepository programs,
   FakeRoutineRepository? routines,
   FakeSharedProgramRepository? cloud,
   List<String>? shared,
+  String? linkHost,
   bool hasAccount = true,
   Map<String, Object> prefs = const {},
   String initial = '/library',
@@ -43,7 +45,17 @@ Future<void> pumpCustomProgramApp(
   final router = GoRouter(
     initialLocation: initial,
     routes: [
-      GoRoute(path: '/library', builder: (_, _) => const LibraryScreen()),
+      GoRoute(
+        path: '/library',
+        builder: (_, _) => const LibraryScreen(),
+        routes: [
+          GoRoute(
+            path: 'shared-program/:code',
+            builder: (_, state) =>
+                SharedProgramScreen(code: state.pathParameters['code']!),
+          ),
+        ],
+      ),
       GoRoute(
         path: '/custom-program/:programId',
         builder: (_, state) => CustomProgramDetailScreen(
@@ -59,11 +71,6 @@ Future<void> pumpCustomProgramApp(
       GoRoute(
         path: '/custom-program-edit',
         builder: (_, _) => const CustomProgramEditorScreen(),
-      ),
-      GoRoute(
-        path: '/shared-program/:code',
-        builder: (_, state) =>
-            SharedProgramScreen(code: state.pathParameters['code']!),
       ),
       GoRoute(
         path: '/routine/:routineId',
@@ -95,6 +102,7 @@ Future<void> pumpCustomProgramApp(
           cloud ?? FakeSharedProgramRepository(),
         ),
         canShareProgramsProvider.overrideWithValue(hasAccount),
+        programLinkHostProvider.overrideWithValue(linkHost),
         sharerNameSuggestionProvider.overrideWithValue('Sam'),
         shareTextProvider.overrideWithValue(
           (text) async => shared?.add(text),

@@ -8,6 +8,7 @@ import 'package:primallift/core/entitlements/entitlement_service.dart';
 import 'package:primallift/core/theme/app_spacing.dart';
 import 'package:primallift/features/routines/domain/custom_program.dart';
 import 'package:primallift/features/routines/domain/routine.dart';
+import 'package:primallift/features/routines/domain/share_code.dart';
 import 'package:primallift/features/routines/domain/shared_program.dart';
 import 'package:primallift/features/routines/presentation/program_sharing_providers.dart';
 import 'package:primallift/l10n/app_localizations.dart';
@@ -28,6 +29,7 @@ Future<void> shareProgramFlow(
   final messenger = ScaffoldMessenger.of(context);
   final actions = ref.read(programSharingActionsProvider);
   final shareText = ref.read(shareTextProvider);
+  final linkHost = ref.read(programLinkHostProvider);
 
   if (!ref.read(canShareProgramsProvider)) {
     await _inviteGuest(context, l10n);
@@ -56,7 +58,15 @@ Future<void> shareProgramFlow(
   } finally {
     onBusy?.call(false);
   }
-  await shareText(l10n.shareMessage(program.name, code));
+  await shareText(
+    linkHost == null
+        ? l10n.shareMessage(program.name, code)
+        : l10n.shareMessageWithLink(
+            program.name,
+            programLink(linkHost, code).toString(),
+            code,
+          ),
+  );
 }
 
 Future<void> _inviteGuest(

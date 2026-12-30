@@ -24,3 +24,22 @@ String? normalizeShareCode(String input) {
   }
   return code;
 }
+
+/// Path segment of a program link: `https://<host>/p/<code>`.
+const programLinkSegment = 'p';
+
+/// The link that opens the shared program [code]: the app when it is
+/// installed (App Links, Universal Links), otherwise a web page with the
+/// code and the store buttons.
+Uri programLink(String host, String code) =>
+    Uri(scheme: 'https', host: host, pathSegments: [programLinkSegment, code]);
+
+/// The share code of a program link path (`/p/<code>`, any host), or null
+/// when [uri] is not one.
+String? shareCodeFromLink(Uri uri) {
+  final segments = uri.pathSegments.where((s) => s.isNotEmpty).toList();
+  if (segments.length != 2 || segments.first != programLinkSegment) {
+    return null;
+  }
+  return normalizeShareCode(segments.last);
+}

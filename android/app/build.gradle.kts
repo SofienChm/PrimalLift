@@ -44,15 +44,21 @@ android {
             dimension = "env"
             applicationIdSuffix = ".dev"
             resValue("string", "app_name", "PrimalLift Dev")
+            // Program links (App Links), same host as AppFlavor.programLinkHost.
+            manifestPlaceholders["programLinkHost"] = "primallift-dev.web.app"
         }
         create("staging") {
             dimension = "env"
             applicationIdSuffix = ".staging"
             resValue("string", "app_name", "PrimalLift Staging")
+            // Program links (App Links), same host as AppFlavor.programLinkHost.
+            manifestPlaceholders["programLinkHost"] = "primallift-staging.web.app"
         }
         create("prod") {
             dimension = "env"
             resValue("string", "app_name", "PrimalLift")
+            // Program links (App Links), same host as AppFlavor.programLinkHost.
+            manifestPlaceholders["programLinkHost"] = "primallift-prod.web.app"
         }
     }
 

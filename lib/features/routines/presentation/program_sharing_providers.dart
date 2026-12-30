@@ -30,6 +30,11 @@ final canShareProgramsProvider = Provider<bool>((_) => false);
 /// in `feature_links.dart`.
 final sharerNameSuggestionProvider = Provider<String?>((_) => null);
 
+/// Host of program links (`https://<host>/p/<code>`): the flavor's Firebase
+/// Hosting site, overridden in `bootstrap`. Null (tests) sends the code
+/// without a link.
+final programLinkHostProvider = Provider<String?>((_) => null);
+
 /// Opens the system share sheet with the given text. Override in tests.
 final shareTextProvider = Provider<Future<void> Function(String text)>(
   (_) =>

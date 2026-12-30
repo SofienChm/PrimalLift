@@ -12,6 +12,7 @@ import 'package:primallift/app/feature_links.dart';
 import 'package:primallift/app/sync.dart';
 import 'package:primallift/core/analytics/analytics.dart';
 import 'package:primallift/data/analytics/firebase_analytics_service.dart';
+import 'package:primallift/features/routines/presentation/program_sharing_providers.dart';
 import 'package:primallift/features/settings/data/local_settings_repository.dart';
 import 'package:primallift/features/settings/presentation/settings_providers.dart';
 import 'package:primallift/firebase/firebase_options_dev.dart' as dev_options;
@@ -29,6 +30,15 @@ enum AppFlavor {
     AppFlavor.dev => dev_options.DefaultFirebaseOptions.currentPlatform,
     AppFlavor.staging => staging_options.DefaultFirebaseOptions.currentPlatform,
     AppFlavor.prod => prod_options.DefaultFirebaseOptions.currentPlatform,
+  };
+
+  /// Firebase Hosting site of program links (`/p/<code>`). Each flavor
+  /// links to its own project, like its data; keep in step with the
+  /// Android `programLinkHost` placeholder and the iOS entitlements.
+  String get programLinkHost => switch (this) {
+    AppFlavor.dev => 'primallift-dev.web.app',
+    AppFlavor.staging => 'primallift-staging.web.app',
+    AppFlavor.prod => 'primallift-prod.web.app',
   };
 }
 
@@ -63,6 +73,7 @@ Future<void> bootstrap(AppFlavor flavor) async {
       overrides: [
         sharedPreferencesProvider.overrideWithValue(prefs),
         analyticsProvider.overrideWithValue(FirebaseAnalyticsService()),
+        programLinkHostProvider.overrideWithValue(flavor.programLinkHost),
         ...featureLinks,
       ],
       child: const SyncHost(child: PrimalLiftApp()),

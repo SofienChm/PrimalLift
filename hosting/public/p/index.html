@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<!--
+  Program link page: https://<hosting>/p/<code>. Phones with PrimalLift open
+  the app instead (App Links / Universal Links); everyone else lands here and
+  gets the code and the store buttons. Static, no cookies, no analytics, no
+  network request: the code is read from the address only.
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <title>PrimalLift workout program</title>
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; display: flex; align-items: center;
+      justify-content: center; padding: 24px; background: #0B0B0D;
+      color: #FFFFFF; text-align: center;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    main { width: 100%; max-width: 400px; }
+    img { width: 128px; height: 128px; border-radius: 24px; }
+    h1 { font-size: 24px; margin: 24px 0 8px; }
+    p { color: #A1A1AA; line-height: 1.5; margin: 8px 0; }
+    .card { background: #16161A; border-radius: 12px; padding: 16px; margin: 24px 0; }
+    .code {
+      font-size: 32px; font-weight: 700; letter-spacing: 6px; color: #FFFFFF;
+      margin: 8px 0; font-variant-numeric: tabular-nums;
+    }
+    button, a.store {
+      display: block; width: 100%; min-height: 48px; padding: 12px 16px;
+      border-radius: 999px; font-size: 16px; font-weight: 600;
+      text-decoration: none; cursor: pointer; margin: 12px 0 0;
+    }
+    button { background: #1F1F25; color: #FFFFFF; border: 0; }
+    a.store { background: #FF3B30; color: #FFFFFF; }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <main>
+    <img src="/logo.png" alt="PrimalLift">
+    <div id="valid">
+      <h1 data-t="title">Someone shared a workout program with you</h1>
+      <p data-t="intro">Get PrimalLift, then add it from your Library.</p>
+      <div class="card">
+        <p data-t="steps">In the app, open Library, tap "Add from code" and enter:</p>
+        <div class="code" id="code"></div>
+        <button type="button" id="copy" data-t="copy">Copy the code</button>
+      </div>
+      <a class="store" id="appStore" href="https://apps.apple.com/app/id6847166244" data-t="appStore">Download on the App Store</a>
+      <a class="store" id="playStore" href="https://play.google.com/store/apps/details?id=com.primallift.app" data-t="playStore">Get it on Google Play</a>
+    </div>
+    <div id="invalid" class="hidden">
+      <h1 data-t="invalidTitle">This link is not valid</h1>
+      <p data-t="invalidBody">Ask the person who sent it for the program code.</p>
+    </div>
+  </main>
+  <script>
+    (function () {
+      // Same alphabet and length as lib/features/routines/domain/share_code.dart.
+      var alphabet = '23456789ABCDEFGHJKLMNPQRSTUVWXYZ';
+      var texts = {
+        fr: {
+          title: 'Quelqu’un vous a partagé un programme d’entraînement',
+          intro: 'Installez PrimalLift, puis ajoutez-le depuis votre Bibliothèque.',
+          steps: 'Dans l’app, ouvrez Bibliothèque, touchez « Ajouter avec un code » et saisissez :',
+          copy: 'Copier le code',
+          copied: 'Code copié',
+          appStore: 'Télécharger dans l’App Store',
+          playStore: 'Disponible sur Google Play',
+          invalidTitle: 'Ce lien n’est pas valide',
+          invalidBody: 'Demandez le code du programme à la personne qui l’a envoyé.',
+          pageTitle: 'Programme d’entraînement PrimalLift'
+        }
+      };
+      var lang = (navigator.language || 'en').slice(0, 2).toLowerCase();
+      var t = texts[lang];
+      if (t) {
+        document.documentElement.lang = lang;
+        document.title = t.pageTitle;
+        document.querySelectorAll('[data-t]').forEach(function (el) {
+          var value = t[el.getAttribute('data-t')];
+          if (value) el.textContent = value;
+        });
+      }
+
+      var parts = location.pathname.split('/').filter(Boolean);
+      var code = (parts[1] || '').toUpperCase().replace(/[\s-]/g, '');
+      var valid = parts.length === 2 && parts[0] === 'p' &&
+        code.length === 6 &&
+        code.split('').every(function (c) { return alphabet.indexOf(c) >= 0; });
+      if (!valid) {
+        document.getElementById('valid').classList.add('hidden');
+        document.getElementById('invalid').classList.remove('hidden');
+        return;
+      }
+      document.getElementById('code').textContent = code;
+
+      // Show only the store of this phone; both on a computer.
+      var ua = navigator.userAgent;
+      if (/iPhone|iPad|iPod/.test(ua)) {
+        document.getElementById('playStore').classList.add('hidden');
+      } else if (/Android/.test(ua)) {
+        document.getElementById('appStore').classList.add('hidden');
+      }
+
+      var copy = document.getElementById('copy');
+      if (!navigator.clipboard) {
+        copy.classList.add('hidden');
+        return;
+      }
+      copy.addEventListener('click', function () {
+        navigator.clipboard.writeText(code).then(function () {
+          copy.textContent = t ? t.copied : 'Code copied';
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

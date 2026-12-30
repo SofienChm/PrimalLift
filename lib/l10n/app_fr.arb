@@ -416,6 +416,7 @@
   "shareDialogChanged": "Vous avez modifié ce programme depuis son partage. Le partager crée un nouveau code, et l'ancien ne fonctionne plus.",
   "shareNameLabel": "Nom affiché avec le programme (facultatif)",
   "shareMessage": "Voici mon programme d'entraînement « {name} » sur PrimalLift.\nDans l'app, ouvrez Bibliothèque, touchez « Ajouter avec un code » et saisissez : {code}",
+  "shareMessageWithLink": "Voici mon programme d'entraînement « {name} » sur PrimalLift.\nOuvrez-le : {link}\nOu dans l'app, ouvrez Bibliothèque, touchez « Ajouter avec un code » et saisissez : {code}",
   "shareError": "Impossible de partager. Vérifiez votre connexion et réessayez.",
   "shareStatus": "Partagé · code {code}",
   "shareStatusHint": "Les gens saisissent ce code dans Bibliothèque > Ajouter avec un code.",

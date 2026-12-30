@@ -871,6 +871,20 @@
       }
     }
   },
+  "shareMessageWithLink": "Here is my workout program \"{name}\" on PrimalLift.\nOpen it: {link}\nOr in the app, open Library, tap \"Add from code\" and enter: {code}",
+  "@shareMessageWithLink": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "link": {
+        "type": "String"
+      },
+      "code": {
+        "type": "String"
+      }
+    }
+  },
   "shareError": "Couldn't share. Check your connection and try again.",
   "shareStatus": "Shared · code {code}",
   "@shareStatus": {

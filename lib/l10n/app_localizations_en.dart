@@ -1478,6 +1478,11 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
+  String shareMessageWithLink(String name, String link, String code) {
+    return 'Here is my workout program \"$name\" on PrimalLift.\nOpen it: $link\nOr in the app, open Library, tap \"Add from code\" and enter: $code';
+  }
+
+  @override
   String get shareError =>
       'Couldn\'t share. Check your connection and try again.';
 
