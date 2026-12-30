@@ -1314,4 +1314,21 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get summaryCalories => 'Calories (estimate)';
+
+  @override
+  String get updateTitle => 'A new version is available';
+
+  @override
+  String updateVersion(String version) {
+    return 'Version $version is ready to install.';
+  }
+
+  @override
+  String get updateWhatsNew => 'What\'s new';
+
+  @override
+  String get updateLater => 'Later';
+
+  @override
+  String get updateNow => 'Update';
 }

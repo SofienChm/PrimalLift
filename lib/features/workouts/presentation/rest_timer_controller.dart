@@ -1,6 +1,7 @@
 import 'dart:async';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:primallift/core/analytics/analytics.dart';
 import 'package:primallift/core/time/clock_provider.dart';
 import 'package:primallift/features/settings/presentation/settings_providers.dart';
 import 'package:primallift/features/workouts/data/local_notification_rest_alarm.dart';
@@ -33,6 +34,9 @@ class RestTimerController extends Notifier<RestTimer?> {
   void start() {
     final seconds = ref.read(settingsProvider).restSeconds;
     state = RestTimer.start(_now(), Duration(seconds: seconds));
+    unawaited(
+      ref.read(analyticsProvider).log(const AnalyticsEvent.restTimerStarted()),
+    );
   }
 
   void adjust(Duration delta) {

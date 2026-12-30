@@ -365,5 +365,17 @@
   "healthCaloriesSwitch": "Afficher mes calories sur l'accueil",
   "healthCaloriesNote": "PrimalLift lit les calories actives et les pas du jour dans {app}. Si une montre les a enregistrés, son total est utilisé. Sinon, l'activité de votre téléphone est ajoutée à une estimation de votre séance. Rien n'est conservé ni envoyé.",
   "healthCaloriesDenied": "{app} n'a pas autorisé PrimalLift à lire vos calories. Vous pouvez le modifier dans {app}.",
-  "summaryCalories": "Calories (estimation)"
+  "summaryCalories": "Calories (estimation)",
+  "updateTitle": "Une nouvelle version est disponible",
+  "updateVersion": "La version {version} est prête à être installée.",
+  "@updateVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "updateWhatsNew": "Nouveautés",
+  "updateLater": "Plus tard",
+  "updateNow": "Mettre à jour"
 }

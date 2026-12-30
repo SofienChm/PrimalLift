@@ -27,18 +27,21 @@ Future<(ProviderContainer, FakeTelemetryGateway, SharedPreferences)> _setup([
 }
 
 void main() {
-  test('defaults: dark, kg, system language, telemetry off', () async {
-    final (container, _, _) = await _setup();
-    final settings = container.read(settingsProvider);
+  test(
+    'defaults: dark, kg, system language, analytics on, crashes off',
+    () async {
+      final (container, _, _) = await _setup();
+      final settings = container.read(settingsProvider);
 
-    expect(settings.weightUnit, WeightUnit.kg);
-    expect(settings.themeMode, AppThemeMode.dark);
-    expect(settings.languageCode, isNull);
-    expect(settings.analyticsConsent, isFalse);
-    expect(settings.crashReportsConsent, isFalse);
-    expect(container.read(themeModeProvider), ThemeMode.dark);
-    expect(container.read(localeProvider), isNull);
-  });
+      expect(settings.weightUnit, WeightUnit.kg);
+      expect(settings.themeMode, AppThemeMode.dark);
+      expect(settings.languageCode, isNull);
+      expect(settings.analyticsConsent, isTrue);
+      expect(settings.crashReportsConsent, isFalse);
+      expect(container.read(themeModeProvider), ThemeMode.dark);
+      expect(container.read(localeProvider), isNull);
+    },
+  );
 
   test('changes are persisted and reloaded', () async {
     final (container, _, prefs) = await _setup();

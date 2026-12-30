@@ -10,6 +10,8 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:primallift/app/app.dart';
 import 'package:primallift/app/feature_links.dart';
 import 'package:primallift/app/sync.dart';
+import 'package:primallift/core/analytics/analytics.dart';
+import 'package:primallift/data/analytics/firebase_analytics_service.dart';
 import 'package:primallift/features/settings/data/local_settings_repository.dart';
 import 'package:primallift/features/settings/presentation/settings_providers.dart';
 import 'package:primallift/firebase/firebase_options_dev.dart' as dev_options;
@@ -38,7 +40,8 @@ Future<void> bootstrap(AppFlavor flavor) async {
 
   final prefs = await SharedPreferences.getInstance();
 
-  // Privacy: collection is off unless the user opted in (Profile > Privacy).
+  // Privacy: analytics is on unless the user turned it off; crash reports
+  // are off unless they opted in (You > Privacy).
   final settings = LocalSettingsRepository(prefs).load();
   await FirebaseAnalytics.instance.setAnalyticsCollectionEnabled(
     settings.analyticsConsent,
@@ -59,6 +62,7 @@ Future<void> bootstrap(AppFlavor flavor) async {
     ProviderScope(
       overrides: [
         sharedPreferencesProvider.overrideWithValue(prefs),
+        analyticsProvider.overrideWithValue(FirebaseAnalyticsService()),
         ...featureLinks,
       ],
       child: const SyncHost(child: PrimalLiftApp()),

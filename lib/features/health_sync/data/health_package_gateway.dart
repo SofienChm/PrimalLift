@@ -4,11 +4,11 @@ import 'package:health/health.dart';
 import 'package:primallift/features/health_sync/domain/day_calories.dart';
 import 'package:primallift/features/health_sync/domain/health_workout.dart';
 
-/// Whether this build may use HealthKit. Off until the HealthKit capability
-/// is on the Runner target and in the App Store provisioning profile
-/// (docs/ios_health_and_widget_setup.md): without it every HealthKit call
-/// fails, so Apple Health is hidden on iOS.
-const healthKitEnabled = false;
+/// Whether this build may use HealthKit. Needs the HealthKit entitlement
+/// (`ios/Runner/Runner.entitlements`) and an App Store provisioning profile
+/// that includes it (renewed 2026-12-30); without them every HealthKit call
+/// fails, so set this to false to hide Apple Health on iOS.
+const healthKitEnabled = true;
 
 /// [HealthGateway] over the `health` package. Writes workouts; reads only
 /// active calories and steps, each behind its own permission.

@@ -234,7 +234,7 @@ return $default(_that.weightUnit,_that.themeMode,_that.languageCode,_that.analyt
 @JsonSerializable()
 
 class _AppSettings implements AppSettings {
-  const _AppSettings({this.weightUnit = WeightUnit.kg, this.themeMode = AppThemeMode.dark, this.languageCode, this.analyticsConsent = false, this.crashReportsConsent = false, this.restSeconds = 90, this.restAlertsAsked = false, this.summaryGuestPromptShown = false,  List<Equipment>? homeEquipment, this.weeklyGoal = 3}): _homeEquipment = homeEquipment;
+  const _AppSettings({this.weightUnit = WeightUnit.kg, this.themeMode = AppThemeMode.dark, this.languageCode, this.analyticsConsent = true, this.crashReportsConsent = false, this.restSeconds = 90, this.restAlertsAsked = false, this.summaryGuestPromptShown = false,  List<Equipment>? homeEquipment, this.weeklyGoal = 3}): _homeEquipment = homeEquipment;
   factory _AppSettings.fromJson(Map<String, dynamic> json) => _$AppSettingsFromJson(json);
 
 @override@JsonKey() final  WeightUnit weightUnit;

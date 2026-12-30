@@ -1328,4 +1328,21 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get summaryCalories => 'Calories (estimation)';
+
+  @override
+  String get updateTitle => 'Une nouvelle version est disponible';
+
+  @override
+  String updateVersion(String version) {
+    return 'La version $version est prête à être installée.';
+  }
+
+  @override
+  String get updateWhatsNew => 'Nouveautés';
+
+  @override
+  String get updateLater => 'Plus tard';
+
+  @override
+  String get updateNow => 'Mettre à jour';
 }

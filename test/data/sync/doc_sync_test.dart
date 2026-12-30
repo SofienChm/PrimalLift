@@ -101,7 +101,7 @@ void main() {
       ),
     );
     await phone.settings.save(
-      const AppSettings(weightUnit: WeightUnit.lb, analyticsConsent: true),
+      const AppSettings(weightUnit: WeightUnit.lb, analyticsConsent: false),
     );
     await phone.programs.save(
       'u1',

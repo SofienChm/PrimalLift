@@ -14,7 +14,7 @@ _AppSettings _$AppSettingsFromJson(Map<String, dynamic> json) => _AppSettings(
       $enumDecodeNullable(_$AppThemeModeEnumMap, json['themeMode']) ??
       AppThemeMode.dark,
   languageCode: json['languageCode'] as String?,
-  analyticsConsent: json['analyticsConsent'] as bool? ?? false,
+  analyticsConsent: json['analyticsConsent'] as bool? ?? true,
   crashReportsConsent: json['crashReportsConsent'] as bool? ?? false,
   restSeconds: (json['restSeconds'] as num?)?.toInt() ?? 90,
   restAlertsAsked: json['restAlertsAsked'] as bool? ?? false,

@@ -789,5 +789,17 @@
       }
     }
   },
-  "summaryCalories": "Calories (estimate)"
+  "summaryCalories": "Calories (estimate)",
+  "updateTitle": "A new version is available",
+  "updateVersion": "Version {version} is ready to install.",
+  "@updateVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "updateWhatsNew": "What's new",
+  "updateLater": "Later",
+  "updateNow": "Update"
 }

@@ -1,5 +1,8 @@
+import 'dart:async';
+
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_riverpod/misc.dart' show ProviderFamily;
+import 'package:primallift/core/analytics/analytics.dart';
 import 'package:primallift/core/time/clock_provider.dart';
 import 'package:primallift/data/sync/doc_sync_marks.dart';
 import 'package:primallift/features/explore/data/bundled_program_repository.dart';
@@ -44,6 +47,9 @@ class ActiveProgramNotifier extends Notifier<ActiveProgram?> {
   /// Starts following [programId] from today, replacing any current program.
   Future<void> start(String programId) {
     final now = ref.read(clockProvider)();
+    unawaited(
+      ref.read(analyticsProvider).log(AnalyticsEvent.programStarted(programId)),
+    );
     return _set(
       ActiveProgram(
         programId: programId,

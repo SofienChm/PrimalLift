@@ -1,5 +1,8 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:primallift/core/analytics/analytics.dart';
 import 'package:primallift/core/time/clock_provider.dart';
 import 'package:primallift/features/health_sync/data/health_package_gateway.dart';
 import 'package:primallift/features/health_sync/data/local_health_sync_repository.dart';
@@ -52,6 +55,13 @@ class HealthSyncNotifier extends Notifier<bool> {
     }
     state = enabled;
     await repo.setEnabled(enabled: enabled);
+    if (enabled) {
+      unawaited(
+        ref
+            .read(analyticsProvider)
+            .log(const AnalyticsEvent.healthSyncEnabled()),
+      );
+    }
     return true;
   }
 }
@@ -81,6 +91,13 @@ class HealthCaloriesNotifier extends Notifier<bool> {
     await ref
         .read(healthSyncRepositoryProvider)
         .setCaloriesEnabled(enabled: enabled);
+    if (enabled) {
+      unawaited(
+        ref
+            .read(analyticsProvider)
+            .log(const AnalyticsEvent.healthCaloriesEnabled()),
+      );
+    }
     return true;
   }
 }
