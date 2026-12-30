@@ -29,6 +29,8 @@ void main() {
       AnalyticsEvent.programStarted('fullBody'),
       AnalyticsEvent.routineCreated(4),
       const AnalyticsEvent.routineDeleted(),
+      AnalyticsEvent.customProgramCreated(3),
+      const AnalyticsEvent.customProgramDeleted(),
       const AnalyticsEvent.healthSyncEnabled(),
       const AnalyticsEvent.healthCaloriesEnabled(),
       const AnalyticsEvent.remindersEnabled(),

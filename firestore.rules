@@ -52,6 +52,24 @@ service cloud.firestore {
         && d.serverUpdatedAt == request.time;
     }
 
+    // A program the user built: an ordered group of their routine ids
+    // (CustomProgramDraft.maxRoutines).
+    function isValidCustomProgram(uid, programId) {
+      let d = request.resource.data;
+      return d.keys().hasOnly(['id', 'userId', 'name', 'routineIds',
+          'createdAt', 'updatedAt', 'deletedAt', 'serverUpdatedAt'])
+        && d.keys().hasAll(['id', 'userId', 'name', 'routineIds',
+          'createdAt', 'updatedAt', 'deletedAt', 'serverUpdatedAt'])
+        && d.id == programId
+        && d.userId == uid
+        && d.name is string && d.name.size() > 0 && d.name.size() <= 40
+        && d.routineIds is list && d.routineIds.size() <= 10
+        && d.createdAt is timestamp
+        && d.updatedAt is timestamp
+        && (d.deletedAt == null || d.deletedAt is timestamp)
+        && d.serverUpdatedAt == request.time;
+    }
+
     // Synced fields of each small document (see the app's SyncedDoc
     // adapters). Values are checked on the device; here only their names.
     function stateFields(kind) {
@@ -96,6 +114,13 @@ service cloud.firestore {
       allow create, update: if isAccountOwner(uid)
         && isValidRoutine(uid, routineId);
       // Soft deletes only, as for workout sets.
+      allow delete: if false;
+    }
+
+    match /users/{uid}/custom_programs/{programId} {
+      allow read: if isAccountOwner(uid);
+      allow create, update: if isAccountOwner(uid)
+        && isValidCustomProgram(uid, programId);
       allow delete: if false;
     }
   }

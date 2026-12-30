@@ -7,10 +7,11 @@ import 'package:primallift/core/time/clock_provider.dart';
 import 'package:primallift/features/exercises/presentation/exercise_media_providers.dart';
 import 'package:primallift/features/exercises/presentation/exercise_providers.dart';
 import 'package:primallift/features/explore/domain/program.dart';
-import 'package:primallift/features/explore/presentation/explore_screen.dart';
 import 'package:primallift/features/explore/presentation/program_detail_screen.dart';
 import 'package:primallift/features/explore/presentation/program_providers.dart';
+import 'package:primallift/features/library/presentation/library_screen.dart';
 import 'package:primallift/features/routines/domain/routine_draft.dart';
+import 'package:primallift/features/routines/presentation/custom_program_providers.dart';
 import 'package:primallift/features/routines/presentation/routine_detail_screen.dart';
 import 'package:primallift/features/routines/presentation/routine_editor_screen.dart';
 import 'package:primallift/features/routines/presentation/routine_providers.dart';
@@ -21,12 +22,13 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import '../exercises/fake_exercise_repository.dart';
 import '../explore/fake_program_repository.dart';
+import 'fake_custom_program_repository.dart';
 import 'fake_routine_repository.dart';
 
 Future<void> _pump(
   WidgetTester tester,
   FakeRoutineRepository repo, {
-  String initial = '/explore',
+  String initial = '/library',
 }) async {
   SharedPreferences.setMockInitialValues({});
   final prefs = await SharedPreferences.getInstance();
@@ -37,7 +39,7 @@ Future<void> _pump(
   final router = GoRouter(
     initialLocation: initial,
     routes: [
-      GoRoute(path: '/explore', builder: (_, _) => const ExploreScreen()),
+      GoRoute(path: '/library', builder: (_, _) => const LibraryScreen()),
       GoRoute(
         path: '/program/:programId',
         builder: (_, state) => ProgramDetailScreen(
@@ -74,6 +76,9 @@ Future<void> _pump(
     ProviderScope(
       overrides: [
         routineRepositoryProvider.overrideWithValue(repo),
+        customProgramRepositoryProvider.overrideWithValue(
+          FakeCustomProgramRepository(),
+        ),
         programRepositoryProvider.overrideWithValue(FakeProgramRepository()),
         sharedPreferencesProvider.overrideWithValue(prefs),
         currentUserIdProvider.overrideWithValue('u1'),
@@ -104,13 +109,13 @@ FakeRoutineRepository _withLegs() => FakeRoutineRepository([
 ]);
 
 void main() {
-  group('Explore', () {
+  group('Library', () {
     testWidgets('invites to build a first routine', (tester) async {
       await _pump(tester, FakeRoutineRepository());
 
       expect(find.text('My routines'), findsOneWidget);
       expect(find.text('Build your own workout'), findsOneWidget);
-      expect(find.text('Programs'), findsOneWidget);
+      expect(find.text('Group your routines into a program'), findsOneWidget);
 
       await tester.tap(find.text('Create a routine'));
       await tester.pumpAndSettle();

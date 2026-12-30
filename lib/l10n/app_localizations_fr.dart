@@ -960,7 +960,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get exerciseLogThis => 'Enregistrer cet exercice';
 
   @override
-  String get exploreIntro => 'Vos routines et des programmes prêts à suivre.';
+  String get exploreIntro => 'Des programmes prêts à suivre.';
 
   @override
   String get routinesTitle => 'Mes routines';
@@ -999,7 +999,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get routineDeleteBody =>
-      'Seule la routine est supprimée. Vos séances enregistrées sont conservées.';
+      'Seule la routine est supprimée, et elle quitte vos programmes. Vos séances enregistrées sont conservées.';
 
   @override
   String get routineDeleteConfirm => 'Supprimer';
@@ -1345,4 +1345,121 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get updateNow => 'Mettre à jour';
+
+  @override
+  String get libraryTabMine => 'Mes programmes';
+
+  @override
+  String get libraryTabExercises => 'Exercices';
+
+  @override
+  String get libraryMineSubtitle =>
+      'Les programmes et routines que vous avez créés.';
+
+  @override
+  String get customProgramsTitle => 'Mes programmes';
+
+  @override
+  String get customProgramsEmptyTitle => 'Regroupez vos routines en programme';
+
+  @override
+  String get customProgramsEmptyBody =>
+      'Réunissez plusieurs routines, comme Jour A, Jour B et Jour C, pour en faire un seul plan.';
+
+  @override
+  String get customProgramsCreate => 'Créer un programme';
+
+  @override
+  String customProgramRoutineCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count routines',
+      one: '1 routine',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get customProgramNotFound => 'Ce programme n\'existe plus.';
+
+  @override
+  String get customProgramTapRoutine =>
+      'Touchez une routine pour voir ses exercices.';
+
+  @override
+  String get customProgramNoRoutinesLeft =>
+      'Ce programme n\'a plus de routines. Modifiez-le pour en ajouter.';
+
+  @override
+  String get customProgramDelete => 'Supprimer le programme';
+
+  @override
+  String get customProgramDeleteTitle => 'Supprimer ce programme ?';
+
+  @override
+  String get customProgramDeleteBody =>
+      'Seul le programme est supprimé. Ses routines et vos séances enregistrées sont conservées.';
+
+  @override
+  String get customProgramNewTitle => 'Nouveau programme';
+
+  @override
+  String get customProgramEditTitle => 'Modifier le programme';
+
+  @override
+  String get customProgramNameLabel => 'Nom du programme';
+
+  @override
+  String get customProgramNameHint => 'ex. Programme sur 3 jours';
+
+  @override
+  String get customProgramRoutinesTitle => 'Routines';
+
+  @override
+  String get customProgramNoRoutines =>
+      'Aucune routine pour l\'instant. Ajoutez les routines qui composent ce programme.';
+
+  @override
+  String get customProgramEditHint =>
+      'Faites glisser la poignée pour changer l\'ordre.';
+
+  @override
+  String get customProgramAddRoutines => 'Ajouter des routines';
+
+  @override
+  String customProgramFull(int count) {
+    return 'Un programme contient jusqu\'à $count routines.';
+  }
+
+  @override
+  String get customProgramSaved => 'Programme enregistré.';
+
+  @override
+  String get customProgramSaveError =>
+      'Impossible d\'enregistrer le programme. Réessayez.';
+
+  @override
+  String get customProgramDiscardBody =>
+      'Les modifications de ce programme ne sont pas encore enregistrées.';
+
+  @override
+  String get routinePickerNone =>
+      'Vous n\'avez pas encore de routine. Créez-en une, puis ajoutez-la ici.';
+
+  @override
+  String get routinePickerAllAdded =>
+      'Toutes vos routines sont déjà dans ce programme.';
+
+  @override
+  String routinePickerAdd(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Ajouter $count routines',
+      one: 'Ajouter 1 routine',
+      zero: 'Ajouter',
+    );
+    return '$_temp0';
+  }
 }
