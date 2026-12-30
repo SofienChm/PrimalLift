@@ -11,16 +11,50 @@ Iterable<String> _cardNames(WidgetTester tester) => tester
     .widgetList<ExerciseCard>(find.byType(ExerciseCard))
     .map((c) => c.name);
 
+/// Pumps the Library and switches to its exercise half.
+Future<void> _pumpExercises(
+  WidgetTester tester, {
+  FakeExerciseRepository? repo,
+}) async {
+  await pumpLibraryApp(tester, home: const LibraryScreen(), repo: repo);
+  await tester.tap(find.text('Exercises'));
+  await tester.pumpAndSettle();
+}
+
 void main() {
-  testWidgets('lists every exercise', (tester) async {
+  testWidgets('opens on my programs and routines', (tester) async {
     await pumpLibraryApp(tester, home: const LibraryScreen());
+
+    expect(find.text('Programs and routines you built.'), findsOneWidget);
+    expect(find.text('Group your routines into a program'), findsOneWidget);
+    expect(find.text('Build your own workout'), findsOneWidget);
+    expect(find.byType(ExerciseCard), findsNothing);
+  });
+
+  testWidgets('the search text survives switching halves', (tester) async {
+    await _pumpExercises(tester);
+    await tester.enterText(find.byType(TextField), 'row');
+    await tester.pumpAndSettle();
+
+    await tester.tap(find.text('My programs').first);
+    await tester.pumpAndSettle();
+    expect(find.byType(TextField), findsNothing);
+    await tester.tap(find.text('Exercises'));
+    await tester.pumpAndSettle();
+
+    expect(find.widgetWithText(TextField, 'row'), findsOneWidget);
+    expect(_cardNames(tester), ['Cable Row']);
+  });
+
+  testWidgets('lists every exercise', (tester) async {
+    await _pumpExercises(tester);
 
     expect(find.text('Library'), findsOneWidget);
     expect(_cardNames(tester), ['Bench Press', 'Push-up', 'Cable Row']);
   });
 
   testWidgets('search filters by name and can be cleared', (tester) async {
-    await pumpLibraryApp(tester, home: const LibraryScreen());
+    await _pumpExercises(tester);
 
     await tester.enterText(find.byType(TextField), 'row');
     await tester.pumpAndSettle();
@@ -32,7 +66,7 @@ void main() {
   });
 
   testWidgets('search and muscle filter combine', (tester) async {
-    await pumpLibraryApp(tester, home: const LibraryScreen());
+    await _pumpExercises(tester);
 
     await tester.tap(
       find.descendant(
@@ -50,9 +84,8 @@ void main() {
   });
 
   testWidgets('error state when the library fails to load', (tester) async {
-    await pumpLibraryApp(
+    await _pumpExercises(
       tester,
-      home: const LibraryScreen(),
       repo: FakeExerciseRepository(const [], Exception('boom')),
     );
 
@@ -61,7 +94,7 @@ void main() {
   });
 
   testWidgets('tapping an exercise opens its page', (tester) async {
-    await pumpLibraryApp(tester, home: const LibraryScreen());
+    await _pumpExercises(tester);
 
     await tester.tap(find.text('Cable Row'));
     await tester.pumpAndSettle();

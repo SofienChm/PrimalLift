@@ -6,9 +6,14 @@ import 'package:go_router/go_router.dart';
 import 'package:primallift/features/exercises/presentation/exercise_detail_screen.dart';
 import 'package:primallift/features/exercises/presentation/exercise_media_providers.dart';
 import 'package:primallift/features/exercises/presentation/exercise_providers.dart';
+import 'package:primallift/features/routines/presentation/custom_program_providers.dart';
+import 'package:primallift/features/routines/presentation/routine_providers.dart';
+import 'package:primallift/features/workouts/presentation/workout_log_providers.dart';
 import 'package:primallift/l10n/app_localizations.dart';
 
 import '../exercises/fake_exercise_repository.dart';
+import '../routines/fake_custom_program_repository.dart';
+import '../routines/fake_routine_repository.dart';
 
 /// Pumps [home] at `/` with the exercise page and stub log/progress pages.
 Future<void> pumpLibraryApp(
@@ -52,6 +57,12 @@ Future<void> pumpLibraryApp(
       overrides: [
         exerciseRepositoryProvider.overrideWithValue(
           repo ?? FakeExerciseRepository(),
+        ),
+        // The Library's own programs and routines: empty, never on disk.
+        currentUserIdProvider.overrideWithValue('u1'),
+        routineRepositoryProvider.overrideWithValue(FakeRoutineRepository()),
+        customProgramRepositoryProvider.overrideWithValue(
+          FakeCustomProgramRepository(),
         ),
         // No video: tests never reach the media cache.
         exerciseVideoProvider.overrideWith((ref, id) async => null),

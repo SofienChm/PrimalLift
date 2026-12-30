@@ -63,7 +63,7 @@ void main() {
 
     await tester.tap(find.text('Library'));
     await tester.pumpAndSettle();
-    expect(find.text('Every exercise, with how to do it.'), findsOneWidget);
+    expect(find.text('Programs and routines you built.'), findsOneWidget);
     expect(find.text('Guest session'), findsNothing);
   });
 

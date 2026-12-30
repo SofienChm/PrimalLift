@@ -69,6 +69,33 @@ class Routines extends Table {
   Set<Column<Object>> get primaryKey => {id};
 }
 
+/// A program the user built: a name and an ordered group of their routines.
+/// Named `CustomProgramRow` so it does not clash with the domain type.
+@DataClassName('CustomProgramRow')
+@TableIndex(name: 'idx_custom_programs_user', columns: {#userId})
+class CustomPrograms extends Table {
+  /// UUID v4, generated on the device.
+  TextColumn get id => text()();
+  TextColumn get userId => text()();
+  TextColumn get name => text()();
+
+  /// JSON list of routine ids, in display order. One column for the same
+  /// reason as `Routines.exercises`.
+  TextColumn get routineIds => text()();
+
+  DateTimeColumn get createdAt => dateTime()();
+  DateTimeColumn get updatedAt => dateTime()();
+
+  /// Soft delete, so deletions sync to other devices.
+  DateTimeColumn get deletedAt => dateTime().nullable()();
+
+  /// True while the latest local change has not reached the cloud yet.
+  BoolColumn get pendingSync => boolean().withDefault(const Constant(true))();
+
+  @override
+  Set<Column<Object>> get primaryKey => {id};
+}
+
 /// Where the sync engine stopped reading a cloud collection, per user. Kept in
 /// the same database as the rows so both are updated in one transaction.
 class SyncCursors extends Table {
@@ -85,13 +112,13 @@ class SyncCursors extends Table {
 }
 
 /// The on-device database: the source of truth for user data (offline-first).
-@DriftDatabase(tables: [WorkoutSets, SyncCursors, Routines])
+@DriftDatabase(tables: [WorkoutSets, SyncCursors, Routines, CustomPrograms])
 class AppDatabase extends _$AppDatabase {
   AppDatabase([QueryExecutor? executor])
     : super(executor ?? driftDatabase(name: 'primallift'));
 
   @override
-  int get schemaVersion => 3;
+  int get schemaVersion => 4;
 
   @override
   MigrationStrategy get migration => MigrationStrategy(
@@ -104,6 +131,10 @@ class AppDatabase extends _$AppDatabase {
       if (from < 3) {
         await m.createTable(routines);
         await m.createIndex(idxRoutinesUser);
+      }
+      if (from < 4) {
+        await m.createTable(customPrograms);
+        await m.createIndex(idxCustomProgramsUser);
       }
     },
   );

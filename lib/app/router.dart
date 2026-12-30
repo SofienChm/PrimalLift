@@ -24,6 +24,8 @@ import 'package:primallift/features/onboarding/presentation/welcome_screen.dart'
 import 'package:primallift/features/profile/presentation/edit_profile_screen.dart';
 import 'package:primallift/features/profile/presentation/you_screen.dart';
 import 'package:primallift/features/routines/domain/routine_draft.dart';
+import 'package:primallift/features/routines/presentation/custom_program_detail_screen.dart';
+import 'package:primallift/features/routines/presentation/custom_program_editor_screen.dart';
 import 'package:primallift/features/routines/presentation/routine_detail_screen.dart';
 import 'package:primallift/features/routines/presentation/routine_editor_screen.dart';
 import 'package:primallift/features/shell/presentation/main_shell.dart';
@@ -71,6 +73,15 @@ abstract final class AppRoutes {
   /// `/routine-edit`: creates a routine, prefilled with a `RoutineDraft`
   /// passed as `extra` when there is one (e.g. a copied program day).
   static const String routineNew = '/routine-edit';
+
+  /// `/custom-program/{programId}`: one of the user's own programs.
+  static const String customProgram = '/custom-program/:programId';
+
+  /// `/custom-program/{programId}/edit`: edits a custom program.
+  static const String customProgramEdit = '/custom-program/:programId/edit';
+
+  /// `/custom-program-edit`: creates a custom program.
+  static const String customProgramNew = '/custom-program-edit';
 
   /// `/reminders`: workout reminder days and time.
   static const String reminders = '/reminders';
@@ -220,6 +231,22 @@ final routerProvider = Provider<GoRouter>((ref) {
               ? state.extra! as RoutineDraft
               : null,
         ),
+      ),
+      GoRoute(
+        path: AppRoutes.customProgram,
+        builder: (context, state) => CustomProgramDetailScreen(
+          programId: state.pathParameters['programId']!,
+        ),
+      ),
+      GoRoute(
+        path: AppRoutes.customProgramEdit,
+        builder: (context, state) => CustomProgramEditorScreen(
+          programId: state.pathParameters['programId'],
+        ),
+      ),
+      GoRoute(
+        path: AppRoutes.customProgramNew,
+        builder: (context, state) => const CustomProgramEditorScreen(),
       ),
       GoRoute(
         path: AppRoutes.reminders,

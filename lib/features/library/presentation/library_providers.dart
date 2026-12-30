@@ -39,3 +39,21 @@ final libraryExercisesProvider = Provider<AsyncValue<List<Exercise>>>((ref) {
       .watch(exercisesProvider)
       .whenData((all) => searchExercises(filterByMuscle(all, muscle), query));
 });
+
+/// The two halves of the Library tab.
+enum LibraryTab { mine, exercises }
+
+/// Which half of the Library tab is shown; kept while the app runs so the
+/// tab comes back as the user left it.
+class LibraryTabNotifier extends Notifier<LibraryTab> {
+  @override
+  LibraryTab build() => LibraryTab.mine;
+
+  LibraryTab get tab => state;
+
+  set tab(LibraryTab value) => state = value;
+}
+
+final libraryTabProvider = NotifierProvider<LibraryTabNotifier, LibraryTab>(
+  LibraryTabNotifier.new,
+);

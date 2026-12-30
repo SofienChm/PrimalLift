@@ -537,7 +537,7 @@
   "exerciseTips": "Tips",
   "exerciseNoGuide": "Instructions for this exercise are coming soon.",
   "exerciseLogThis": "Log this exercise",
-  "exploreIntro": "Your own routines and ready-made programs.",
+  "exploreIntro": "Ready-made programs to follow.",
   "routinesTitle": "My routines",
   "routinesNew": "New",
   "routinesEmptyTitle": "Build your own workout",
@@ -549,7 +549,7 @@
   "routineMore": "More options",
   "routineDelete": "Delete routine",
   "routineDeleteTitle": "Delete this routine?",
-  "routineDeleteBody": "Only the routine is deleted. Your logged workouts are kept.",
+  "routineDeleteBody": "Only the routine is deleted, and it leaves your programs. Your logged workouts are kept.",
   "routineDeleteConfirm": "Delete",
   "routineNewTitle": "New routine",
   "routineEditTitle": "Edit routine",
@@ -801,5 +801,55 @@
   },
   "updateWhatsNew": "What's new",
   "updateLater": "Later",
-  "updateNow": "Update"
+  "updateNow": "Update",
+  "libraryTabMine": "My programs",
+  "libraryTabExercises": "Exercises",
+  "libraryMineSubtitle": "Programs and routines you built.",
+  "customProgramsTitle": "My programs",
+  "customProgramsEmptyTitle": "Group your routines into a program",
+  "customProgramsEmptyBody": "Put several routines together, like Day A, Day B and Day C, to keep them as one plan.",
+  "customProgramsCreate": "Create a program",
+  "customProgramRoutineCount": "{count, plural, =1{1 routine} other{{count} routines}}",
+  "@customProgramRoutineCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "customProgramNotFound": "This program doesn't exist anymore.",
+  "customProgramTapRoutine": "Tap a routine to see its exercises.",
+  "customProgramNoRoutinesLeft": "This program has no routines anymore. Edit it to add some.",
+  "customProgramDelete": "Delete program",
+  "customProgramDeleteTitle": "Delete this program?",
+  "customProgramDeleteBody": "Only the program is deleted. Its routines and your logged workouts are kept.",
+  "customProgramNewTitle": "New program",
+  "customProgramEditTitle": "Edit program",
+  "customProgramNameLabel": "Program name",
+  "customProgramNameHint": "e.g. 3-day split",
+  "customProgramRoutinesTitle": "Routines",
+  "customProgramNoRoutines": "No routines yet. Add the routines that make up this program.",
+  "customProgramEditHint": "Drag the handle to change the order.",
+  "customProgramAddRoutines": "Add routines",
+  "customProgramFull": "A program holds up to {count} routines.",
+  "@customProgramFull": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "customProgramSaved": "Program saved.",
+  "customProgramSaveError": "Couldn't save the program. Try again.",
+  "customProgramDiscardBody": "Your changes to this program are not saved yet.",
+  "routinePickerNone": "You have no routines yet. Create one first, then add it here.",
+  "routinePickerAllAdded": "All your routines are already in this program.",
+  "routinePickerAdd": "{count, plural, =0{Add} =1{Add 1 routine} other{Add {count} routines}}",
+  "@routinePickerAdd": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
 }

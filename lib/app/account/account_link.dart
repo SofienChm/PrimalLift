@@ -37,6 +37,9 @@ final Override accountActionsLink = accountActionsProvider.overrideWith((ref) {
       final routines = await (db.select(
         db.routines,
       )..where((r) => r.userId.equals(user.uid))).get();
+      final customPrograms = await (db.select(
+        db.customPrograms,
+      )..where((p) => p.userId.equals(user.uid))).get();
       return buildDataExport(
         exportedAt: ref.read(clockProvider)(),
         userId: user.uid,
@@ -46,6 +49,7 @@ final Override accountActionsLink = accountActionsProvider.overrideWith((ref) {
         activeProgram: ref.read(activeProgramProvider),
         sets: sets,
         routines: routines,
+        customPrograms: customPrograms,
       );
     },
     writer: (name, contents) async =>

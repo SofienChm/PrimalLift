@@ -950,7 +950,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get exerciseLogThis => 'Log this exercise';
 
   @override
-  String get exploreIntro => 'Your own routines and ready-made programs.';
+  String get exploreIntro => 'Ready-made programs to follow.';
 
   @override
   String get routinesTitle => 'My routines';
@@ -988,7 +988,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get routineDeleteBody =>
-      'Only the routine is deleted. Your logged workouts are kept.';
+      'Only the routine is deleted, and it leaves your programs. Your logged workouts are kept.';
 
   @override
   String get routineDeleteConfirm => 'Delete';
@@ -1331,4 +1331,117 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get updateNow => 'Update';
+
+  @override
+  String get libraryTabMine => 'My programs';
+
+  @override
+  String get libraryTabExercises => 'Exercises';
+
+  @override
+  String get libraryMineSubtitle => 'Programs and routines you built.';
+
+  @override
+  String get customProgramsTitle => 'My programs';
+
+  @override
+  String get customProgramsEmptyTitle => 'Group your routines into a program';
+
+  @override
+  String get customProgramsEmptyBody =>
+      'Put several routines together, like Day A, Day B and Day C, to keep them as one plan.';
+
+  @override
+  String get customProgramsCreate => 'Create a program';
+
+  @override
+  String customProgramRoutineCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count routines',
+      one: '1 routine',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get customProgramNotFound => 'This program doesn\'t exist anymore.';
+
+  @override
+  String get customProgramTapRoutine => 'Tap a routine to see its exercises.';
+
+  @override
+  String get customProgramNoRoutinesLeft =>
+      'This program has no routines anymore. Edit it to add some.';
+
+  @override
+  String get customProgramDelete => 'Delete program';
+
+  @override
+  String get customProgramDeleteTitle => 'Delete this program?';
+
+  @override
+  String get customProgramDeleteBody =>
+      'Only the program is deleted. Its routines and your logged workouts are kept.';
+
+  @override
+  String get customProgramNewTitle => 'New program';
+
+  @override
+  String get customProgramEditTitle => 'Edit program';
+
+  @override
+  String get customProgramNameLabel => 'Program name';
+
+  @override
+  String get customProgramNameHint => 'e.g. 3-day split';
+
+  @override
+  String get customProgramRoutinesTitle => 'Routines';
+
+  @override
+  String get customProgramNoRoutines =>
+      'No routines yet. Add the routines that make up this program.';
+
+  @override
+  String get customProgramEditHint => 'Drag the handle to change the order.';
+
+  @override
+  String get customProgramAddRoutines => 'Add routines';
+
+  @override
+  String customProgramFull(int count) {
+    return 'A program holds up to $count routines.';
+  }
+
+  @override
+  String get customProgramSaved => 'Program saved.';
+
+  @override
+  String get customProgramSaveError => 'Couldn\'t save the program. Try again.';
+
+  @override
+  String get customProgramDiscardBody =>
+      'Your changes to this program are not saved yet.';
+
+  @override
+  String get routinePickerNone =>
+      'You have no routines yet. Create one first, then add it here.';
+
+  @override
+  String get routinePickerAllAdded =>
+      'All your routines are already in this program.';
+
+  @override
+  String routinePickerAdd(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Add $count routines',
+      one: 'Add 1 routine',
+      zero: 'Add',
+    );
+    return '$_temp0';
+  }
 }

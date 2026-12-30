@@ -1730,7 +1730,7 @@ abstract class AppLocalizations {
   /// No description provided for @exploreIntro.
   ///
   /// In en, this message translates to:
-  /// **'Your own routines and ready-made programs.'**
+  /// **'Ready-made programs to follow.'**
   String get exploreIntro;
 
   /// No description provided for @routinesTitle.
@@ -1802,7 +1802,7 @@ abstract class AppLocalizations {
   /// No description provided for @routineDeleteBody.
   ///
   /// In en, this message translates to:
-  /// **'Only the routine is deleted. Your logged workouts are kept.'**
+  /// **'Only the routine is deleted, and it leaves your programs. Your logged workouts are kept.'**
   String get routineDeleteBody;
 
   /// No description provided for @routineDeleteConfirm.
@@ -2320,6 +2320,180 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Update'**
   String get updateNow;
+
+  /// No description provided for @libraryTabMine.
+  ///
+  /// In en, this message translates to:
+  /// **'My programs'**
+  String get libraryTabMine;
+
+  /// No description provided for @libraryTabExercises.
+  ///
+  /// In en, this message translates to:
+  /// **'Exercises'**
+  String get libraryTabExercises;
+
+  /// No description provided for @libraryMineSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Programs and routines you built.'**
+  String get libraryMineSubtitle;
+
+  /// No description provided for @customProgramsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'My programs'**
+  String get customProgramsTitle;
+
+  /// No description provided for @customProgramsEmptyTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Group your routines into a program'**
+  String get customProgramsEmptyTitle;
+
+  /// No description provided for @customProgramsEmptyBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Put several routines together, like Day A, Day B and Day C, to keep them as one plan.'**
+  String get customProgramsEmptyBody;
+
+  /// No description provided for @customProgramsCreate.
+  ///
+  /// In en, this message translates to:
+  /// **'Create a program'**
+  String get customProgramsCreate;
+
+  /// No description provided for @customProgramRoutineCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 routine} other{{count} routines}}'**
+  String customProgramRoutineCount(int count);
+
+  /// No description provided for @customProgramNotFound.
+  ///
+  /// In en, this message translates to:
+  /// **'This program doesn\'t exist anymore.'**
+  String get customProgramNotFound;
+
+  /// No description provided for @customProgramTapRoutine.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap a routine to see its exercises.'**
+  String get customProgramTapRoutine;
+
+  /// No description provided for @customProgramNoRoutinesLeft.
+  ///
+  /// In en, this message translates to:
+  /// **'This program has no routines anymore. Edit it to add some.'**
+  String get customProgramNoRoutinesLeft;
+
+  /// No description provided for @customProgramDelete.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete program'**
+  String get customProgramDelete;
+
+  /// No description provided for @customProgramDeleteTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete this program?'**
+  String get customProgramDeleteTitle;
+
+  /// No description provided for @customProgramDeleteBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Only the program is deleted. Its routines and your logged workouts are kept.'**
+  String get customProgramDeleteBody;
+
+  /// No description provided for @customProgramNewTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'New program'**
+  String get customProgramNewTitle;
+
+  /// No description provided for @customProgramEditTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit program'**
+  String get customProgramEditTitle;
+
+  /// No description provided for @customProgramNameLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Program name'**
+  String get customProgramNameLabel;
+
+  /// No description provided for @customProgramNameHint.
+  ///
+  /// In en, this message translates to:
+  /// **'e.g. 3-day split'**
+  String get customProgramNameHint;
+
+  /// No description provided for @customProgramRoutinesTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Routines'**
+  String get customProgramRoutinesTitle;
+
+  /// No description provided for @customProgramNoRoutines.
+  ///
+  /// In en, this message translates to:
+  /// **'No routines yet. Add the routines that make up this program.'**
+  String get customProgramNoRoutines;
+
+  /// No description provided for @customProgramEditHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Drag the handle to change the order.'**
+  String get customProgramEditHint;
+
+  /// No description provided for @customProgramAddRoutines.
+  ///
+  /// In en, this message translates to:
+  /// **'Add routines'**
+  String get customProgramAddRoutines;
+
+  /// No description provided for @customProgramFull.
+  ///
+  /// In en, this message translates to:
+  /// **'A program holds up to {count} routines.'**
+  String customProgramFull(int count);
+
+  /// No description provided for @customProgramSaved.
+  ///
+  /// In en, this message translates to:
+  /// **'Program saved.'**
+  String get customProgramSaved;
+
+  /// No description provided for @customProgramSaveError.
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn\'t save the program. Try again.'**
+  String get customProgramSaveError;
+
+  /// No description provided for @customProgramDiscardBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Your changes to this program are not saved yet.'**
+  String get customProgramDiscardBody;
+
+  /// No description provided for @routinePickerNone.
+  ///
+  /// In en, this message translates to:
+  /// **'You have no routines yet. Create one first, then add it here.'**
+  String get routinePickerNone;
+
+  /// No description provided for @routinePickerAllAdded.
+  ///
+  /// In en, this message translates to:
+  /// **'All your routines are already in this program.'**
+  String get routinePickerAllAdded;
+
+  /// No description provided for @routinePickerAdd.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =0{Add} =1{Add 1 routine} other{Add {count} routines}}'**
+  String routinePickerAdd(int count);
 }
 
 class _AppLocalizationsDelegate

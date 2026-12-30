@@ -3,8 +3,11 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:primallift/data/database/database_provider.dart';
+import 'package:primallift/data/sync/custom_program_remote.dart';
+import 'package:primallift/data/sync/custom_program_sync.dart';
 import 'package:primallift/data/sync/doc_sync.dart';
 import 'package:primallift/data/sync/doc_sync_marks.dart';
+import 'package:primallift/data/sync/firestore_custom_program_remote.dart';
 import 'package:primallift/data/sync/firestore_doc_remote.dart';
 import 'package:primallift/data/sync/firestore_routine_remote.dart';
 import 'package:primallift/data/sync/firestore_workout_set_remote.dart';
@@ -50,6 +53,11 @@ final routineRemoteProvider = Provider<RoutineRemote>(
   (ref) => FirestoreRoutineRemote(ref.watch(_firestoreProvider)),
 );
 
+/// Cloud copy of custom programs. Override with a fake in tests.
+final customProgramRemoteProvider = Provider<CustomProgramRemote>(
+  (ref) => FirestoreCustomProgramRemote(ref.watch(_firestoreProvider)),
+);
+
 /// Cloud copy of profile, settings and active program. Override in tests.
 final docRemoteProvider = Provider<DocRemote>(
   (ref) => FirestoreDocRemote(ref.watch(_firestoreProvider)),
@@ -78,6 +86,10 @@ final syncSchedulerProvider = Provider<SyncScheduler>((ref) {
     db: db,
     remote: ref.watch(routineRemoteProvider),
   );
+  final programs = CustomProgramSync(
+    db: db,
+    remote: ref.watch(customProgramRemoteProvider),
+  );
   final docs = ref.watch(docSyncProvider);
   final scheduler = SyncScheduler(
     sync: (uid) async {
@@ -94,10 +106,12 @@ final syncSchedulerProvider = Provider<SyncScheduler>((ref) {
       }
       await sets.sync(uid);
       await routines.sync(uid);
+      await programs.sync(uid);
     },
     pendingCount: (uid) => sumOfLatest([
       sets.watchPendingCount(uid),
       routines.watchPendingCount(uid),
+      programs.watchPendingCount(uid),
     ]),
     onError: (error, _) {
       // Error type only: messages may contain the user's document path.

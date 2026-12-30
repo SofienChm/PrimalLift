@@ -38,6 +38,10 @@ class AnalyticsEvent {
   AnalyticsEvent.routineCreated(int exercises)
     : this._('routine_created', {'exercises': exercises});
   const AnalyticsEvent.routineDeleted() : this._('routine_deleted');
+  AnalyticsEvent.customProgramCreated(int routines)
+    : this._('custom_program_created', {'routines': routines});
+  const AnalyticsEvent.customProgramDeleted()
+    : this._('custom_program_deleted');
   const AnalyticsEvent.healthSyncEnabled()
     : this._('health_sync_enabled', const {'kind': 'workouts'});
   const AnalyticsEvent.healthCaloriesEnabled()
