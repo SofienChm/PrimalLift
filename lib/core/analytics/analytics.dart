@@ -42,6 +42,10 @@ class AnalyticsEvent {
     : this._('custom_program_created', {'routines': routines});
   const AnalyticsEvent.customProgramDeleted()
     : this._('custom_program_deleted');
+  AnalyticsEvent.programShared(int routines)
+    : this._('program_shared', {'routines': routines});
+  AnalyticsEvent.programImported(int routines)
+    : this._('program_imported', {'routines': routines});
   const AnalyticsEvent.healthSyncEnabled()
     : this._('health_sync_enabled', const {'kind': 'workouts'});
   const AnalyticsEvent.healthCaloriesEnabled()

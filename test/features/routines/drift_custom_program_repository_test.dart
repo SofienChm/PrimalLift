@@ -34,9 +34,11 @@ void main() {
 
   test('updates in place and marks it pending again', () async {
     final id = await repo.save('u1', draft);
-    await db.update(db.customPrograms).write(
-      const CustomProgramsCompanion(pendingSync: Value(false)),
-    );
+    await db
+        .update(db.customPrograms)
+        .write(
+          const CustomProgramsCompanion(pendingSync: Value(false)),
+        );
     now = now.add(const Duration(hours: 1));
 
     final edited = CustomProgramDraft(

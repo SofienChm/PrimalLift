@@ -1,90 +1,11 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_localizations/flutter_localizations.dart';
-import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:go_router/go_router.dart';
-import 'package:primallift/features/exercises/presentation/exercise_media_providers.dart';
-import 'package:primallift/features/exercises/presentation/exercise_providers.dart';
 import 'package:primallift/features/library/presentation/library_screen.dart';
 import 'package:primallift/features/routines/presentation/custom_program_detail_screen.dart';
-import 'package:primallift/features/routines/presentation/custom_program_editor_screen.dart';
-import 'package:primallift/features/routines/presentation/custom_program_providers.dart';
-import 'package:primallift/features/routines/presentation/routine_providers.dart';
-import 'package:primallift/features/workouts/presentation/workout_log_providers.dart';
-import 'package:primallift/l10n/app_localizations.dart';
 
-import '../exercises/fake_exercise_repository.dart';
+import 'custom_program_test_app.dart';
 import 'fake_custom_program_repository.dart';
 import 'fake_routine_repository.dart';
-
-Future<void> _pump(
-  WidgetTester tester, {
-  required FakeCustomProgramRepository programs,
-  FakeRoutineRepository? routines,
-  String initial = '/library',
-}) async {
-  tester.view.physicalSize = const Size(1170, 2532);
-  tester.view.devicePixelRatio = 3;
-  addTearDown(tester.view.reset);
-
-  final router = GoRouter(
-    initialLocation: initial,
-    routes: [
-      GoRoute(path: '/library', builder: (_, _) => const LibraryScreen()),
-      GoRoute(
-        path: '/custom-program/:programId',
-        builder: (_, state) => CustomProgramDetailScreen(
-          programId: state.pathParameters['programId']!,
-        ),
-      ),
-      GoRoute(
-        path: '/custom-program/:programId/edit',
-        builder: (_, state) => CustomProgramEditorScreen(
-          programId: state.pathParameters['programId'],
-        ),
-      ),
-      GoRoute(
-        path: '/custom-program-edit',
-        builder: (_, _) => const CustomProgramEditorScreen(),
-      ),
-      GoRoute(
-        path: '/routine/:routineId',
-        builder: (_, state) =>
-            Text('routine ${state.pathParameters['routineId']}'),
-      ),
-      GoRoute(
-        path: '/routine-edit',
-        builder: (_, _) => const Text('new routine'),
-      ),
-    ],
-  );
-  addTearDown(router.dispose);
-
-  await tester.pumpWidget(
-    ProviderScope(
-      overrides: [
-        customProgramRepositoryProvider.overrideWithValue(programs),
-        routineRepositoryProvider.overrideWithValue(
-          routines ?? FakeRoutineRepository(),
-        ),
-        currentUserIdProvider.overrideWithValue('u1'),
-        exerciseRepositoryProvider.overrideWithValue(FakeExerciseRepository()),
-        exerciseVideoProvider.overrideWith((ref, id) async => null),
-      ],
-      child: MaterialApp.router(
-        localizationsDelegates: const [
-          AppLocalizations.delegate,
-          GlobalMaterialLocalizations.delegate,
-          GlobalWidgetsLocalizations.delegate,
-          GlobalCupertinoLocalizations.delegate,
-        ],
-        supportedLocales: AppLocalizations.supportedLocales,
-        routerConfig: router,
-      ),
-    ),
-  );
-  await tester.pumpAndSettle();
-}
 
 FakeRoutineRepository _threeDays() => FakeRoutineRepository([
   FakeRoutineRepository.routine('a', 'Day A', ['bench', 'pushup']),
@@ -104,7 +25,7 @@ void main() {
     testWidgets('lists programs with their live routine count', (
       tester,
     ) async {
-      await _pump(
+      await pumpCustomProgramApp(
         tester,
         programs: FakeCustomProgramRepository([
           FakeCustomProgramRepository.program('p1', 'Split', ['a', 'gone']),
@@ -125,7 +46,11 @@ void main() {
       tester,
     ) async {
       final programs = FakeCustomProgramRepository();
-      await _pump(tester, programs: programs, routines: _threeDays());
+      await pumpCustomProgramApp(
+        tester,
+        programs: programs,
+        routines: _threeDays(),
+      );
 
       await tester.tap(find.text('Create a program'));
       await tester.pumpAndSettle();
@@ -157,7 +82,7 @@ void main() {
     testWidgets('the picker invites to create a routine when there is none', (
       tester,
     ) async {
-      await _pump(
+      await pumpCustomProgramApp(
         tester,
         programs: FakeCustomProgramRepository(),
         initial: '/custom-program-edit',
@@ -179,7 +104,7 @@ void main() {
     testWidgets('routines already in the program are not offered', (
       tester,
     ) async {
-      await _pump(
+      await pumpCustomProgramApp(
         tester,
         programs: FakeCustomProgramRepository([
           FakeCustomProgramRepository.program('p1', 'All', ['a', 'b', 'c']),
@@ -202,7 +127,7 @@ void main() {
       final programs = FakeCustomProgramRepository([
         FakeCustomProgramRepository.program('p1', 'Split', ['gone', 'a', 'b']),
       ]);
-      await _pump(
+      await pumpCustomProgramApp(
         tester,
         programs: programs,
         routines: _threeDays(),
@@ -219,7 +144,7 @@ void main() {
     });
 
     testWidgets('leaving with changes asks first', (tester) async {
-      await _pump(
+      await pumpCustomProgramApp(
         tester,
         programs: _split(),
         routines: _threeDays(),
@@ -243,7 +168,7 @@ void main() {
     testWidgets('lists routines in order; tapping one opens it', (
       tester,
     ) async {
-      await _pump(
+      await pumpCustomProgramApp(
         tester,
         programs: _split(),
         routines: _threeDays(),
@@ -264,7 +189,7 @@ void main() {
     testWidgets('a program whose routines are all gone says so', (
       tester,
     ) async {
-      await _pump(
+      await pumpCustomProgramApp(
         tester,
         programs: _split(),
         initial: '/custom-program/p1',
@@ -277,7 +202,11 @@ void main() {
 
     testWidgets('deletes after confirming and goes back', (tester) async {
       final programs = _split();
-      await _pump(tester, programs: programs, routines: _threeDays());
+      await pumpCustomProgramApp(
+        tester,
+        programs: programs,
+        routines: _threeDays(),
+      );
       await tester.tap(find.bySemanticsLabel('Open Split'));
       await tester.pumpAndSettle();
 
@@ -295,7 +224,7 @@ void main() {
     });
 
     testWidgets('an unknown program shows a message', (tester) async {
-      await _pump(
+      await pumpCustomProgramApp(
         tester,
         programs: FakeCustomProgramRepository(),
         initial: '/custom-program/nope',

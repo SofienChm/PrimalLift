@@ -7,7 +7,8 @@ import { isRecentSignIn, SignInToken } from "./recent_sign_in";
 initializeApp();
 
 /**
- * Deletes the caller's account: every document under `users/{uid}`, then the
+ * Deletes the caller's account: every document under `users/{uid}`, the
+ * programs they shared (`shared_programs` with their `ownerId`), then the
  * auth user. Runs on the server so both go together even if the app is closed
  * half way. Storage is not used yet; delete the user's files here once it is.
  */
@@ -20,5 +21,12 @@ export const deleteAccount = onCall(async (request) => {
   }
   const db = getFirestore();
   await db.recursiveDelete(db.doc(`users/${auth.uid}`));
+  const shared = await db
+    .collection("shared_programs")
+    .where("ownerId", "==", auth.uid)
+    .get();
+  const writer = db.bulkWriter();
+  shared.docs.forEach((doc) => writer.delete(doc.ref));
+  await writer.close();
   await getAuth().deleteUser(auth.uid);
 });

@@ -9,6 +9,7 @@ import 'package:primallift/features/routines/domain/routine.dart';
 import 'package:primallift/features/routines/presentation/custom_program_providers.dart';
 import 'package:primallift/features/routines/presentation/routine_providers.dart';
 import 'package:primallift/features/routines/presentation/widgets/library_cards.dart';
+import 'package:primallift/features/routines/presentation/widgets/program_share_controls.dart';
 import 'package:primallift/l10n/app_localizations.dart';
 
 /// One of the user's custom programs: its routines in order. Tapping a
@@ -65,6 +66,7 @@ class _Loaded extends ConsumerWidget {
       appBar: AppBar(
         title: Text(program.name),
         actions: [
+          ShareProgramButton(program: program, routines: routines),
           IconButton(
             tooltip: l10n.routineEdit,
             icon: const Icon(Icons.edit_rounded),
@@ -91,6 +93,7 @@ class _Loaded extends ConsumerWidget {
           AppSpacing.xxl + MediaQuery.paddingOf(context).bottom,
         ),
         children: [
+          ShareStatusCard(program: program, routines: routines),
           Text(
             routines.isEmpty
                 ? l10n.customProgramNoRoutinesLeft
