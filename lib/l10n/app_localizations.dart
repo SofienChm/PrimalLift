@@ -2494,6 +2494,210 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'{count, plural, =0{Add} =1{Add 1 routine} other{Add {count} routines}}'**
   String routinePickerAdd(int count);
+
+  /// No description provided for @shareProgram.
+  ///
+  /// In en, this message translates to:
+  /// **'Share'**
+  String get shareProgram;
+
+  /// No description provided for @shareGuestTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Create an account to share'**
+  String get shareGuestTitle;
+
+  /// No description provided for @shareGuestBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Sharing puts a copy of your program online, so it needs an account. It\'s free, and your data is kept.'**
+  String get shareGuestBody;
+
+  /// No description provided for @shareGuestCreate.
+  ///
+  /// In en, this message translates to:
+  /// **'Create an account'**
+  String get shareGuestCreate;
+
+  /// No description provided for @shareDialogTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Share this program'**
+  String get shareDialogTitle;
+
+  /// No description provided for @shareDialogBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Anyone with the code can see this program: its name, routines, exercises and targets. Your workouts and profile are never shared.'**
+  String get shareDialogBody;
+
+  /// No description provided for @shareDialogChanged.
+  ///
+  /// In en, this message translates to:
+  /// **'You changed this program since you shared it. Sharing makes a new code, and the old code stops working.'**
+  String get shareDialogChanged;
+
+  /// No description provided for @shareNameLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Name shown with the program (optional)'**
+  String get shareNameLabel;
+
+  /// No description provided for @shareMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'Here is my workout program \"{name}\" on PrimalLift.\nIn the app, open Library, tap \"Add from code\" and enter: {code}'**
+  String shareMessage(String name, String code);
+
+  /// No description provided for @shareError.
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn\'t share. Check your connection and try again.'**
+  String get shareError;
+
+  /// No description provided for @shareStatus.
+  ///
+  /// In en, this message translates to:
+  /// **'Shared · code {code}'**
+  String shareStatus(String code);
+
+  /// No description provided for @shareStatusHint.
+  ///
+  /// In en, this message translates to:
+  /// **'People enter this code in Library > Add from code.'**
+  String get shareStatusHint;
+
+  /// No description provided for @shareCopyCode.
+  ///
+  /// In en, this message translates to:
+  /// **'Copy code'**
+  String get shareCopyCode;
+
+  /// No description provided for @shareCodeCopied.
+  ///
+  /// In en, this message translates to:
+  /// **'Code copied.'**
+  String get shareCodeCopied;
+
+  /// No description provided for @shareSendAgain.
+  ///
+  /// In en, this message translates to:
+  /// **'Send again'**
+  String get shareSendAgain;
+
+  /// No description provided for @shareStop.
+  ///
+  /// In en, this message translates to:
+  /// **'Stop sharing'**
+  String get shareStop;
+
+  /// No description provided for @shareStopTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Stop sharing this program?'**
+  String get shareStopTitle;
+
+  /// No description provided for @shareStopBody.
+  ///
+  /// In en, this message translates to:
+  /// **'The code stops working. People who already added the program keep their copy.'**
+  String get shareStopBody;
+
+  /// No description provided for @shareStopError.
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn\'t stop sharing. Check your connection and try again.'**
+  String get shareStopError;
+
+  /// No description provided for @addFromCode.
+  ///
+  /// In en, this message translates to:
+  /// **'Add from code'**
+  String get addFromCode;
+
+  /// No description provided for @addFromCodeTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Add a shared program'**
+  String get addFromCodeTitle;
+
+  /// No description provided for @addFromCodeBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter the 6-character code you received.'**
+  String get addFromCodeBody;
+
+  /// No description provided for @addFromCodeLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Code'**
+  String get addFromCodeLabel;
+
+  /// No description provided for @addFromCodeInvalid.
+  ///
+  /// In en, this message translates to:
+  /// **'A code has 6 letters and digits.'**
+  String get addFromCodeInvalid;
+
+  /// No description provided for @addFromCodeOpen.
+  ///
+  /// In en, this message translates to:
+  /// **'Open'**
+  String get addFromCodeOpen;
+
+  /// No description provided for @sharedTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Shared program'**
+  String get sharedTitle;
+
+  /// No description provided for @sharedBy.
+  ///
+  /// In en, this message translates to:
+  /// **'Shared by {name}'**
+  String sharedBy(String name);
+
+  /// No description provided for @sharedIntro.
+  ///
+  /// In en, this message translates to:
+  /// **'Adding it copies these routines into your library. You can change them as you like.'**
+  String get sharedIntro;
+
+  /// No description provided for @sharedNotFound.
+  ///
+  /// In en, this message translates to:
+  /// **'No program found for this code. Check it with the person who sent it.'**
+  String get sharedNotFound;
+
+  /// No description provided for @sharedLoadError.
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn\'t load the program. Check your connection.'**
+  String get sharedLoadError;
+
+  /// No description provided for @sharedRetry.
+  ///
+  /// In en, this message translates to:
+  /// **'Try again'**
+  String get sharedRetry;
+
+  /// No description provided for @sharedAdd.
+  ///
+  /// In en, this message translates to:
+  /// **'Add to my library'**
+  String get sharedAdd;
+
+  /// No description provided for @sharedAdded.
+  ///
+  /// In en, this message translates to:
+  /// **'Added to your library.'**
+  String get sharedAdded;
+
+  /// No description provided for @sharedAddError.
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn\'t add the program. Try again.'**
+  String get sharedAddError;
 }
 
 class _AppLocalizationsDelegate

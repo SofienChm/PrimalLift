@@ -36,8 +36,9 @@ String? syncUserId(AuthUser? user) =>
     user == null || user.isAnonymous ? null : user.uid;
 
 /// Drift is the offline store; a second Firestore cache would only
-/// duplicate the data on the device.
-final _firestoreProvider = Provider<FirebaseFirestore>(
+/// duplicate the data on the device. Every Firestore user in the app goes
+/// through this, so the settings are set before the first use.
+final firestoreProvider = Provider<FirebaseFirestore>(
   (ref) =>
       FirebaseFirestore.instance
         ..settings = const Settings(persistenceEnabled: false),
@@ -45,22 +46,22 @@ final _firestoreProvider = Provider<FirebaseFirestore>(
 
 /// Cloud copy of workout sets. Override with a fake in tests.
 final workoutSetRemoteProvider = Provider<WorkoutSetRemote>(
-  (ref) => FirestoreWorkoutSetRemote(ref.watch(_firestoreProvider)),
+  (ref) => FirestoreWorkoutSetRemote(ref.watch(firestoreProvider)),
 );
 
 /// Cloud copy of routines. Override with a fake in tests.
 final routineRemoteProvider = Provider<RoutineRemote>(
-  (ref) => FirestoreRoutineRemote(ref.watch(_firestoreProvider)),
+  (ref) => FirestoreRoutineRemote(ref.watch(firestoreProvider)),
 );
 
 /// Cloud copy of custom programs. Override with a fake in tests.
 final customProgramRemoteProvider = Provider<CustomProgramRemote>(
-  (ref) => FirestoreCustomProgramRemote(ref.watch(_firestoreProvider)),
+  (ref) => FirestoreCustomProgramRemote(ref.watch(firestoreProvider)),
 );
 
 /// Cloud copy of profile, settings and active program. Override in tests.
 final docRemoteProvider = Provider<DocRemote>(
-  (ref) => FirestoreDocRemote(ref.watch(_firestoreProvider)),
+  (ref) => FirestoreDocRemote(ref.watch(firestoreProvider)),
 );
 
 final docSyncProvider = Provider<DocSync>((ref) {

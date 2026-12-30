@@ -117,6 +117,13 @@ void main() {
       expect(find.text('Build your own workout'), findsOneWidget);
       expect(find.text('Group your routines into a program'), findsOneWidget);
 
+      // Below "My programs" and "Add from code".
+      await tester.scrollUntilVisible(
+        find.text('Create a routine'),
+        200,
+        scrollable: find.byType(Scrollable).first,
+      );
+      await tester.pumpAndSettle();
       await tester.tap(find.text('Create a routine'));
       await tester.pumpAndSettle();
       expect(find.text('New routine'), findsOneWidget);

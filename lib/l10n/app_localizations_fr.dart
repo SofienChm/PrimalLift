@@ -1462,4 +1462,123 @@ class AppLocalizationsFr extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get shareProgram => 'Partager';
+
+  @override
+  String get shareGuestTitle => 'Créez un compte pour partager';
+
+  @override
+  String get shareGuestBody =>
+      'Le partage met une copie de votre programme en ligne : il faut un compte. C\'est gratuit et vos données sont conservées.';
+
+  @override
+  String get shareGuestCreate => 'Créer un compte';
+
+  @override
+  String get shareDialogTitle => 'Partager ce programme';
+
+  @override
+  String get shareDialogBody =>
+      'Toute personne ayant le code peut voir ce programme : son nom, ses routines, ses exercices et ses objectifs. Vos séances et votre profil ne sont jamais partagés.';
+
+  @override
+  String get shareDialogChanged =>
+      'Vous avez modifié ce programme depuis son partage. Le partager crée un nouveau code, et l\'ancien ne fonctionne plus.';
+
+  @override
+  String get shareNameLabel => 'Nom affiché avec le programme (facultatif)';
+
+  @override
+  String shareMessage(String name, String code) {
+    return 'Voici mon programme d\'entraînement « $name » sur PrimalLift.\nDans l\'app, ouvrez Bibliothèque, touchez « Ajouter avec un code » et saisissez : $code';
+  }
+
+  @override
+  String get shareError =>
+      'Impossible de partager. Vérifiez votre connexion et réessayez.';
+
+  @override
+  String shareStatus(String code) {
+    return 'Partagé · code $code';
+  }
+
+  @override
+  String get shareStatusHint =>
+      'Les gens saisissent ce code dans Bibliothèque > Ajouter avec un code.';
+
+  @override
+  String get shareCopyCode => 'Copier le code';
+
+  @override
+  String get shareCodeCopied => 'Code copié.';
+
+  @override
+  String get shareSendAgain => 'Renvoyer';
+
+  @override
+  String get shareStop => 'Arrêter le partage';
+
+  @override
+  String get shareStopTitle => 'Arrêter de partager ce programme ?';
+
+  @override
+  String get shareStopBody =>
+      'Le code ne fonctionnera plus. Les personnes qui ont déjà ajouté le programme gardent leur copie.';
+
+  @override
+  String get shareStopError =>
+      'Impossible d\'arrêter le partage. Vérifiez votre connexion et réessayez.';
+
+  @override
+  String get addFromCode => 'Ajouter avec un code';
+
+  @override
+  String get addFromCodeTitle => 'Ajouter un programme partagé';
+
+  @override
+  String get addFromCodeBody =>
+      'Saisissez le code de 6 caractères que vous avez reçu.';
+
+  @override
+  String get addFromCodeLabel => 'Code';
+
+  @override
+  String get addFromCodeInvalid => 'Un code contient 6 lettres et chiffres.';
+
+  @override
+  String get addFromCodeOpen => 'Ouvrir';
+
+  @override
+  String get sharedTitle => 'Programme partagé';
+
+  @override
+  String sharedBy(String name) {
+    return 'Partagé par $name';
+  }
+
+  @override
+  String get sharedIntro =>
+      'L\'ajouter copie ces routines dans votre bibliothèque. Vous pourrez les modifier comme vous voulez.';
+
+  @override
+  String get sharedNotFound =>
+      'Aucun programme pour ce code. Vérifiez-le auprès de la personne qui vous l\'a envoyé.';
+
+  @override
+  String get sharedLoadError =>
+      'Impossible de charger le programme. Vérifiez votre connexion.';
+
+  @override
+  String get sharedRetry => 'Réessayer';
+
+  @override
+  String get sharedAdd => 'Ajouter à ma bibliothèque';
+
+  @override
+  String get sharedAdded => 'Ajouté à votre bibliothèque.';
+
+  @override
+  String get sharedAddError => 'Impossible d\'ajouter le programme. Réessayez.';
 }

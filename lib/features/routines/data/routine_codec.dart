@@ -5,7 +5,14 @@ import 'package:primallift/features/routines/domain/routine_draft.dart';
 
 /// JSON of a routine's exercises, as stored in the database column and in
 /// the cloud document.
-String encodeRoutineExercises(List<ProgramExercise> exercises) => jsonEncode([
+String encodeRoutineExercises(List<ProgramExercise> exercises) =>
+    jsonEncode(routineExercisesToJson(exercises));
+
+/// A routine's exercises as plain JSON values (e.g. a shared program's
+/// cloud document).
+List<Map<String, Object>> routineExercisesToJson(
+  List<ProgramExercise> exercises,
+) => [
   for (final e in exercises)
     {
       'exerciseId': e.exerciseId,
@@ -14,7 +21,7 @@ String encodeRoutineExercises(List<ProgramExercise> exercises) => jsonEncode([
       'max': e.max,
       'unit': e.unit.name,
     },
-]);
+];
 
 /// Inverse of [encodeRoutineExercises]. Lenient, because the text may come
 /// from another app version through the cloud: unreadable entries are
@@ -26,6 +33,12 @@ List<ProgramExercise> decodeRoutineExercises(String json) {
   } on FormatException {
     return const [];
   }
+  return routineExercisesFromJson(data);
+}
+
+/// Inverse of [routineExercisesToJson], as lenient as
+/// [decodeRoutineExercises].
+List<ProgramExercise> routineExercisesFromJson(Object? data) {
   if (data is! List) return const [];
   final seen = <String>{};
   return [

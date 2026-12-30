@@ -851,5 +851,63 @@
         "type": "int"
       }
     }
-  }
+  },
+  "shareProgram": "Share",
+  "shareGuestTitle": "Create an account to share",
+  "shareGuestBody": "Sharing puts a copy of your program online, so it needs an account. It's free, and your data is kept.",
+  "shareGuestCreate": "Create an account",
+  "shareDialogTitle": "Share this program",
+  "shareDialogBody": "Anyone with the code can see this program: its name, routines, exercises and targets. Your workouts and profile are never shared.",
+  "shareDialogChanged": "You changed this program since you shared it. Sharing makes a new code, and the old code stops working.",
+  "shareNameLabel": "Name shown with the program (optional)",
+  "shareMessage": "Here is my workout program \"{name}\" on PrimalLift.\nIn the app, open Library, tap \"Add from code\" and enter: {code}",
+  "@shareMessage": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "shareError": "Couldn't share. Check your connection and try again.",
+  "shareStatus": "Shared · code {code}",
+  "@shareStatus": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "shareStatusHint": "People enter this code in Library > Add from code.",
+  "shareCopyCode": "Copy code",
+  "shareCodeCopied": "Code copied.",
+  "shareSendAgain": "Send again",
+  "shareStop": "Stop sharing",
+  "shareStopTitle": "Stop sharing this program?",
+  "shareStopBody": "The code stops working. People who already added the program keep their copy.",
+  "shareStopError": "Couldn't stop sharing. Check your connection and try again.",
+  "addFromCode": "Add from code",
+  "addFromCodeTitle": "Add a shared program",
+  "addFromCodeBody": "Enter the 6-character code you received.",
+  "addFromCodeLabel": "Code",
+  "addFromCodeInvalid": "A code has 6 letters and digits.",
+  "addFromCodeOpen": "Open",
+  "sharedTitle": "Shared program",
+  "sharedBy": "Shared by {name}",
+  "@sharedBy": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "sharedIntro": "Adding it copies these routines into your library. You can change them as you like.",
+  "sharedNotFound": "No program found for this code. Check it with the person who sent it.",
+  "sharedLoadError": "Couldn't load the program. Check your connection.",
+  "sharedRetry": "Try again",
+  "sharedAdd": "Add to my library",
+  "sharedAdded": "Added to your library.",
+  "sharedAddError": "Couldn't add the program. Try again."
 }

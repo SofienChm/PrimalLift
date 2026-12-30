@@ -1444,4 +1444,122 @@ class AppLocalizationsEn extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get shareProgram => 'Share';
+
+  @override
+  String get shareGuestTitle => 'Create an account to share';
+
+  @override
+  String get shareGuestBody =>
+      'Sharing puts a copy of your program online, so it needs an account. It\'s free, and your data is kept.';
+
+  @override
+  String get shareGuestCreate => 'Create an account';
+
+  @override
+  String get shareDialogTitle => 'Share this program';
+
+  @override
+  String get shareDialogBody =>
+      'Anyone with the code can see this program: its name, routines, exercises and targets. Your workouts and profile are never shared.';
+
+  @override
+  String get shareDialogChanged =>
+      'You changed this program since you shared it. Sharing makes a new code, and the old code stops working.';
+
+  @override
+  String get shareNameLabel => 'Name shown with the program (optional)';
+
+  @override
+  String shareMessage(String name, String code) {
+    return 'Here is my workout program \"$name\" on PrimalLift.\nIn the app, open Library, tap \"Add from code\" and enter: $code';
+  }
+
+  @override
+  String get shareError =>
+      'Couldn\'t share. Check your connection and try again.';
+
+  @override
+  String shareStatus(String code) {
+    return 'Shared · code $code';
+  }
+
+  @override
+  String get shareStatusHint =>
+      'People enter this code in Library > Add from code.';
+
+  @override
+  String get shareCopyCode => 'Copy code';
+
+  @override
+  String get shareCodeCopied => 'Code copied.';
+
+  @override
+  String get shareSendAgain => 'Send again';
+
+  @override
+  String get shareStop => 'Stop sharing';
+
+  @override
+  String get shareStopTitle => 'Stop sharing this program?';
+
+  @override
+  String get shareStopBody =>
+      'The code stops working. People who already added the program keep their copy.';
+
+  @override
+  String get shareStopError =>
+      'Couldn\'t stop sharing. Check your connection and try again.';
+
+  @override
+  String get addFromCode => 'Add from code';
+
+  @override
+  String get addFromCodeTitle => 'Add a shared program';
+
+  @override
+  String get addFromCodeBody => 'Enter the 6-character code you received.';
+
+  @override
+  String get addFromCodeLabel => 'Code';
+
+  @override
+  String get addFromCodeInvalid => 'A code has 6 letters and digits.';
+
+  @override
+  String get addFromCodeOpen => 'Open';
+
+  @override
+  String get sharedTitle => 'Shared program';
+
+  @override
+  String sharedBy(String name) {
+    return 'Shared by $name';
+  }
+
+  @override
+  String get sharedIntro =>
+      'Adding it copies these routines into your library. You can change them as you like.';
+
+  @override
+  String get sharedNotFound =>
+      'No program found for this code. Check it with the person who sent it.';
+
+  @override
+  String get sharedLoadError =>
+      'Couldn\'t load the program. Check your connection.';
+
+  @override
+  String get sharedRetry => 'Try again';
+
+  @override
+  String get sharedAdd => 'Add to my library';
+
+  @override
+  String get sharedAdded => 'Added to your library.';
+
+  @override
+  String get sharedAddError => 'Couldn\'t add the program. Try again.';
 }

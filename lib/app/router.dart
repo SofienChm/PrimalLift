@@ -28,6 +28,7 @@ import 'package:primallift/features/routines/presentation/custom_program_detail_
 import 'package:primallift/features/routines/presentation/custom_program_editor_screen.dart';
 import 'package:primallift/features/routines/presentation/routine_detail_screen.dart';
 import 'package:primallift/features/routines/presentation/routine_editor_screen.dart';
+import 'package:primallift/features/routines/presentation/shared_program_screen.dart';
 import 'package:primallift/features/shell/presentation/main_shell.dart';
 import 'package:primallift/features/workouts/domain/workout_set.dart';
 import 'package:primallift/features/workouts/presentation/day_summary_screen.dart';
@@ -82,6 +83,10 @@ abstract final class AppRoutes {
 
   /// `/custom-program-edit`: creates a custom program.
   static const String customProgramNew = '/custom-program-edit';
+
+  /// `/shared-program/{code}`: preview of a program someone shared, to add
+  /// it to the library.
+  static const String sharedProgram = '/shared-program/:code';
 
   /// `/reminders`: workout reminder days and time.
   static const String reminders = '/reminders';
@@ -247,6 +252,11 @@ final routerProvider = Provider<GoRouter>((ref) {
       GoRoute(
         path: AppRoutes.customProgramNew,
         builder: (context, state) => const CustomProgramEditorScreen(),
+      ),
+      GoRoute(
+        path: AppRoutes.sharedProgram,
+        builder: (context, state) =>
+            SharedProgramScreen(code: state.pathParameters['code']!),
       ),
       GoRoute(
         path: AppRoutes.reminders,

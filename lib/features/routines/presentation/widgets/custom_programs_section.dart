@@ -8,6 +8,7 @@ import 'package:primallift/features/routines/domain/custom_program.dart';
 import 'package:primallift/features/routines/domain/routine.dart';
 import 'package:primallift/features/routines/presentation/custom_program_providers.dart';
 import 'package:primallift/features/routines/presentation/routine_providers.dart';
+import 'package:primallift/features/routines/presentation/widgets/add_from_code_button.dart';
 import 'package:primallift/features/routines/presentation/widgets/library_cards.dart';
 import 'package:primallift/l10n/app_localizations.dart';
 
@@ -54,6 +55,8 @@ class CustomProgramsSection extends ConsumerWidget {
             ),
             const SizedBox(height: AppSpacing.sm),
           ],
+        const SizedBox(height: AppSpacing.sm),
+        const AddFromCodeButton(),
       ],
     );
   }
