@@ -22,6 +22,20 @@
 		<string>????</string>
 		<key>CFBundleVersion</key>
 		<string>$(FLUTTER_BUILD_NUMBER)</string>
+		<!-- primallift://open/p/<code>: the "Open in the app" button of the
+		     program link page (Safari does not follow a Universal Link to the
+		     page's own domain). -->
+		<key>CFBundleURLTypes</key>
+		<array>
+			<dict>
+				<key>CFBundleURLName</key>
+				<string>com.primallift.app.programs</string>
+				<key>CFBundleURLSchemes</key>
+				<array>
+					<string>primallift</string>
+				</array>
+			</dict>
+		</array>
 		<key>LSRequiresIPhoneOS</key>
 		<true/>
 		<key>UILaunchStoryboardName</key>
