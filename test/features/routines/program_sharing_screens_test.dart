@@ -57,7 +57,7 @@ void main() {
       expect(find.text('Share this program'), findsOneWidget);
       expect(find.widgetWithText(TextField, 'Sam'), findsOneWidget);
       await tester.enterText(find.byType(TextField), 'Coach Sam');
-      await tester.tap(find.widgetWithText(TextButton, 'Share'));
+      await tester.tap(find.widgetWithText(FilledButton, 'Share'));
       await tester.pumpAndSettle();
 
       final code = cloud.docs.keys.single;
@@ -83,7 +83,7 @@ void main() {
       );
 
       await _openShareDialog(tester);
-      await tester.tap(find.widgetWithText(TextButton, 'Share'));
+      await tester.tap(find.widgetWithText(FilledButton, 'Share'));
       await tester.pumpAndSettle();
 
       final code = cloud.docs.keys.single;
@@ -108,7 +108,7 @@ void main() {
         initial: '/custom-program/p1',
       );
       await _openShareDialog(tester);
-      await tester.tap(find.widgetWithText(TextButton, 'Share'));
+      await tester.tap(find.widgetWithText(FilledButton, 'Share'));
       await tester.pumpAndSettle();
 
       await tester.tap(find.text('Send again'));
@@ -155,7 +155,7 @@ void main() {
         initial: '/custom-program/p1',
       );
       await _openShareDialog(tester);
-      await tester.tap(find.widgetWithText(TextButton, 'Share'));
+      await tester.tap(find.widgetWithText(FilledButton, 'Share'));
       await tester.pumpAndSettle();
 
       expect(
@@ -203,7 +203,7 @@ void main() {
       await tester.tap(find.text('Stop sharing'));
       await tester.pumpAndSettle();
       expect(find.text('Stop sharing this program?'), findsOneWidget);
-      await tester.tap(find.widgetWithText(TextButton, 'Stop sharing').last);
+      await tester.tap(find.widgetWithText(FilledButton, 'Stop sharing'));
       await tester.pumpAndSettle();
 
       expect(cloud.docs, isEmpty);

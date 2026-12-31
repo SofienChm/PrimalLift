@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:primallift/core/theme/app_spacing.dart';
+import 'package:primallift/core/widgets/app_dialog.dart';
 import 'package:primallift/features/auth/domain/auth_failure.dart';
 import 'package:primallift/features/profile/presentation/account_providers.dart';
 import 'package:primallift/l10n/app_localizations.dart';
@@ -11,8 +12,8 @@ Future<bool> showDeleteAccountDialog(
   BuildContext context, {
   required bool isGuest,
 }) async {
-  final deleted = await showDialog<bool>(
-    context: context,
+  final deleted = await showAppDialog<bool>(
+    context,
     builder: (_) => _DeleteAccountDialog(isGuest: isGuest),
   );
   return deleted ?? false;
@@ -77,69 +78,58 @@ class _DeleteAccountDialogState extends ConsumerState<_DeleteAccountDialog> {
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
     final theme = Theme.of(context);
-    return AlertDialog(
-      title: Text(l10n.deleteAccountTitle),
-      content: SingleChildScrollView(
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Text(
-              widget.isGuest
-                  ? l10n.deleteAccountGuestBody
-                  : l10n.deleteAccountBody,
+    return AppDialog(
+      icon: Icons.person_remove_outlined,
+      tone: AppDialogTone.destructive,
+      title: l10n.deleteAccountTitle,
+      body: widget.isGuest
+          ? l10n.deleteAccountGuestBody
+          : l10n.deleteAccountBody,
+      content: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Text(
+            l10n.deleteAccountExportHint,
+            textAlign: TextAlign.center,
+            style: theme.textTheme.bodySmall?.copyWith(
+              color: theme.colorScheme.onSurfaceVariant,
             ),
+          ),
+          if (!widget.isGuest) ...[
+            const SizedBox(height: AppSpacing.lg),
+            TextField(
+              controller: _password,
+              enabled: !_busy,
+              obscureText: true,
+              autofillHints: const [AutofillHints.password],
+              decoration: InputDecoration(
+                labelText: l10n.deleteAccountPassword,
+              ),
+              onChanged: (_) => setState(() {}),
+              onSubmitted: (_) => _canDelete ? _delete() : null,
+            ),
+          ],
+          if (_error != null) ...[
             const SizedBox(height: AppSpacing.md),
             Text(
-              l10n.deleteAccountExportHint,
+              _error!,
+              textAlign: TextAlign.center,
               style: theme.textTheme.bodySmall?.copyWith(
-                color: theme.colorScheme.onSurfaceVariant,
+                color: theme.colorScheme.error,
               ),
             ),
-            if (!widget.isGuest) ...[
-              const SizedBox(height: AppSpacing.lg),
-              TextField(
-                controller: _password,
-                enabled: !_busy,
-                obscureText: true,
-                autofillHints: const [AutofillHints.password],
-                decoration: InputDecoration(
-                  labelText: l10n.deleteAccountPassword,
-                ),
-                onChanged: (_) => setState(() {}),
-                onSubmitted: (_) => _canDelete ? _delete() : null,
-              ),
-            ],
-            if (_error != null) ...[
-              const SizedBox(height: AppSpacing.md),
-              Text(
-                _error!,
-                style: theme.textTheme.bodySmall?.copyWith(
-                  color: theme.colorScheme.error,
-                ),
-              ),
-            ],
           ],
-        ),
+        ],
       ),
-      actions: [
-        TextButton(
-          onPressed: _busy ? null : () => Navigator.of(context).pop(false),
-          child: Text(l10n.cancel),
-        ),
-        TextButton(
-          onPressed: _canDelete ? _delete : null,
-          style: TextButton.styleFrom(
-            foregroundColor: theme.colorScheme.error,
-          ),
-          child: _busy
-              ? const SizedBox.square(
-                  dimension: 20,
-                  child: CircularProgressIndicator(strokeWidth: 2),
-                )
-              : Text(l10n.deleteAccountConfirm),
-        ),
-      ],
+      primary: AppDialogAction(
+        label: l10n.deleteAccountConfirm,
+        onPressed: _canDelete ? _delete : null,
+        busy: _busy,
+      ),
+      secondary: AppDialogAction(
+        label: l10n.cancel,
+        onPressed: _busy ? null : () => Navigator.of(context).pop(false),
+      ),
     );
   }
 }

@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:primallift/core/widgets/app_dialog.dart';
 import 'package:primallift/features/settings/presentation/settings_providers.dart';
 import 'package:primallift/features/workouts/presentation/rest_timer_controller.dart';
 import 'package:primallift/l10n/app_localizations.dart';
@@ -12,25 +13,15 @@ Future<void> askRestAlertsOnce(BuildContext context, WidgetRef ref) async {
   if (!context.mounted) return;
 
   final l10n = AppLocalizations.of(context);
-  final allow = await showDialog<bool>(
-    context: context,
-    builder: (context) => AlertDialog(
-      icon: const Icon(Icons.notifications_active_outlined),
-      title: Text(l10n.restAlertsTitle),
-      content: Text(l10n.restAlertsBody),
-      actions: [
-        TextButton(
-          onPressed: () => Navigator.of(context).pop(false),
-          child: Text(l10n.restAlertsNotNow),
-        ),
-        FilledButton(
-          onPressed: () => Navigator.of(context).pop(true),
-          child: Text(l10n.restAlertsAllow),
-        ),
-      ],
-    ),
+  final allow = await showConfirmDialog(
+    context,
+    title: l10n.restAlertsTitle,
+    body: l10n.restAlertsBody,
+    confirmLabel: l10n.restAlertsAllow,
+    cancelLabel: l10n.restAlertsNotNow,
+    icon: Icons.notifications_active_outlined,
   );
-  if (allow ?? false) {
+  if (allow) {
     try {
       await ref.read(restAlarmProvider).requestPermission();
     } on Object {

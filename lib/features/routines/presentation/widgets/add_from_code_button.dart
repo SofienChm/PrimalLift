@@ -2,7 +2,7 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
-import 'package:primallift/core/theme/app_spacing.dart';
+import 'package:primallift/core/widgets/app_dialog.dart';
 import 'package:primallift/features/routines/domain/share_code.dart';
 import 'package:primallift/l10n/app_localizations.dart';
 
@@ -11,8 +11,8 @@ class AddFromCodeButton extends StatelessWidget {
   const AddFromCodeButton({super.key});
 
   Future<void> _open(BuildContext context) async {
-    final code = await showDialog<String>(
-      context: context,
+    final code = await showAppDialog<String>(
+      context,
       builder: (_) => const _CodeDialog(),
     );
     if (code != null && context.mounted) {
@@ -59,42 +59,34 @@ class _CodeDialogState extends State<_CodeDialog> {
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
-    return AlertDialog(
-      title: Text(l10n.addFromCodeTitle),
-      content: Column(
-        mainAxisSize: MainAxisSize.min,
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Text(l10n.addFromCodeBody),
-          const SizedBox(height: AppSpacing.lg),
-          TextField(
-            controller: _code,
-            autofocus: true,
-            // Room for a pasted code with spaces or a dash.
-            maxLength: shareCodeLength + 4,
-            textCapitalization: TextCapitalization.characters,
-            autocorrect: false,
-            enableSuggestions: false,
-            textInputAction: TextInputAction.go,
-            onChanged: (_) {
-              if (_showError) setState(() => _showError = false);
-            },
-            onSubmitted: (_) => _submit(),
-            decoration: InputDecoration(
-              labelText: l10n.addFromCodeLabel,
-              counterText: '',
-              errorText: _showError ? l10n.addFromCodeInvalid : null,
-            ),
-          ),
-        ],
-      ),
-      actions: [
-        TextButton(
-          onPressed: () => Navigator.of(context).pop(),
-          child: Text(l10n.cancel),
+    return AppDialog(
+      icon: Icons.qr_code_rounded,
+      title: l10n.addFromCodeTitle,
+      body: l10n.addFromCodeBody,
+      content: TextField(
+        controller: _code,
+        autofocus: true,
+        // Room for a pasted code with spaces or a dash.
+        maxLength: shareCodeLength + 4,
+        textCapitalization: TextCapitalization.characters,
+        autocorrect: false,
+        enableSuggestions: false,
+        textInputAction: TextInputAction.go,
+        onChanged: (_) {
+          if (_showError) setState(() => _showError = false);
+        },
+        onSubmitted: (_) => _submit(),
+        decoration: InputDecoration(
+          labelText: l10n.addFromCodeLabel,
+          counterText: '',
+          errorText: _showError ? l10n.addFromCodeInvalid : null,
         ),
-        TextButton(onPressed: _submit, child: Text(l10n.addFromCodeOpen)),
-      ],
+      ),
+      primary: AppDialogAction(label: l10n.addFromCodeOpen, onPressed: _submit),
+      secondary: AppDialogAction(
+        label: l10n.cancel,
+        onPressed: () => Navigator.of(context).pop(),
+      ),
     );
   }
 }

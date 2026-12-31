@@ -102,7 +102,8 @@ Rules:
   - Text primary `#FFFFFF`, secondary `#A1A1AA`
   - Success `#34C759`, warning `#FF9F0A`, error uses accent-safe variant
 - Use Material 3 with a custom `ThemeData`. Access colors via `Theme.of(context)` / theme extensions only.
-- Spacing scale: 4, 8, 12, 16, 24, 32. Radii: 12 (cards), 999 (pills). Define as constants.
+- Spacing scale: 4, 8, 12, 16, 24, 32. Radii: 12 (cards), 24 (popups and bottom sheets, `AppSpacing.radiusDialog`), 999 (pills). Define as constants.
+- Popups: always `AppDialog` / `showAppDialog` / `showConfirmDialog` (`lib/core/widgets/app_dialog.dart`: icon badge, centred title and text, full-width stacked buttons with the main action on top, fade and zoom in), never a bare `AlertDialog`. Use `AppDialogTone.destructive` for delete, discard and stop. Bottom sheets, snackbars (floating) and date/time pickers get their look from the theme.
 - Typography: one font family (propose and confirm before adding), defined in the theme.
 - Min touch target 48×48. Respect system text scale and accessibility labels (`Semantics`).
 - No logo yet: use a text wordmark "PrimalLift" until a logo is provided. Do not generate or invent brand assets.

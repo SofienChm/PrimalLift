@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:primallift/core/analytics/analytics.dart';
 import 'package:primallift/core/constants/store_links.dart';
+import 'package:primallift/core/widgets/app_dialog.dart';
 import 'package:primallift/features/app_update/domain/app_update.dart';
 import 'package:primallift/features/app_update/presentation/app_update_providers.dart';
 import 'package:primallift/features/app_update/presentation/update_dialog.dart';
@@ -71,8 +72,8 @@ class _UpdateHostState extends ConsumerState<UpdateHost> {
     if (!mounted) return;
     final analytics = ref.read(analyticsProvider);
     unawaited(analytics.log(AnalyticsEvent.updatePopupShown(update.version)));
-    final wantsUpdate = await showDialog<bool>(
-      context: context,
+    final wantsUpdate = await showAppDialog<bool>(
+      context,
       builder: (_) => UpdateDialog(update: update),
     );
     if (wantsUpdate ?? false) {

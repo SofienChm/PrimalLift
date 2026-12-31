@@ -8,6 +8,9 @@ abstract final class AppSpacing {
   static const double xxl = 32;
 
   static const double radiusCard = 12;
+
+  /// Popups and bottom sheets.
+  static const double radiusDialog = 24;
   static const double radiusPill = 999;
   static const double minTouchTarget = 48;
 }

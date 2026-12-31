@@ -4,6 +4,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:primallift/core/time/clock_provider.dart';
 import 'package:primallift/core/units/weight_unit.dart';
+import 'package:primallift/core/widgets/app_dialog.dart';
 import 'package:primallift/features/exercises/presentation/exercise_providers.dart';
 import 'package:primallift/features/explore/domain/program.dart';
 import 'package:primallift/features/settings/domain/app_settings.dart';
@@ -351,7 +352,7 @@ void main() {
       await tester.pump();
       await tester.tap(find.byTooltip('Set 2 done'));
       await tester.pump(const Duration(milliseconds: 300));
-      expect(find.byType(AlertDialog), findsNothing);
+      expect(find.byType(AppDialog), findsNothing);
       expect(find.text('Rest 1:30'), findsOneWidget);
       expect(alarm.permissionRequests, 1);
     });
