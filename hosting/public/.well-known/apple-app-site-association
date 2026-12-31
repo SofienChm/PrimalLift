@@ -2,7 +2,7 @@
   "applinks": {
     "details": [
       {
-        "appIDs": ["REPLACE_WITH_TEAM_ID.com.primallift.app"],
+        "appIDs": ["TK6V4R8SY5.com.primallift.app"],
         "components": [{ "/": "/p/*", "comment": "Shared program links" }]
       }
     ]
