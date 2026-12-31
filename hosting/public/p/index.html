@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <!--
-  Program link page: https://<hosting>/p/<code>. Phones with PrimalLift open
-  the app instead (App Links / Universal Links); everyone else lands here and
-  gets the code and the store buttons. Static, no cookies, no analytics, no
+  Program link page: https://<hosting>/p/<code>. Phones with PrimalLift
+  usually open the app directly (App Links / Universal Links); otherwise this
+  page offers "Open in PrimalLift", the store button and the code. Static, no cookies, no analytics, no
   network request: the code is read from the address only.
 -->
 <html lang="en">
@@ -30,13 +30,15 @@
       font-size: 32px; font-weight: 700; letter-spacing: 6px; color: #FFFFFF;
       margin: 8px 0; font-variant-numeric: tabular-nums;
     }
-    button, a.store {
+    button, a.open, a.store {
       display: block; width: 100%; min-height: 48px; padding: 12px 16px;
       border-radius: 999px; font-size: 16px; font-weight: 600;
       text-decoration: none; cursor: pointer; margin: 12px 0 0;
     }
     button { background: #1F1F25; color: #FFFFFF; border: 0; }
-    a.store { background: #FF3B30; color: #FFFFFF; }
+    a.open { background: #FF3B30; color: #FFFFFF; }
+    a.store { background: #1F1F25; color: #FFFFFF; }
+    h2 { font-size: 16px; margin: 32px 0 0; color: #FFFFFF; }
     .hidden { display: none; }
   </style>
 </head>
@@ -45,14 +47,16 @@
     <img src="/logo.png" alt="PrimalLift">
     <div id="valid">
       <h1 data-t="title">Someone shared a workout program with you</h1>
-      <p data-t="intro">Get PrimalLift, then add it from your Library.</p>
+      <p data-t="intro">Open it in PrimalLift, then tap "Add to my library".</p>
+      <a class="open hidden" id="open" href="#" data-t="open">Open in PrimalLift</a>
+      <h2 data-t="noApp">Don't have the app yet?</h2>
+      <a class="store" id="appStore" href="https://apps.apple.com/app/id6847166244" data-t="appStore">Download on the App Store</a>
+      <a class="store" id="playStore" href="https://play.google.com/store/apps/details?id=com.primallift.app" data-t="playStore">Get it on Google Play</a>
       <div class="card">
-        <p data-t="steps">In the app, open Library, tap "Add from code" and enter:</p>
+        <p data-t="steps">Then, in the app, open Library, tap "Add from code" and enter:</p>
         <div class="code" id="code"></div>
         <button type="button" id="copy" data-t="copy">Copy the code</button>
       </div>
-      <a class="store" id="appStore" href="https://apps.apple.com/app/id6847166244" data-t="appStore">Download on the App Store</a>
-      <a class="store" id="playStore" href="https://play.google.com/store/apps/details?id=com.primallift.app" data-t="playStore">Get it on Google Play</a>
     </div>
     <div id="invalid" class="hidden">
       <h1 data-t="invalidTitle">This link is not valid</h1>
@@ -66,8 +70,10 @@
       var texts = {
         fr: {
           title: 'Quelqu’un vous a partagé un programme d’entraînement',
-          intro: 'Installez PrimalLift, puis ajoutez-le depuis votre Bibliothèque.',
-          steps: 'Dans l’app, ouvrez Bibliothèque, touchez « Ajouter avec un code » et saisissez :',
+          intro: 'Ouvrez-le dans PrimalLift, puis touchez « Ajouter à ma bibliothèque ».',
+          open: 'Ouvrir dans PrimalLift',
+          noApp: 'Vous n’avez pas encore l’app ?',
+          steps: 'Ensuite, dans l’app, ouvrez Bibliothèque, touchez « Ajouter avec un code » et saisissez :',
           copy: 'Copier le code',
           copied: 'Code copié',
           appStore: 'Télécharger dans l’App Store',
@@ -100,12 +106,28 @@
       }
       document.getElementById('code').textContent = code;
 
-      // Show only the store of this phone; both on a computer.
+      // Phones get "Open in PrimalLift" (the app's primallift:// address,
+      // registered in Info.plist and AndroidManifest.xml) and only their
+      // store; a computer gets both stores. Safari does not hand a link to
+      // this page's own domain to the app, hence a custom address.
       var ua = navigator.userAgent;
+      var open = document.getElementById('open');
+      var path = 'open/p/' + code;
       if (/iPhone|iPad|iPod/.test(ua)) {
         document.getElementById('playStore').classList.add('hidden');
+        open.href = 'primallift://' + path;
+        open.classList.remove('hidden');
       } else if (/Android/.test(ua)) {
         document.getElementById('appStore').classList.add('hidden');
+        // Each Firebase project's site opens its own flavor of the app.
+        var host = location.hostname;
+        var pkg = 'com.primallift.app' +
+          (host.indexOf('primallift-dev.') === 0 ? '.dev' :
+            host.indexOf('primallift-staging.') === 0 ? '.staging' : '');
+        var store = document.getElementById('playStore').href;
+        open.href = 'intent://' + path + '#Intent;scheme=primallift;package=' +
+          pkg + ';S.browser_fallback_url=' + encodeURIComponent(store) + ';end';
+        open.classList.remove('hidden');
       }
 
       var copy = document.getElementById('copy');
