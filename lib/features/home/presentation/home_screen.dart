@@ -5,7 +5,7 @@ import 'package:primallift/core/theme/app_spacing.dart';
 import 'package:primallift/features/explore/presentation/program_providers.dart';
 import 'package:primallift/features/home/presentation/home_providers.dart';
 import 'package:primallift/features/home/presentation/widgets/calories_card.dart';
-import 'package:primallift/features/home/presentation/widgets/home_workout_card.dart';
+import 'package:primallift/features/home/presentation/widgets/home_shortcuts_carousel.dart';
 import 'package:primallift/features/home/presentation/widgets/no_program_card.dart';
 import 'package:primallift/features/home/presentation/widgets/today_card.dart';
 import 'package:primallift/features/home/presentation/widgets/week_card.dart';
@@ -14,8 +14,9 @@ import 'package:primallift/features/settings/presentation/settings_providers.dar
 import 'package:primallift/features/workouts/domain/week_summary.dart';
 import 'package:primallift/l10n/app_localizations.dart';
 
-/// Home tab: greeting, today's session of the current program, today's
-/// calories, the entry to Home workout and the week's activity.
+/// Home tab: greeting, today's session of the current program (or the way
+/// to pick one), other ways to train, today's calories and the week's
+/// activity.
 class HomeScreen extends ConsumerWidget {
   const HomeScreen({super.key});
 
@@ -75,9 +76,9 @@ class HomeScreen extends ConsumerWidget {
                 loggedToday: TrainingSummary.exercisesOn(sets, today),
               ),
             const SizedBox(height: AppSpacing.lg),
-            const CaloriesCard(),
+            const HomeShortcutsCarousel(),
             const SizedBox(height: AppSpacing.lg),
-            const HomeWorkoutCard(),
+            const CaloriesCard(),
             const SizedBox(height: AppSpacing.lg),
             WeekCard(
               week: week,

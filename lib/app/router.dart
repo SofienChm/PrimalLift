@@ -9,7 +9,9 @@ import 'package:primallift/features/achievements/presentation/badges_screen.dart
 import 'package:primallift/features/app_update/presentation/update_host.dart';
 import 'package:primallift/features/auth/presentation/auth_providers.dart';
 import 'package:primallift/features/auth/presentation/auth_screen.dart';
+import 'package:primallift/features/exercises/domain/muscle_group.dart';
 import 'package:primallift/features/exercises/presentation/exercise_detail_screen.dart';
+import 'package:primallift/features/exercises/presentation/muscle_exercises_screen.dart';
 import 'package:primallift/features/explore/presentation/explore_screen.dart';
 import 'package:primallift/features/explore/presentation/program_detail_screen.dart';
 import 'package:primallift/features/health_sync/presentation/health_sync_host.dart';
@@ -35,6 +37,7 @@ import 'package:primallift/features/workouts/domain/workout_set.dart';
 import 'package:primallift/features/workouts/presentation/day_summary_screen.dart';
 import 'package:primallift/features/workouts/presentation/exercise_log_screen.dart';
 import 'package:primallift/features/workouts/presentation/exercise_progress_screen.dart';
+import 'package:primallift/features/workouts/presentation/widgets/exercise_history_view.dart';
 import 'package:primallift/features/workouts/presentation/workout_screen.dart';
 
 abstract final class AppRoutes {
@@ -56,6 +59,9 @@ abstract final class AppRoutes {
   /// `/exercise/{exerciseId}?from=log`: an exercise's page (how to do it);
   /// `from=log` hides its log button, the logger being already open.
   static const String exercise = '/exercise/:exerciseId';
+
+  /// `/muscle/{group}`: exercises of one muscle group (Explore > Exercises).
+  static const String muscle = '/muscle/:group';
 
   /// `/exercise-progress/{exerciseId}`: charts of one exercise.
   static const String exerciseProgress = '/exercise-progress/:exerciseId';
@@ -181,9 +187,22 @@ final routerProvider = Provider<GoRouter>((ref) {
       ),
       GoRoute(
         path: AppRoutes.exercise,
-        builder: (context, state) => ExerciseDetailScreen(
-          exerciseId: state.pathParameters['exerciseId']!,
-          showLogButton: state.uri.queryParameters['from'] != 'log',
+        builder: (context, state) {
+          final id = state.pathParameters['exerciseId']!;
+          return ExerciseDetailScreen(
+            exerciseId: id,
+            showLogButton: state.uri.queryParameters['from'] != 'log',
+            history: ExerciseHistoryView(exerciseId: id),
+            progress: ExerciseProgressView(exerciseId: id),
+          );
+        },
+      ),
+      GoRoute(
+        path: AppRoutes.muscle,
+        builder: (context, state) => MuscleExercisesScreen(
+          initial: MuscleGroup.values
+              .where((g) => g.name == state.pathParameters['group'])
+              .firstOrNull,
         ),
       ),
       GoRoute(

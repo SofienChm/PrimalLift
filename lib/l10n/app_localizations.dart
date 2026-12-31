@@ -725,12 +725,6 @@ abstract class AppLocalizations {
   /// **'Pick a date'**
   String get pickDate;
 
-  /// No description provided for @exploreTitle.
-  ///
-  /// In en, this message translates to:
-  /// **'Programs'**
-  String get exploreTitle;
-
   /// No description provided for @exploreSubtitle.
   ///
   /// In en, this message translates to:
@@ -1078,12 +1072,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Browse programs'**
   String get homeBrowsePrograms;
-
-  /// No description provided for @homeFreeWorkout.
-  ///
-  /// In en, this message translates to:
-  /// **'Free workout'**
-  String get homeFreeWorkout;
 
   /// No description provided for @homeWeekTitle.
   ///
@@ -1451,12 +1439,6 @@ abstract class AppLocalizations {
   /// **'Home workout'**
   String get homeWorkoutTitle;
 
-  /// No description provided for @homeWorkoutCardBody.
-  ///
-  /// In en, this message translates to:
-  /// **'No gym? Train with what you have at home.'**
-  String get homeWorkoutCardBody;
-
   /// No description provided for @equipmentPickerTitle.
   ///
   /// In en, this message translates to:
@@ -1661,12 +1643,6 @@ abstract class AppLocalizations {
   /// **'Please enter your password again.'**
   String get errorRecentLogin;
 
-  /// No description provided for @librarySubtitle.
-  ///
-  /// In en, this message translates to:
-  /// **'Every exercise, with how to do it.'**
-  String get librarySubtitle;
-
   /// No description provided for @librarySearchHint.
   ///
   /// In en, this message translates to:
@@ -1726,12 +1702,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Log this exercise'**
   String get exerciseLogThis;
-
-  /// No description provided for @exploreIntro.
-  ///
-  /// In en, this message translates to:
-  /// **'Ready-made programs to follow.'**
-  String get exploreIntro;
 
   /// No description provided for @routinesTitle.
   ///
@@ -2321,18 +2291,6 @@ abstract class AppLocalizations {
   /// **'Update'**
   String get updateNow;
 
-  /// No description provided for @libraryTabMine.
-  ///
-  /// In en, this message translates to:
-  /// **'My programs'**
-  String get libraryTabMine;
-
-  /// No description provided for @libraryTabExercises.
-  ///
-  /// In en, this message translates to:
-  /// **'Exercises'**
-  String get libraryTabExercises;
-
   /// No description provided for @libraryMineSubtitle.
   ///
   /// In en, this message translates to:
@@ -2704,6 +2662,144 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Couldn\'t add the program. Try again.'**
   String get sharedAddError;
+
+  /// No description provided for @programAmateur.
+  ///
+  /// In en, this message translates to:
+  /// **'Amateur'**
+  String get programAmateur;
+
+  /// No description provided for @programAmateurTagline.
+  ///
+  /// In en, this message translates to:
+  /// **'Your very first program'**
+  String get programAmateurTagline;
+
+  /// No description provided for @programAmateurDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'Made for your first weeks in the gym: three short full-body sessions a week, mostly on machines that guide the movement. Two sessions, A and B, alternate with a rest day in between.'**
+  String get programAmateurDescription;
+
+  /// No description provided for @dayAmateurA.
+  ///
+  /// In en, this message translates to:
+  /// **'Day A'**
+  String get dayAmateurA;
+
+  /// No description provided for @dayAmateurB.
+  ///
+  /// In en, this message translates to:
+  /// **'Day B'**
+  String get dayAmateurB;
+
+  /// No description provided for @dayShortAmateurA.
+  ///
+  /// In en, this message translates to:
+  /// **'A'**
+  String get dayShortAmateurA;
+
+  /// No description provided for @dayShortAmateurB.
+  ///
+  /// In en, this message translates to:
+  /// **'B'**
+  String get dayShortAmateurB;
+
+  /// No description provided for @homeCardNoProgram.
+  ///
+  /// In en, this message translates to:
+  /// **'No program'**
+  String get homeCardNoProgram;
+
+  /// No description provided for @homeCardNoProgramBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Log any exercise, freely'**
+  String get homeCardNoProgramBody;
+
+  /// No description provided for @homeCardAmateur.
+  ///
+  /// In en, this message translates to:
+  /// **'Amateur'**
+  String get homeCardAmateur;
+
+  /// No description provided for @homeCardAmateurBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Your very first program'**
+  String get homeCardAmateurBody;
+
+  /// No description provided for @homeCardHomeWorkoutBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Train with what you have'**
+  String get homeCardHomeWorkoutBody;
+
+  /// No description provided for @homeCardCreateProgram.
+  ///
+  /// In en, this message translates to:
+  /// **'Create program'**
+  String get homeCardCreateProgram;
+
+  /// No description provided for @homeCardCreateProgramBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Build your own plan'**
+  String get homeCardCreateProgramBody;
+
+  /// No description provided for @exploreTabPrograms.
+  ///
+  /// In en, this message translates to:
+  /// **'Programs'**
+  String get exploreTabPrograms;
+
+  /// No description provided for @exploreTabExercises.
+  ///
+  /// In en, this message translates to:
+  /// **'Exercises'**
+  String get exploreTabExercises;
+
+  /// No description provided for @exploreMuscleGroups.
+  ///
+  /// In en, this message translates to:
+  /// **'Muscle groups'**
+  String get exploreMuscleGroups;
+
+  /// No description provided for @exploreAllExercises.
+  ///
+  /// In en, this message translates to:
+  /// **'All exercises'**
+  String get exploreAllExercises;
+
+  /// No description provided for @exerciseTabAbout.
+  ///
+  /// In en, this message translates to:
+  /// **'About'**
+  String get exerciseTabAbout;
+
+  /// No description provided for @exerciseTabHistory.
+  ///
+  /// In en, this message translates to:
+  /// **'History'**
+  String get exerciseTabHistory;
+
+  /// No description provided for @historyEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'No sets logged for this exercise yet. Log it and every session shows up here.'**
+  String get historyEmpty;
+
+  /// No description provided for @historySetHeader.
+  ///
+  /// In en, this message translates to:
+  /// **'Set'**
+  String get historySetHeader;
+
+  /// No description provided for @historyWeightRepsHeader.
+  ///
+  /// In en, this message translates to:
+  /// **'Weight × reps'**
+  String get historyWeightRepsHeader;
 }
 
 class _AppLocalizationsDelegate

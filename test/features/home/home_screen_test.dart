@@ -16,6 +16,13 @@ import '../exercises/fake_exercise_repository.dart';
 import '../explore/fake_program_repository.dart';
 import '../workouts/fake_workout_repository.dart';
 
+const List<LocalizationsDelegate<Object>> _delegates = [
+  AppLocalizations.delegate,
+  GlobalMaterialLocalizations.delegate,
+  GlobalWidgetsLocalizations.delegate,
+  GlobalCupertinoLocalizations.delegate,
+];
+
 // Wednesday 9 December 2026: full body B day in the fake program.
 final _wednesday = DateTime(2026, 12, 9, 10);
 const _fullBodyActive = {
@@ -28,6 +35,7 @@ Future<void> _pump(
   DateTime? now,
   Map<String, Object> prefsValues = const {},
   FakeWorkoutRepository? workouts,
+  bool router = false,
 }) async {
   tester.view.physicalSize = const Size(1170, 2532);
   tester.view.devicePixelRatio = 3;
@@ -47,16 +55,35 @@ Future<void> _pump(
           workouts ?? FakeWorkoutRepository(),
         ),
       ],
-      child: const MaterialApp(
-        localizationsDelegates: [
-          AppLocalizations.delegate,
-          GlobalMaterialLocalizations.delegate,
-          GlobalWidgetsLocalizations.delegate,
-          GlobalCupertinoLocalizations.delegate,
-        ],
-        supportedLocales: AppLocalizations.supportedLocales,
-        home: HomeScreen(),
-      ),
+      child: router
+          ? MaterialApp.router(
+              localizationsDelegates: _delegates,
+              supportedLocales: AppLocalizations.supportedLocales,
+              routerConfig: GoRouter(
+                initialLocation: '/home',
+                routes: [
+                  GoRoute(
+                    path: '/home',
+                    builder: (_, _) => const HomeScreen(),
+                  ),
+                  for (final path in [
+                    '/workout',
+                    '/program/:id',
+                    '/home-workout',
+                    '/custom-program-edit',
+                  ])
+                    GoRoute(
+                      path: path,
+                      builder: (_, state) => Text('page ${state.uri.path}'),
+                    ),
+                ],
+              ),
+            )
+          : const MaterialApp(
+              localizationsDelegates: _delegates,
+              supportedLocales: AppLocalizations.supportedLocales,
+              home: HomeScreen(),
+            ),
     ),
   );
   await tester.pumpAndSettle();
@@ -64,7 +91,7 @@ Future<void> _pump(
 
 /// The week card is the last one on Home: scroll down to it.
 Future<void> _scrollToWeek(WidgetTester tester) async {
-  await tester.drag(find.byType(ListView), const Offset(0, -1000));
+  await tester.drag(find.byType(ListView).first, const Offset(0, -1000));
   await tester.pumpAndSettle();
 }
 
@@ -82,14 +109,33 @@ void main() {
     expect(find.text('Calories today'), findsOneWidget);
   });
 
-  testWidgets('offers Home workout', (tester) async {
+  testWidgets('offers the other ways to train in a carousel', (
+    tester,
+  ) async {
     await _pump(tester);
 
+    expect(find.text('No program'), findsOneWidget);
+    expect(find.text('Amateur'), findsOneWidget);
     expect(find.text('Home workout'), findsOneWidget);
-    expect(
-      find.text('No gym? Train with what you have at home.'),
-      findsOneWidget,
-    );
+    // Two and a half cards show: the last one is reached by swiping.
+    await tester.drag(find.text('Amateur'), const Offset(-600, 0));
+    await tester.pumpAndSettle();
+    expect(find.text('Create program'), findsOneWidget);
+  });
+
+  testWidgets('each card opens its page', (tester) async {
+    for (final (card, page) in [
+      ('No program', 'page /workout'),
+      ('Amateur', 'page /program/amateur'),
+      ('Home workout', 'page /home-workout'),
+    ]) {
+      await _pump(tester, router: true);
+      await tester.ensureVisible(find.text(card));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text(card));
+      await tester.pumpAndSettle();
+      expect(find.text(page), findsOneWidget, reason: card);
+    }
   });
 
   testWidgets('without a program, invites to pick one', (tester) async {
@@ -97,7 +143,7 @@ void main() {
 
     expect(find.text('Follow a program'), findsOneWidget);
     expect(find.text('Browse programs'), findsOneWidget);
-    expect(find.text('Free workout'), findsOneWidget);
+    expect(find.text('Free workout'), findsNothing);
     await _scrollToWeek(tester);
     expect(find.text('This week'), findsOneWidget);
     expect(find.text('0 kg'), findsOneWidget);
@@ -110,7 +156,6 @@ void main() {
     expect(find.text('Full Body B'), findsOneWidget);
     expect(find.text('Cable Row'), findsOneWidget);
     expect(find.text('0 of 1 done'), findsOneWidget);
-    expect(find.text('0 / 3'), findsOneWidget);
 
     await workouts.saveSession('u1', 'row', DateTime(2026, 12, 9), [
       (weightKg: 50, reps: 10),
@@ -119,6 +164,8 @@ void main() {
     await tester.pumpAndSettle();
 
     expect(find.text('Session complete. Nice work!'), findsOneWidget);
+    // The week card is below the carousel and the calories card.
+    await _scrollToWeek(tester);
     expect(find.text('1 / 3'), findsOneWidget);
     expect(find.text('2'), findsOneWidget);
     expect(find.text('1,000 kg'), findsOneWidget);

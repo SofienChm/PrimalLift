@@ -11,6 +11,7 @@ class BundledProgramRepository implements ProgramRepository {
 }
 
 const ({int min, int max}) _reps8to12 = (min: 8, max: 12);
+const ({int min, int max}) _reps10to12 = (min: 10, max: 12);
 const ({int min, int max}) _reps10to15 = (min: 10, max: 15);
 
 ProgramExercise _ex(
@@ -27,6 +28,8 @@ ProgramExercise _hold(String id, int seconds) => ProgramExercise(
   unit: TargetUnit.seconds,
 );
 
+const ProgramDayKind _a = ProgramDayKind.amateurA;
+const ProgramDayKind _b = ProgramDayKind.amateurB;
 const ProgramDayKind _f = ProgramDayKind.fullBodyA;
 const ProgramDayKind _g = ProgramDayKind.fullBodyB;
 const ProgramDayKind _u = ProgramDayKind.upper;
@@ -36,6 +39,36 @@ const ProgramDayKind _pl = ProgramDayKind.pull;
 const ProgramDayKind _lg = ProgramDayKind.legs;
 
 final List<Program> bundledPrograms = [
+  // Amateur: the very first program (Home > Amateur). Mostly machines, which
+  // guide the movement, and one moderate range. Draft awaiting the owner's
+  // approval (2026-12-31).
+  Program(
+    kind: ProgramKind.amateur,
+    level: ProgramLevel.beginner,
+    weekSchedule: const [_a, null, _b, null, _a, null, null],
+    days: [
+      ProgramDay(
+        kind: _a,
+        exercises: [
+          _ex('leg-press', range: _reps10to12),
+          _ex('machine-chest-press', range: _reps10to12),
+          _ex('lat-pulldown', range: _reps10to12),
+          _ex('glute-bridge', range: _reps10to12),
+          _hold('plank', 20),
+        ],
+      ),
+      ProgramDay(
+        kind: _b,
+        exercises: [
+          _ex('leg-extension', range: _reps10to12),
+          _ex('lying-leg-curl', range: _reps10to12),
+          _ex('seated-cable-row', range: _reps10to12),
+          _ex('dumbbell-shoulder-press', range: _reps10to12),
+          _ex('dead-bug', range: _reps10to12),
+        ],
+      ),
+    ],
+  ),
   Program(
     kind: ProgramKind.fullBody,
     level: ProgramLevel.beginner,

@@ -3,9 +3,11 @@ import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
+import 'package:primallift/features/exercises/domain/muscle_group.dart';
 import 'package:primallift/features/exercises/presentation/exercise_detail_screen.dart';
 import 'package:primallift/features/exercises/presentation/exercise_media_providers.dart';
 import 'package:primallift/features/exercises/presentation/exercise_providers.dart';
+import 'package:primallift/features/exercises/presentation/muscle_exercises_screen.dart';
 import 'package:primallift/features/routines/presentation/custom_program_providers.dart';
 import 'package:primallift/features/routines/presentation/routine_providers.dart';
 import 'package:primallift/features/workouts/presentation/workout_log_providers.dart';
@@ -15,7 +17,8 @@ import '../exercises/fake_exercise_repository.dart';
 import '../routines/fake_custom_program_repository.dart';
 import '../routines/fake_routine_repository.dart';
 
-/// Pumps [home] at `/` with the exercise page and stub log/progress pages.
+/// Pumps [home] at `/` with the exercise and muscle pages, and stub log,
+/// history and progress views.
 Future<void> pumpLibraryApp(
   WidgetTester tester, {
   required Widget home,
@@ -33,9 +36,22 @@ Future<void> pumpLibraryApp(
       GoRoute(path: '/', builder: (_, _) => home),
       GoRoute(
         path: '/exercise/:exerciseId',
-        builder: (_, state) => ExerciseDetailScreen(
-          exerciseId: state.pathParameters['exerciseId']!,
-          showLogButton: state.uri.queryParameters['from'] != 'log',
+        builder: (_, state) {
+          final id = state.pathParameters['exerciseId']!;
+          return ExerciseDetailScreen(
+            exerciseId: id,
+            showLogButton: state.uri.queryParameters['from'] != 'log',
+            history: Text('history $id'),
+            progress: Text('progress $id'),
+          );
+        },
+      ),
+      GoRoute(
+        path: '/muscle/:group',
+        builder: (_, state) => MuscleExercisesScreen(
+          initial: MuscleGroup.values
+              .where((g) => g.name == state.pathParameters['group'])
+              .firstOrNull,
         ),
       ),
       GoRoute(
@@ -54,6 +70,8 @@ Future<void> pumpLibraryApp(
 
   await tester.pumpWidget(
     ProviderScope(
+      // A failed load stays failed: tests check the error state.
+      retry: (_, _) => null,
       overrides: [
         exerciseRepositoryProvider.overrideWithValue(
           repo ?? FakeExerciseRepository(),
