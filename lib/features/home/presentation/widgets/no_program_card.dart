@@ -55,11 +55,6 @@ class NoProgramCard extends StatelessWidget {
                   icon: const Icon(Icons.explore_rounded),
                   label: Text(l10n.homeBrowsePrograms),
                 ),
-                const SizedBox(height: AppSpacing.sm),
-                OutlinedButton(
-                  onPressed: () => context.go('/workout'),
-                  child: Text(l10n.homeFreeWorkout),
-                ),
               ],
             ),
           ),

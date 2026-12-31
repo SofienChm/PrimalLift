@@ -6,10 +6,20 @@
 library;
 
 /// The programs offered. Declaration order is the display order.
-enum ProgramKind { fullBody, upperLower, pushPullLegs }
+enum ProgramKind { amateur, fullBody, upperLower, pushPullLegs }
 
 /// The kinds of training day used by the programs.
-enum ProgramDayKind { fullBodyA, fullBodyB, upper, lower, push, pull, legs }
+enum ProgramDayKind {
+  amateurA,
+  amateurB,
+  fullBodyA,
+  fullBodyB,
+  upper,
+  lower,
+  push,
+  pull,
+  legs,
+}
 
 /// Who a program is designed for.
 enum ProgramLevel { beginner, intermediate }

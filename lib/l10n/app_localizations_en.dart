@@ -349,9 +349,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get pickDate => 'Pick a date';
 
   @override
-  String get exploreTitle => 'Programs';
-
-  @override
   String get exploreSubtitle => 'Pick a plan and follow it week after week.';
 
   @override
@@ -565,9 +562,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get homeBrowsePrograms => 'Browse programs';
-
-  @override
-  String get homeFreeWorkout => 'Free workout';
 
   @override
   String get homeWeekTitle => 'This week';
@@ -805,9 +799,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get homeWorkoutTitle => 'Home workout';
 
   @override
-  String get homeWorkoutCardBody => 'No gym? Train with what you have at home.';
-
-  @override
   String get equipmentPickerTitle => 'What do you have at home?';
 
   @override
@@ -916,9 +907,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get errorRecentLogin => 'Please enter your password again.';
 
   @override
-  String get librarySubtitle => 'Every exercise, with how to do it.';
-
-  @override
   String get librarySearchHint => 'Search exercises';
 
   @override
@@ -948,9 +936,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get exerciseLogThis => 'Log this exercise';
-
-  @override
-  String get exploreIntro => 'Ready-made programs to follow.';
 
   @override
   String get routinesTitle => 'My routines';
@@ -1333,12 +1318,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get updateNow => 'Update';
 
   @override
-  String get libraryTabMine => 'My programs';
-
-  @override
-  String get libraryTabExercises => 'Exercises';
-
-  @override
   String get libraryMineSubtitle => 'Programs and routines you built.';
 
   @override
@@ -1567,4 +1546,75 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get sharedAddError => 'Couldn\'t add the program. Try again.';
+
+  @override
+  String get programAmateur => 'Amateur';
+
+  @override
+  String get programAmateurTagline => 'Your very first program';
+
+  @override
+  String get programAmateurDescription =>
+      'Made for your first weeks in the gym: three short full-body sessions a week, mostly on machines that guide the movement. Two sessions, A and B, alternate with a rest day in between.';
+
+  @override
+  String get dayAmateurA => 'Day A';
+
+  @override
+  String get dayAmateurB => 'Day B';
+
+  @override
+  String get dayShortAmateurA => 'A';
+
+  @override
+  String get dayShortAmateurB => 'B';
+
+  @override
+  String get homeCardNoProgram => 'No program';
+
+  @override
+  String get homeCardNoProgramBody => 'Log any exercise, freely';
+
+  @override
+  String get homeCardAmateur => 'Amateur';
+
+  @override
+  String get homeCardAmateurBody => 'Your very first program';
+
+  @override
+  String get homeCardHomeWorkoutBody => 'Train with what you have';
+
+  @override
+  String get homeCardCreateProgram => 'Create program';
+
+  @override
+  String get homeCardCreateProgramBody => 'Build your own plan';
+
+  @override
+  String get exploreTabPrograms => 'Programs';
+
+  @override
+  String get exploreTabExercises => 'Exercises';
+
+  @override
+  String get exploreMuscleGroups => 'Muscle groups';
+
+  @override
+  String get exploreAllExercises => 'All exercises';
+
+  @override
+  String get exerciseTabAbout => 'About';
+
+  @override
+  String get exerciseTabHistory => 'History';
+
+  @override
+  String get historyEmpty =>
+      'No sets logged for this exercise yet. Log it and every session shows up here.';
+
+  @override
+  String get historySetHeader => 'Set';
+
+  @override
+  String get historyWeightRepsHeader => 'Weight × reps';
 }

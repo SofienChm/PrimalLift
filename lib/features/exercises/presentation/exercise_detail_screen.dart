@@ -13,12 +13,18 @@ import 'package:primallift/features/exercises/presentation/widgets/exercise_medi
 import 'package:primallift/features/exercises/presentation/widgets/exercise_video_dialog.dart';
 import 'package:primallift/l10n/app_localizations.dart';
 
-/// One exercise of the library: picture and video, muscles, equipment, how
-/// to do it, and shortcuts to log it or see its progress.
+/// One exercise of the library, in tabs: About (picture and video,
+/// muscles, equipment, how to do it), History and Progress, with a button
+/// to log it.
+///
+/// History and Progress come from the workouts feature, which depends on
+/// this one: the router passes them in.
 class ExerciseDetailScreen extends ConsumerWidget {
   const ExerciseDetailScreen({
     required this.exerciseId,
     this.showLogButton = true,
+    this.history,
+    this.progress,
     super.key,
   });
 
@@ -26,6 +32,10 @@ class ExerciseDetailScreen extends ConsumerWidget {
 
   /// False when opened from the set logger, which is already logging it.
   final bool showLogButton;
+
+  /// Contents of the History and Progress tabs; a tab is left out when null.
+  final Widget? history;
+  final Widget? progress;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -50,35 +60,43 @@ class ExerciseDetailScreen extends ConsumerWidget {
       ),
     };
 
-    return Scaffold(
-      appBar: AppBar(
-        title: Text(exercise.value?.localizedName(language) ?? ''),
-        actions: [
-          IconButton(
-            tooltip: l10n.progressTitle,
-            icon: const Icon(Icons.show_chart_rounded),
-            onPressed: () =>
-                unawaited(context.push('/exercise-progress/$exerciseId')),
-          ),
-        ],
-      ),
-      body: body,
-      bottomNavigationBar: showLogButton && exercise.value != null
-          ? SafeArea(
-              minimum: const EdgeInsets.all(AppSpacing.lg),
-              child: FilledButton.icon(
-                style: FilledButton.styleFrom(
-                  minimumSize: const Size.fromHeight(
-                    AppSpacing.minTouchTarget + AppSpacing.sm,
+    final tabs = [
+      (label: l10n.exerciseTabAbout, view: body),
+      if (history case final Widget view)
+        (label: l10n.exerciseTabHistory, view: view),
+      if (progress case final Widget view)
+        (label: l10n.progressTitle, view: view),
+    ];
+
+    return DefaultTabController(
+      length: tabs.length,
+      child: Scaffold(
+        appBar: AppBar(
+          title: Text(exercise.value?.localizedName(language) ?? ''),
+          bottom: tabs.length < 2
+              ? null
+              : TabBar(tabs: [for (final t in tabs) Tab(text: t.label)]),
+        ),
+        body: tabs.length < 2
+            ? body
+            : TabBarView(children: [for (final t in tabs) t.view]),
+        bottomNavigationBar: showLogButton && exercise.value != null
+            ? SafeArea(
+                minimum: const EdgeInsets.all(AppSpacing.lg),
+                child: FilledButton.icon(
+                  style: FilledButton.styleFrom(
+                    minimumSize: const Size.fromHeight(
+                      AppSpacing.minTouchTarget + AppSpacing.sm,
+                    ),
                   ),
+                  icon: const Icon(Icons.add_rounded),
+                  label: Text(l10n.exerciseLogThis),
+                  onPressed: () =>
+                      unawaited(context.push('/exercise-log/$exerciseId')),
                 ),
-                icon: const Icon(Icons.add_rounded),
-                label: Text(l10n.exerciseLogThis),
-                onPressed: () =>
-                    unawaited(context.push('/exercise-log/$exerciseId')),
-              ),
-            )
-          : null,
+              )
+            : null,
+      ),
     );
   }
 }

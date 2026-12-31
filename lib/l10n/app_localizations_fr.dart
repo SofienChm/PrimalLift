@@ -353,9 +353,6 @@ class AppLocalizationsFr extends AppLocalizations {
   String get pickDate => 'Choisir une date';
 
   @override
-  String get exploreTitle => 'Programmes';
-
-  @override
   String get exploreSubtitle =>
       'Choisissez un plan et suivez-le semaine après semaine.';
 
@@ -572,9 +569,6 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get homeBrowsePrograms => 'Voir les programmes';
-
-  @override
-  String get homeFreeWorkout => 'Séance libre';
 
   @override
   String get homeWeekTitle => 'Cette semaine';
@@ -812,10 +806,6 @@ class AppLocalizationsFr extends AppLocalizations {
   String get homeWorkoutTitle => 'Entraînement à la maison';
 
   @override
-  String get homeWorkoutCardBody =>
-      'Pas de salle ? Entraînez-vous avec ce que vous avez chez vous.';
-
-  @override
   String get equipmentPickerTitle => 'Qu’avez-vous chez vous ?';
 
   @override
@@ -925,9 +915,6 @@ class AppLocalizationsFr extends AppLocalizations {
   String get errorRecentLogin => 'Saisissez à nouveau votre mot de passe.';
 
   @override
-  String get librarySubtitle => 'Tous les exercices, avec leur exécution.';
-
-  @override
   String get librarySearchHint => 'Rechercher un exercice';
 
   @override
@@ -958,9 +945,6 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get exerciseLogThis => 'Enregistrer cet exercice';
-
-  @override
-  String get exploreIntro => 'Des programmes prêts à suivre.';
 
   @override
   String get routinesTitle => 'Mes routines';
@@ -1347,12 +1331,6 @@ class AppLocalizationsFr extends AppLocalizations {
   String get updateNow => 'Mettre à jour';
 
   @override
-  String get libraryTabMine => 'Mes programmes';
-
-  @override
-  String get libraryTabExercises => 'Exercices';
-
-  @override
   String get libraryMineSubtitle =>
       'Les programmes et routines que vous avez créés.';
 
@@ -1586,4 +1564,75 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get sharedAddError => 'Impossible d\'ajouter le programme. Réessayez.';
+
+  @override
+  String get programAmateur => 'Amateur';
+
+  @override
+  String get programAmateurTagline => 'Votre tout premier programme';
+
+  @override
+  String get programAmateurDescription =>
+      'Pensé pour vos premières semaines en salle : trois séances courtes du corps entier par semaine, surtout sur des machines qui guident le mouvement. Deux séances, A et B, alternent avec un jour de repos entre les deux.';
+
+  @override
+  String get dayAmateurA => 'Jour A';
+
+  @override
+  String get dayAmateurB => 'Jour B';
+
+  @override
+  String get dayShortAmateurA => 'A';
+
+  @override
+  String get dayShortAmateurB => 'B';
+
+  @override
+  String get homeCardNoProgram => 'Sans programme';
+
+  @override
+  String get homeCardNoProgramBody => 'Enregistrez librement';
+
+  @override
+  String get homeCardAmateur => 'Amateur';
+
+  @override
+  String get homeCardAmateurBody => 'Votre tout premier programme';
+
+  @override
+  String get homeCardHomeWorkoutBody => 'Avec ce que vous avez';
+
+  @override
+  String get homeCardCreateProgram => 'Créer un programme';
+
+  @override
+  String get homeCardCreateProgramBody => 'Votre plan sur mesure';
+
+  @override
+  String get exploreTabPrograms => 'Programmes';
+
+  @override
+  String get exploreTabExercises => 'Exercices';
+
+  @override
+  String get exploreMuscleGroups => 'Groupes musculaires';
+
+  @override
+  String get exploreAllExercises => 'Tous les exercices';
+
+  @override
+  String get exerciseTabAbout => 'À propos';
+
+  @override
+  String get exerciseTabHistory => 'Historique';
+
+  @override
+  String get historyEmpty =>
+      'Aucune série enregistrée pour cet exercice. Enregistrez-le et chaque séance apparaîtra ici.';
+
+  @override
+  String get historySetHeader => 'Série';
+
+  @override
+  String get historyWeightRepsHeader => 'Poids × répétitions';
 }

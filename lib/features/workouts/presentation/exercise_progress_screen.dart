@@ -11,20 +11,40 @@ import 'package:primallift/features/workouts/presentation/exercise_progress_prov
 import 'package:primallift/features/workouts/presentation/widgets/progress_chart.dart';
 import 'package:primallift/l10n/app_localizations.dart';
 
-/// Chart of one exercise over time: best weight or volume (reps for
-/// bodyweight exercises), over 1 month, 3 months or everything.
-class ExerciseProgressScreen extends ConsumerStatefulWidget {
+/// Chart page of one exercise, opened from the set logger.
+class ExerciseProgressScreen extends ConsumerWidget {
   const ExerciseProgressScreen({required this.exerciseId, super.key});
 
   final String exerciseId;
 
   @override
-  ConsumerState<ExerciseProgressScreen> createState() =>
-      _ExerciseProgressScreenState();
+  Widget build(BuildContext context, WidgetRef ref) {
+    final l10n = AppLocalizations.of(context);
+    final language = Localizations.localeOf(context).languageCode;
+    final exercise = ref.watch(exerciseByIdProvider(exerciseId)).value;
+    return Scaffold(
+      appBar: AppBar(
+        title: Text(exercise?.localizedName(language) ?? l10n.progressTitle),
+      ),
+      body: ExerciseProgressView(exerciseId: exerciseId),
+    );
+  }
 }
 
-class _ExerciseProgressScreenState
-    extends ConsumerState<ExerciseProgressScreen> {
+/// Chart of one exercise over time: best weight or volume (reps for
+/// bodyweight exercises), over 1 month, 3 months or everything. Also the
+/// exercise page's Progress tab.
+class ExerciseProgressView extends ConsumerStatefulWidget {
+  const ExerciseProgressView({required this.exerciseId, super.key});
+
+  final String exerciseId;
+
+  @override
+  ConsumerState<ExerciseProgressView> createState() =>
+      _ExerciseProgressViewState();
+}
+
+class _ExerciseProgressViewState extends ConsumerState<ExerciseProgressView> {
   /// Null until the user picks one: then the exercise's default.
   ProgressMetric? _metric;
   ProgressRange _range = ProgressRange.threeMonths;
@@ -32,27 +52,20 @@ class _ExerciseProgressScreenState
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
-    final language = Localizations.localeOf(context).languageCode;
-    final exercise = ref.watch(exerciseByIdProvider(widget.exerciseId)).value;
     final progress = ref.watch(exerciseProgressProvider(widget.exerciseId));
 
-    return Scaffold(
-      appBar: AppBar(
-        title: Text(exercise?.localizedName(language) ?? l10n.progressTitle),
+    return switch (progress) {
+      AsyncData(:final value) when value.sessionCount < 2 => _Message(
+        icon: Icons.show_chart_rounded,
+        text: l10n.progressEmpty,
       ),
-      body: switch (progress) {
-        AsyncData(:final value) when value.sessionCount < 2 => _Message(
-          icon: Icons.show_chart_rounded,
-          text: l10n.progressEmpty,
-        ),
-        AsyncData(:final value) => _content(context, value),
-        AsyncError() => _Message(
-          icon: Icons.error_outline_rounded,
-          text: l10n.errorUnknown,
-        ),
-        _ => const Center(child: CircularProgressIndicator()),
-      },
-    );
+      AsyncData(:final value) => _content(context, value),
+      AsyncError() => _Message(
+        icon: Icons.error_outline_rounded,
+        text: l10n.errorUnknown,
+      ),
+      _ => const Center(child: CircularProgressIndicator()),
+    };
   }
 
   Widget _content(BuildContext context, ExerciseProgress progress) {

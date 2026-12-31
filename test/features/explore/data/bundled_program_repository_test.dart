@@ -41,6 +41,7 @@ void main() {
   test('training frequency matches each program', () {
     final byKind = {for (final p in programs.getAll()) p.kind: p.daysPerWeek};
     expect(byKind, {
+      ProgramKind.amateur: 3,
       ProgramKind.fullBody: 3,
       ProgramKind.upperLower: 4,
       ProgramKind.pushPullLegs: 6,

@@ -33,6 +33,11 @@ FakeExerciseRepository _repo({bool withGuide = true}) => FakeExerciseRepository(
   withGuide ? const {'bench': _guide} : const {},
 );
 
+/// The About tab's list (the tab bar and tab view scroll too).
+final Finder _about = find
+    .descendant(of: find.byType(ListView), matching: find.byType(Scrollable))
+    .first;
+
 void main() {
   testWidgets('shows muscles, equipment, steps and tips', (tester) async {
     await pumpLibraryApp(
@@ -54,7 +59,7 @@ void main() {
       'Tips',
       'Control the bar.',
     ]) {
-      await tester.scrollUntilVisible(find.text(text), 100);
+      await tester.scrollUntilVisible(find.text(text), 100, scrollable: _about);
       expect(find.text(text), findsOneWidget, reason: text);
     }
   });
@@ -69,7 +74,11 @@ void main() {
     );
 
     expect(find.text('Développé couché'), findsOneWidget);
-    await tester.scrollUntilVisible(find.text('Descendez la barre.'), 100);
+    await tester.scrollUntilVisible(
+      find.text('Descendez la barre.'),
+      100,
+      scrollable: _about,
+    );
     expect(find.text('Descendez la barre.'), findsOneWidget);
   });
 
@@ -85,6 +94,7 @@ void main() {
     await tester.scrollUntilVisible(
       find.text('Instructions for this exercise are coming soon.'),
       100,
+      scrollable: _about,
     );
     expect(find.text('How to do it'), findsNothing);
   });
@@ -111,9 +121,28 @@ void main() {
     );
 
     expect(find.text('Log this exercise'), findsNothing);
-    await tester.tap(find.byTooltip('Progress'));
+  });
+
+  testWidgets('About, History and Progress tabs', (tester) async {
+    await pumpLibraryApp(
+      tester,
+      home: const SizedBox(),
+      repo: _repo(),
+      initialLocation: '/exercise/bench',
+    );
+
+    expect(find.text('About'), findsOneWidget);
+    expect(find.text('Muscles worked'), findsOneWidget);
+
+    await tester.tap(find.text('History'));
+    await tester.pumpAndSettle();
+    expect(find.text('history bench'), findsOneWidget);
+
+    await tester.tap(find.text('Progress'));
     await tester.pumpAndSettle();
     expect(find.text('progress bench'), findsOneWidget);
+    // Logging stays one tap away on every tab.
+    expect(find.text('Log this exercise'), findsOneWidget);
   });
 
   testWidgets('unknown exercise shows an error', (tester) async {
