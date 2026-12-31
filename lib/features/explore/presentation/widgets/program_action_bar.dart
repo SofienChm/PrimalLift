@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:intl/intl.dart';
 import 'package:primallift/core/theme/app_spacing.dart';
+import 'package:primallift/core/widgets/app_dialog.dart';
 import 'package:primallift/features/explore/domain/program.dart';
 import 'package:primallift/features/explore/presentation/program_labels.dart';
 import 'package:primallift/features/explore/presentation/program_providers.dart';
@@ -30,6 +31,7 @@ class ProgramActionBar extends ConsumerWidget {
           title: l10n.programSwitchTitle,
           body: l10n.programSwitchBody(current.kind.title(l10n)),
           action: l10n.programSwitch,
+          icon: Icons.swap_horiz_rounded,
         );
         if (!ok) return;
       }
@@ -46,6 +48,8 @@ class ProgramActionBar extends ConsumerWidget {
         title: l10n.programStopTitle,
         body: l10n.programStopBody,
         action: l10n.programStop,
+        icon: Icons.stop_circle_outlined,
+        tone: AppDialogTone.destructive,
       );
       if (ok) await notifier.stop();
     }
@@ -116,24 +120,16 @@ Future<bool> _confirm(
   required String title,
   required String body,
   required String action,
-}) async {
-  final l10n = AppLocalizations.of(context);
-  final result = await showDialog<bool>(
-    context: context,
-    builder: (context) => AlertDialog(
-      title: Text(title),
-      content: Text(body),
-      actions: [
-        TextButton(
-          onPressed: () => Navigator.of(context).pop(false),
-          child: Text(l10n.cancel),
-        ),
-        TextButton(
-          onPressed: () => Navigator.of(context).pop(true),
-          child: Text(action),
-        ),
-      ],
-    ),
+  required IconData icon,
+  AppDialogTone tone = AppDialogTone.accent,
+}) {
+  return showConfirmDialog(
+    context,
+    title: title,
+    body: body,
+    confirmLabel: action,
+    cancelLabel: AppLocalizations.of(context).cancel,
+    icon: icon,
+    tone: tone,
   );
-  return result ?? false;
 }

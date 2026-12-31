@@ -4,6 +4,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:primallift/core/analytics/analytics.dart';
 import 'package:primallift/core/constants/store_links.dart';
+import 'package:primallift/core/widgets/app_dialog.dart';
 import 'package:primallift/features/app_update/domain/app_update.dart';
 import 'package:primallift/features/app_update/presentation/app_update_providers.dart';
 import 'package:primallift/features/app_update/presentation/update_host.dart';
@@ -152,7 +153,7 @@ void main() {
     ]) {
       await _pump(tester, repository);
       expect(find.text('Home'), findsOneWidget);
-      expect(find.byType(AlertDialog), findsNothing);
+      expect(find.byType(AppDialog), findsNothing);
     }
   });
 }

@@ -1,6 +1,7 @@
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
+import 'package:primallift/app/app_redirect.dart';
 import 'package:primallift/app/goal_widget_host.dart';
 import 'package:primallift/app/screen_tracking.dart';
 import 'package:primallift/core/analytics/analytics.dart';
@@ -84,9 +85,15 @@ abstract final class AppRoutes {
   /// `/custom-program-edit`: creates a custom program.
   static const String customProgramNew = '/custom-program-edit';
 
-  /// `/shared-program/{code}`: preview of a program someone shared, to add
-  /// it to the library.
-  static const String sharedProgram = '/shared-program/:code';
+  /// `/library/shared-program/{code}`: preview of a program someone shared,
+  /// to add it to the library. Above the Library tab, so back returns there
+  /// even when a link opened it.
+  static const String sharedProgram = 'shared-program/:code';
+
+  /// `/p/{code}`: a program link (`https://<hosting>/p/<code>`) opened by
+  /// Android App Links or iOS Universal Links. Never shown: redirected to
+  /// the preview once the user is in the app.
+  static const String programLink = '/p/:code';
 
   /// `/reminders`: workout reminder days and time.
   static const String reminders = '/reminders';
@@ -113,6 +120,9 @@ StatefulShellBranch _branch(String path, WidgetBuilder builder) {
 }
 
 final routerProvider = Provider<GoRouter>((ref) {
+  // Per router: a key cannot be shared by two live routers (tests).
+  final rootNavigatorKey = GlobalKey<NavigatorState>();
+  final appRedirect = AppRedirect();
   final refresh = ValueNotifier<int>(0);
   ref
     ..listen(authStateProvider, (_, _) => refresh.value++)
@@ -120,37 +130,18 @@ final routerProvider = Provider<GoRouter>((ref) {
     ..onDispose(refresh.dispose);
 
   final router = GoRouter(
+    navigatorKey: rootNavigatorKey,
     initialLocation: AppRoutes.loading,
     refreshListenable: refresh,
     redirect: (context, state) {
       final auth = ref.read(authStateProvider);
-      final path = state.matchedLocation;
-
-      // Wait for Firebase to restore a saved session before choosing between
-      // the welcome screen and the app, so a signed-in user never sees welcome.
-      if (auth.isLoading) {
-        return path == AppRoutes.loading ? null : AppRoutes.loading;
-      }
-      // Let the launch animation finish before leaving the loading screen.
-      if (path == AppRoutes.loading && !ref.read(splashDoneProvider)) {
-        return null;
-      }
-
-      final user = auth.value;
-      final isEntry =
-          path == AppRoutes.loading ||
-          path == AppRoutes.welcome ||
-          path == AppRoutes.signIn ||
-          path == AppRoutes.signUp;
-
-      if (user == null) {
-        if (path == AppRoutes.loading) return AppRoutes.welcome;
-        return isEntry ? null : AppRoutes.welcome;
-      }
-      // A guest may open sign-up to upgrade their account.
-      final guestUpgrading = user.isAnonymous && path == AppRoutes.signUp;
-      if (isEntry && !guestUpgrading) return AppRoutes.home;
-      return null;
+      return appRedirect(
+        uri: state.uri,
+        path: state.matchedLocation,
+        authLoading: auth.isLoading,
+        splashDone: ref.read(splashDoneProvider),
+        user: auth.value,
+      );
     },
     routes: [
       GoRoute(
@@ -253,10 +244,10 @@ final routerProvider = Provider<GoRouter>((ref) {
         path: AppRoutes.customProgramNew,
         builder: (context, state) => const CustomProgramEditorScreen(),
       ),
+      // Only redirected (an invalid code lands on Home).
       GoRoute(
-        path: AppRoutes.sharedProgram,
-        builder: (context, state) =>
-            SharedProgramScreen(code: state.pathParameters['code']!),
+        path: AppRoutes.programLink,
+        builder: (context, state) => const LoadingScreen(),
       ),
       GoRoute(
         path: AppRoutes.reminders,
@@ -293,7 +284,23 @@ final routerProvider = Provider<GoRouter>((ref) {
           _branch(AppRoutes.home, (_) => const HomeScreen()),
           _branch(AppRoutes.explore, (_) => const ExploreScreen()),
           _branch(AppRoutes.workout, (_) => const WorkoutScreen()),
-          _branch(AppRoutes.library, (_) => const LibraryScreen()),
+          StatefulShellBranch(
+            routes: [
+              GoRoute(
+                path: AppRoutes.library,
+                builder: (context, state) => const LibraryScreen(),
+                routes: [
+                  GoRoute(
+                    path: AppRoutes.sharedProgram,
+                    parentNavigatorKey: rootNavigatorKey,
+                    builder: (context, state) => SharedProgramScreen(
+                      code: state.pathParameters['code']!,
+                    ),
+                  ),
+                ],
+              ),
+            ],
+          ),
           _branch(AppRoutes.you, (_) => const YouScreen()),
         ],
       ),

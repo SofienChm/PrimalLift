@@ -6,8 +6,10 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:primallift/core/entitlements/entitlement_service.dart';
 import 'package:primallift/core/theme/app_spacing.dart';
+import 'package:primallift/core/widgets/app_dialog.dart';
 import 'package:primallift/features/routines/domain/custom_program.dart';
 import 'package:primallift/features/routines/domain/routine.dart';
+import 'package:primallift/features/routines/domain/share_code.dart';
 import 'package:primallift/features/routines/domain/shared_program.dart';
 import 'package:primallift/features/routines/presentation/program_sharing_providers.dart';
 import 'package:primallift/l10n/app_localizations.dart';
@@ -28,6 +30,7 @@ Future<void> shareProgramFlow(
   final messenger = ScaffoldMessenger.of(context);
   final actions = ref.read(programSharingActionsProvider);
   final shareText = ref.read(shareTextProvider);
+  final linkHost = ref.read(programLinkHostProvider);
 
   if (!ref.read(canShareProgramsProvider)) {
     await _inviteGuest(context, l10n);
@@ -36,8 +39,8 @@ Future<void> shareProgramFlow(
   String? sharerName;
   if (actions.needsNewCode(program, routines)) {
     final changed = ref.read(shareRecordsProvider)[program.id] != null;
-    final confirmed = await showDialog<_Confirmed>(
-      context: context,
+    final confirmed = await showAppDialog<_Confirmed>(
+      context,
       builder: (_) => _ShareDialog(
         changed: changed,
         suggestedName: ref.read(sharerNameSuggestionProvider) ?? '',
@@ -56,31 +59,30 @@ Future<void> shareProgramFlow(
   } finally {
     onBusy?.call(false);
   }
-  await shareText(l10n.shareMessage(program.name, code));
+  await shareText(
+    linkHost == null
+        ? l10n.shareMessage(program.name, code)
+        : l10n.shareMessageWithLink(
+            program.name,
+            programLink(linkHost, code).toString(),
+            code,
+          ),
+  );
 }
 
 Future<void> _inviteGuest(
   BuildContext context,
   AppLocalizations l10n,
 ) async {
-  final create = await showDialog<bool>(
-    context: context,
-    builder: (context) => AlertDialog(
-      title: Text(l10n.shareGuestTitle),
-      content: Text(l10n.shareGuestBody),
-      actions: [
-        TextButton(
-          onPressed: () => Navigator.of(context).pop(false),
-          child: Text(l10n.cancel),
-        ),
-        TextButton(
-          onPressed: () => Navigator.of(context).pop(true),
-          child: Text(l10n.shareGuestCreate),
-        ),
-      ],
-    ),
+  final create = await showConfirmDialog(
+    context,
+    title: l10n.shareGuestTitle,
+    body: l10n.shareGuestBody,
+    confirmLabel: l10n.shareGuestCreate,
+    cancelLabel: l10n.cancel,
+    icon: Icons.person_add_alt_1_rounded,
   );
-  if ((create ?? false) && context.mounted) {
+  if (create && context.mounted) {
     unawaited(context.push('/sign-up'));
   }
 }
@@ -172,41 +174,37 @@ class _ShareDialogState extends State<_ShareDialog> {
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
     final theme = Theme.of(context);
-    return AlertDialog(
-      title: Text(l10n.shareDialogTitle),
-      content: SingleChildScrollView(
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Text(l10n.shareDialogBody),
-            if (widget.changed) ...[
-              const SizedBox(height: AppSpacing.md),
-              Text(
-                l10n.shareDialogChanged,
-                style: TextStyle(color: theme.colorScheme.onSurfaceVariant),
-              ),
-            ],
-            const SizedBox(height: AppSpacing.lg),
-            TextField(
-              controller: _name,
-              maxLength: SharedProgram.maxSharerNameLength,
-              textCapitalization: TextCapitalization.words,
-              decoration: InputDecoration(labelText: l10n.shareNameLabel),
+    return AppDialog(
+      icon: Icons.ios_share_rounded,
+      title: l10n.shareDialogTitle,
+      body: l10n.shareDialogBody,
+      content: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          if (widget.changed) ...[
+            Text(
+              l10n.shareDialogChanged,
+              textAlign: TextAlign.center,
+              style: TextStyle(color: theme.colorScheme.onSurfaceVariant),
             ),
+            const SizedBox(height: AppSpacing.lg),
           ],
-        ),
+          TextField(
+            controller: _name,
+            maxLength: SharedProgram.maxSharerNameLength,
+            textCapitalization: TextCapitalization.words,
+            decoration: InputDecoration(labelText: l10n.shareNameLabel),
+          ),
+        ],
       ),
-      actions: [
-        TextButton(
-          onPressed: () => Navigator.of(context).pop(),
-          child: Text(l10n.cancel),
-        ),
-        TextButton(
-          onPressed: () => Navigator.of(context).pop(_Confirmed(_name.text)),
-          child: Text(l10n.shareProgram),
-        ),
-      ],
+      primary: AppDialogAction(
+        label: l10n.shareProgram,
+        onPressed: () => Navigator.of(context).pop(_Confirmed(_name.text)),
+      ),
+      secondary: AppDialogAction(
+        label: l10n.cancel,
+        onPressed: () => Navigator.of(context).pop(),
+      ),
     );
   }
 }
@@ -243,24 +241,16 @@ class _ShareStatusCardState extends ConsumerState<ShareStatusCard> {
     final l10n = AppLocalizations.of(context);
     final messenger = ScaffoldMessenger.of(context);
     final actions = ref.read(programSharingActionsProvider);
-    final confirmed = await showDialog<bool>(
-      context: context,
-      builder: (context) => AlertDialog(
-        title: Text(l10n.shareStopTitle),
-        content: Text(l10n.shareStopBody),
-        actions: [
-          TextButton(
-            onPressed: () => Navigator.of(context).pop(false),
-            child: Text(l10n.cancel),
-          ),
-          TextButton(
-            onPressed: () => Navigator.of(context).pop(true),
-            child: Text(l10n.shareStop),
-          ),
-        ],
-      ),
+    final confirmed = await showConfirmDialog(
+      context,
+      title: l10n.shareStopTitle,
+      body: l10n.shareStopBody,
+      confirmLabel: l10n.shareStop,
+      cancelLabel: l10n.cancel,
+      icon: Icons.link_off_rounded,
+      tone: AppDialogTone.destructive,
     );
-    if (!(confirmed ?? false)) return;
+    if (!confirmed) return;
     setState(() => _busy = true);
     try {
       await actions.stopSharing(widget.program.id);

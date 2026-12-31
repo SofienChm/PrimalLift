@@ -57,7 +57,7 @@ void main() {
       expect(find.text('Share this program'), findsOneWidget);
       expect(find.widgetWithText(TextField, 'Sam'), findsOneWidget);
       await tester.enterText(find.byType(TextField), 'Coach Sam');
-      await tester.tap(find.widgetWithText(TextButton, 'Share'));
+      await tester.tap(find.widgetWithText(FilledButton, 'Share'));
       await tester.pumpAndSettle();
 
       final code = cloud.docs.keys.single;
@@ -65,6 +65,33 @@ void main() {
       expect(shared.single, contains(code));
       expect(shared.single, contains('"Split"'));
       expect(find.text('Shared · code $code'), findsOneWidget);
+    });
+
+    testWidgets('the message holds the program link and the code', (
+      tester,
+    ) async {
+      final cloud = FakeSharedProgramRepository();
+      final shared = <String>[];
+      await pumpCustomProgramApp(
+        tester,
+        programs: _split(),
+        routines: _days(),
+        cloud: cloud,
+        shared: shared,
+        linkHost: 'primallift-dev.web.app',
+        initial: '/custom-program/p1',
+      );
+
+      await _openShareDialog(tester);
+      await tester.tap(find.widgetWithText(FilledButton, 'Share'));
+      await tester.pumpAndSettle();
+
+      final code = cloud.docs.keys.single;
+      expect(
+        shared.single,
+        contains('Open it: https://primallift-dev.web.app/p/$code\n'),
+      );
+      expect(shared.single, endsWith('enter: $code'));
     });
 
     testWidgets('an unchanged program reopens the sheet with its code', (
@@ -81,7 +108,7 @@ void main() {
         initial: '/custom-program/p1',
       );
       await _openShareDialog(tester);
-      await tester.tap(find.widgetWithText(TextButton, 'Share'));
+      await tester.tap(find.widgetWithText(FilledButton, 'Share'));
       await tester.pumpAndSettle();
 
       await tester.tap(find.text('Send again'));
@@ -128,7 +155,7 @@ void main() {
         initial: '/custom-program/p1',
       );
       await _openShareDialog(tester);
-      await tester.tap(find.widgetWithText(TextButton, 'Share'));
+      await tester.tap(find.widgetWithText(FilledButton, 'Share'));
       await tester.pumpAndSettle();
 
       expect(
@@ -176,7 +203,7 @@ void main() {
       await tester.tap(find.text('Stop sharing'));
       await tester.pumpAndSettle();
       expect(find.text('Stop sharing this program?'), findsOneWidget);
-      await tester.tap(find.widgetWithText(TextButton, 'Stop sharing').last);
+      await tester.tap(find.widgetWithText(FilledButton, 'Stop sharing'));
       await tester.pumpAndSettle();
 
       expect(cloud.docs, isEmpty);
@@ -235,7 +262,7 @@ void main() {
       await pumpCustomProgramApp(
         tester,
         programs: FakeCustomProgramRepository(),
-        initial: '/shared-program/ZZZZZZ',
+        initial: '/library/shared-program/ZZZZZZ',
       );
       expect(
         find.textContaining('No program found for this code'),
@@ -250,7 +277,7 @@ void main() {
         tester,
         programs: FakeCustomProgramRepository(),
         cloud: cloud,
-        initial: '/shared-program/K7Q2XM',
+        initial: '/library/shared-program/K7Q2XM',
       );
       expect(
         find.text("Couldn't load the program. Check your connection."),

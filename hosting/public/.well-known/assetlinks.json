@@ -1,0 +1,32 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.primallift.app",
+      "sha256_cert_fingerprints": [
+        "35:4E:F5:73:90:9A:8C:B5:32:31:FD:3F:13:5B:8E:B4:A7:75:4E:19:F7:F9:85:41:89:75:21:9A:F9:70:49:B2"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.primallift.app.staging",
+      "sha256_cert_fingerprints": [
+        "35:4E:F5:73:90:9A:8C:B5:32:31:FD:3F:13:5B:8E:B4:A7:75:4E:19:F7:F9:85:41:89:75:21:9A:F9:70:49:B2"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.primallift.app.dev",
+      "sha256_cert_fingerprints": [
+        "35:4E:F5:73:90:9A:8C:B5:32:31:FD:3F:13:5B:8E:B4:A7:75:4E:19:F7:F9:85:41:89:75:21:9A:F9:70:49:B2"
+      ]
+    }
+  }
+]

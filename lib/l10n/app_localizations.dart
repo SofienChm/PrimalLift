@@ -2549,6 +2549,12 @@ abstract class AppLocalizations {
   /// **'Here is my workout program \"{name}\" on PrimalLift.\nIn the app, open Library, tap \"Add from code\" and enter: {code}'**
   String shareMessage(String name, String code);
 
+  /// No description provided for @shareMessageWithLink.
+  ///
+  /// In en, this message translates to:
+  /// **'Here is my workout program \"{name}\" on PrimalLift.\nOpen it: {link}\nOr in the app, open Library, tap \"Add from code\" and enter: {code}'**
+  String shareMessageWithLink(String name, String link, String code);
+
   /// No description provided for @shareError.
   ///
   /// In en, this message translates to:

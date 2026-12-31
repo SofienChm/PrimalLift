@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:primallift/app/app.dart';
 import 'package:primallift/core/constants/legal_links.dart';
+import 'package:primallift/core/widgets/app_dialog.dart';
 import 'package:primallift/features/auth/domain/auth_failure.dart';
 import 'package:primallift/features/auth/domain/auth_user.dart';
 import 'package:primallift/features/auth/presentation/auth_providers.dart';
@@ -146,8 +147,8 @@ void main() {
     await _pumpYouTab(tester, user: _account, actions: actions);
 
     await _tapTile(tester, 'Delete account');
-    final delete = find.widgetWithText(TextButton, 'Delete');
-    expect(tester.widget<TextButton>(delete).onPressed, isNull);
+    final delete = find.widgetWithText(FilledButton, 'Delete');
+    expect(tester.widget<FilledButton>(delete).onPressed, isNull);
 
     await tester.enterText(find.byType(TextField), 'secret');
     await tester.pump();
@@ -155,7 +156,7 @@ void main() {
     await tester.pumpAndSettle();
 
     expect(actions.deletes, ['secret']);
-    expect(find.byType(AlertDialog), findsNothing);
+    expect(find.byType(AppDialog), findsNothing);
   });
 
   testWidgets('a wrong password keeps the dialog open with a message', (
@@ -168,10 +169,10 @@ void main() {
     await _tapTile(tester, 'Delete account');
     await tester.enterText(find.byType(TextField), 'nope');
     await tester.pump();
-    await tester.tap(find.widgetWithText(TextButton, 'Delete'));
+    await tester.tap(find.widgetWithText(FilledButton, 'Delete'));
     await tester.pumpAndSettle();
 
-    expect(find.byType(AlertDialog), findsOneWidget);
+    expect(find.byType(AppDialog), findsOneWidget);
     expect(find.textContaining('password'), findsWidgets);
   });
 
@@ -188,7 +189,7 @@ void main() {
     expect(actions.deletes, isEmpty);
 
     await _tapTile(tester, 'Delete account');
-    await tester.tap(find.widgetWithText(TextButton, 'Delete'));
+    await tester.tap(find.widgetWithText(FilledButton, 'Delete'));
     await tester.pumpAndSettle();
     expect(actions.deletes, [null]);
   });

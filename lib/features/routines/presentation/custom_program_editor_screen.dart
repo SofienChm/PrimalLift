@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:primallift/core/theme/app_spacing.dart';
+import 'package:primallift/core/widgets/app_dialog.dart';
 import 'package:primallift/features/routines/domain/custom_program.dart';
 import 'package:primallift/features/routines/domain/custom_program_draft.dart';
 import 'package:primallift/features/routines/domain/routine.dart';
@@ -168,23 +169,14 @@ class _EditorState extends ConsumerState<_Editor> {
     BuildContext context,
     AppLocalizations l10n,
   ) async {
-    final discard = await showDialog<bool>(
-      context: context,
-      builder: (context) => AlertDialog(
-        title: Text(l10n.logDiscardTitle),
-        content: Text(l10n.customProgramDiscardBody),
-        actions: [
-          TextButton(
-            onPressed: () => Navigator.of(context).pop(false),
-            child: Text(l10n.logKeepEditing),
-          ),
-          TextButton(
-            onPressed: () => Navigator.of(context).pop(true),
-            child: Text(l10n.logDiscard),
-          ),
-        ],
-      ),
+    return showConfirmDialog(
+      context,
+      title: l10n.logDiscardTitle,
+      body: l10n.customProgramDiscardBody,
+      confirmLabel: l10n.logDiscard,
+      cancelLabel: l10n.logKeepEditing,
+      icon: Icons.edit_off_rounded,
+      tone: AppDialogTone.destructive,
     );
-    return discard ?? false;
   }
 }

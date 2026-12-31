@@ -195,7 +195,7 @@ void main() {
 
       await tester.tap(find.text('Stop this program'));
       await tester.pumpAndSettle();
-      await tester.tap(find.widgetWithText(TextButton, 'Stop this program'));
+      await tester.tap(find.widgetWithText(FilledButton, 'Stop this program'));
       await tester.pumpAndSettle();
 
       expect(find.text('Start this program'), findsOneWidget);

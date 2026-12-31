@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:primallift/core/theme/app_spacing.dart';
+import 'package:primallift/core/widgets/app_dialog.dart';
 import 'package:primallift/features/routines/domain/routine.dart';
 import 'package:primallift/features/routines/presentation/routine_providers.dart';
 import 'package:primallift/features/routines/presentation/widgets/routine_exercise_tile.dart';
@@ -121,23 +122,14 @@ class _Loaded extends ConsumerWidget {
     BuildContext context,
     AppLocalizations l10n,
   ) async {
-    final confirmed = await showDialog<bool>(
-      context: context,
-      builder: (context) => AlertDialog(
-        title: Text(l10n.routineDeleteTitle),
-        content: Text(l10n.routineDeleteBody),
-        actions: [
-          TextButton(
-            onPressed: () => Navigator.of(context).pop(false),
-            child: Text(l10n.cancel),
-          ),
-          TextButton(
-            onPressed: () => Navigator.of(context).pop(true),
-            child: Text(l10n.routineDeleteConfirm),
-          ),
-        ],
-      ),
+    return showConfirmDialog(
+      context,
+      title: l10n.routineDeleteTitle,
+      body: l10n.routineDeleteBody,
+      confirmLabel: l10n.routineDeleteConfirm,
+      cancelLabel: l10n.cancel,
+      icon: Icons.delete_outline_rounded,
+      tone: AppDialogTone.destructive,
     );
-    return confirmed ?? false;
   }
 }

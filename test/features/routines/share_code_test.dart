@@ -34,4 +34,28 @@ void main() {
     expect(normalizeShareCode('K7Q2XI'), isNull, reason: 'capital i');
     expect(normalizeShareCode('K7Q2X!'), isNull);
   });
+
+  test('a program link is https://<host>/p/<code>', () {
+    expect(
+      programLink('primallift-prod.web.app', 'K7Q2XM').toString(),
+      'https://primallift-prod.web.app/p/K7Q2XM',
+    );
+  });
+
+  test('reads the code of a program link path', () {
+    expect(shareCodeFromLink(Uri.parse('/p/K7Q2XM')), 'K7Q2XM');
+    expect(shareCodeFromLink(Uri.parse('/p/k7q2xm/')), 'K7Q2XM');
+    expect(
+      shareCodeFromLink(Uri.parse('https://primallift-prod.web.app/p/K7Q2XM')),
+      'K7Q2XM',
+    );
+  });
+
+  test('other paths are not program links', () {
+    expect(shareCodeFromLink(Uri.parse('/p/K7Q2X0')), isNull);
+    expect(shareCodeFromLink(Uri.parse('/p')), isNull);
+    expect(shareCodeFromLink(Uri.parse('/p/K7Q2XM/edit')), isNull);
+    expect(shareCodeFromLink(Uri.parse('/library/K7Q2XM')), isNull);
+    expect(shareCodeFromLink(Uri.parse('/home')), isNull);
+  });
 }

@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:primallift/core/theme/app_spacing.dart';
+import 'package:primallift/core/widgets/app_dialog.dart';
 import 'package:primallift/features/app_update/domain/app_update.dart';
 import 'package:primallift/l10n/app_localizations.dart';
 
@@ -15,33 +16,40 @@ class UpdateDialog extends StatelessWidget {
     final l10n = AppLocalizations.of(context);
     final theme = Theme.of(context);
     final notes = update.notesFor(Localizations.localeOf(context).languageCode);
-    return AlertDialog(
-      title: Text(l10n.updateTitle),
-      content: SingleChildScrollView(
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Text(l10n.updateVersion(update.version)),
-            if (notes.isNotEmpty) ...[
-              const SizedBox(height: AppSpacing.md),
-              Text(l10n.updateWhatsNew, style: theme.textTheme.titleSmall),
-              const SizedBox(height: AppSpacing.xs),
-              Text(notes, style: theme.textTheme.bodyMedium),
-            ],
-          ],
-        ),
+    return AppDialog(
+      icon: Icons.system_update_rounded,
+      title: l10n.updateTitle,
+      body: l10n.updateVersion(update.version),
+      content: notes.isEmpty
+          ? null
+          : Container(
+              padding: const EdgeInsets.all(AppSpacing.lg),
+              decoration: BoxDecoration(
+                color: theme.colorScheme.surface,
+                borderRadius: BorderRadius.circular(AppSpacing.radiusCard),
+              ),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    l10n.updateWhatsNew,
+                    style: theme.textTheme.titleSmall?.copyWith(
+                      fontWeight: FontWeight.w700,
+                    ),
+                  ),
+                  const SizedBox(height: AppSpacing.xs),
+                  Text(notes, style: theme.textTheme.bodyMedium),
+                ],
+              ),
+            ),
+      primary: AppDialogAction(
+        label: l10n.updateNow,
+        onPressed: () => Navigator.of(context).pop(true),
       ),
-      actions: [
-        TextButton(
-          onPressed: () => Navigator.of(context).pop(false),
-          child: Text(l10n.updateLater),
-        ),
-        FilledButton(
-          onPressed: () => Navigator.of(context).pop(true),
-          child: Text(l10n.updateNow),
-        ),
-      ],
+      secondary: AppDialogAction(
+        label: l10n.updateLater,
+        onPressed: () => Navigator.of(context).pop(false),
+      ),
     );
   }
 }

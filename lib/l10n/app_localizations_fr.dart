@@ -1496,6 +1496,11 @@ class AppLocalizationsFr extends AppLocalizations {
   }
 
   @override
+  String shareMessageWithLink(String name, String link, String code) {
+    return 'Voici mon programme d\'entraînement « $name » sur PrimalLift.\nOuvrez-le : $link\nOu dans l\'app, ouvrez Bibliothèque, touchez « Ajouter avec un code » et saisissez : $code';
+  }
+
+  @override
   String get shareError =>
       'Impossible de partager. Vérifiez votre connexion et réessayez.';
 
