@@ -51,6 +51,14 @@
                 <data android:host="${programLinkHost}" />
                 <data android:pathPrefix="/p/" />
             </intent-filter>
+            <!-- primallift://open/p/<code>: the "Open in the app" button of
+                 the program link page. -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="primallift" android:host="open" />
+            </intent-filter>
         </activity>
         <!-- Health Connect links here to explain why PrimalLift asks for its
              permission (Android 13 and lower): opens the privacy policy. -->

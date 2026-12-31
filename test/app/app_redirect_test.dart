@@ -84,6 +84,20 @@ void main() {
       expect(redirect.go('/home', user: _guest), contains('ABCDEF'));
     });
 
+    test('the page\'s "Open in PrimalLift" address works too', () {
+      final redirect = AppRedirect();
+      expect(
+        redirect.call(
+          uri: Uri.parse('primallift://open/p/K7Q2XM'),
+          path: '/p/K7Q2XM',
+          authLoading: false,
+          splashDone: true,
+          user: _account,
+        ),
+        '/library/shared-program/K7Q2XM',
+      );
+    });
+
     test('an invalid link lands on Home', () {
       final redirect = AppRedirect();
       expect(redirect.go('/p/NOPE', user: _account), '/home');
